@@ -16,10 +16,1008 @@
  },
  "results": [
   {
+   "iso": "AD",
+   "country": "Andorra",
+   "url": "https://www.govern.ad/",
+   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.govern.ad/ca/inici",
+   "status": 200,
+   "title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
+   "lang": "ca-ES",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "aria-required-parent",
+     "impact": "critical",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 14,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 2,
+   "score": 30,
+   "elements": 22,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AE",
+   "country": "United Arab Emirates",
+   "url": "https://u.ae",
+   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AF",
+   "country": "Afghanistan",
+   "url": "https://alemarahenglish.af/",
+   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.alemarahenglish.af/",
+   "status": 200,
+   "title": "Islamic Emirate of Afghanistan, Исламский Эмират Афганистан.",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 76,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 3,
+   "score": 35,
+   "elements": 118,
+   "by_impact": {
+    "critical": 1,
+    "serious": 5,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AG",
+   "country": "Antigua and Barbuda",
+   "url": "http://www.ab.gov.ag",
+   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ab.gov.ag/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AL",
+   "country": "Albania",
+   "url": "http://www.e-albania.al",
+   "scanned_at": "2026-12-22T19:33:00+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.e-albania.al/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AM",
+   "country": "Armenia",
+   "url": "https://e-gov.am",
+   "scanned_at": "2026-12-22T19:33:01+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://e-gov.am/",
+   "status": 200,
+   "title": "Հայաստանի Հանրապետության էլեկտրոնային կառավարում | e-gov",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 13,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AO",
+   "country": "Angola",
+   "url": "https://www.governo.gov.ao/",
+   "scanned_at": "2026-12-22T19:33:06+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.governo.gov.ao/",
+   "status": 200,
+   "title": "Portal Oficial do Governo de Angola",
+   "lang": "pt-pt",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 21,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 16,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 27,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AR",
+   "country": "Argentina",
+   "url": "https://www.argentina.gob.ar/",
+   "scanned_at": "2026-12-22T19:33:07+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.argentina.gob.ar/",
+   "status": 200,
+   "title": "Inicio | Argentina.gob.ar",
+   "lang": "es",
+   "https": true,
+   "violations": [],
+   "passes": 29,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AT",
+   "country": "Austria",
+   "url": "https://www.oesterreich.gv.at/en",
+   "scanned_at": "2026-12-22T19:33:10+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.oesterreich.gv.at/en",
+   "status": 200,
+   "title": "Homepage of oesterreich.gv.at",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AU",
+   "country": "Australia",
+   "url": "https://www.australia.gov.au/",
+   "scanned_at": "2026-12-22T19:33:11+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://my.gov.au/en/services?redirectFrom=australia.gov.au",
+   "status": 200,
+   "title": "Find government payments and services | myGov",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "aria-required-parent",
+     "impact": "critical",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 1,
+   "score": 22,
+   "elements": 6,
+   "by_impact": {
+    "critical": 2,
+    "serious": 0,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "AZ",
+   "country": "Azerbaijan",
+   "url": "http://mfa.gov.az/en",
+   "scanned_at": "2026-12-22T19:33:15+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://mfa.gov.az/en",
+   "status": 200,
+   "title": "Republic of Azerbaijan Ministry of Foreign Affairs",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 31,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 2,
+   "score": 25,
+   "elements": 41,
+   "by_impact": {
+    "critical": 1,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BA",
+   "country": "Bosnia and Herzegovina",
+   "url": "https://www.vijeceministara.gov.ba/",
+   "scanned_at": "2026-12-22T19:33:16+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BB",
+   "country": "Barbados",
+   "url": "https://www.gov.bb/",
+   "scanned_at": "2026-12-22T19:33:18+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.bb/",
+   "status": 200,
+   "title": "GOV.BB",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 21,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 22,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BD",
+   "country": "Bangladesh",
+   "url": "https://bangladesh.gov.bd/index.php",
+   "scanned_at": "2026-12-22T19:33:22+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://bangladesh.gov.bd/",
+   "status": 200,
+   "title": "হোম | বাংলাদেশ জাতীয় তথ্য বাতায়ন",
+   "lang": "bn",
+   "https": true,
+   "violations": [
+    {
+     "rule": "select-name",
+     "impact": "critical",
+     "help": "Select element must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 18,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BE",
+   "country": "Belgium",
+   "url": "https://www.belgium.be/",
+   "scanned_at": "2026-12-22T19:33:28+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.belgium.be/",
+   "status": 200,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag242"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    }
+   ],
+   "passes": 8,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 4,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BF",
+   "country": "Burkina Faso",
+   "url": "https://www.gouvernement.gov.bf/accueil",
+   "scanned_at": "2026-12-22T19:33:33+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://gouvernement.gov.bf/",
+   "status": 200,
+   "title": "SIG – Service d'Information du Gouvernement du Burkina Faso",
+   "lang": "fr-FR",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 33,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 43,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BG",
+   "country": "Bulgaria",
+   "url": "http://www.government.bg/",
+   "scanned_at": "2026-12-22T19:33:37+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.government.bg/",
+   "status": 200,
+   "title": "Министерски съвет Начало",
+   "lang": "bg",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 15,
+   "incomplete": 1,
+   "score": 22,
+   "elements": 10,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BH",
+   "country": "Bahrain",
+   "url": "https://www.bahrain.bh",
+   "scanned_at": "2026-12-22T19:33:44+00:00",
+   "ok": false,
+   "error": "robots.txt does not allow this page; not scanned",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BI",
+   "country": "Burundi",
+   "url": "http://www.burundi-gov.bi/",
+   "scanned_at": "2026-12-22T19:33:44+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.burundi-gov.bi/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BJ",
+   "country": "Benin",
+   "url": "https://www.gouv.bj/",
+   "scanned_at": "2026-12-22T19:33:46+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gouv.bj/",
+   "status": 200,
+   "title": "Gouvernement de la République du Bénin",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 23,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 17,
+   "incomplete": 1,
+   "score": 22,
+   "elements": 31,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BN",
+   "country": "Brunei",
+   "url": "https://www.gov.bn/bm/Home.aspx",
+   "scanned_at": "2026-12-22T19:33:57+00:00",
+   "ok": false,
+   "error": "HTTP 404",
+   "final_url": "https://www.gov.bn/bm/Home.aspx",
+   "status": 404,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
    "iso": "BR",
    "country": "Brazil",
    "url": "https://www.gov.br",
-   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "scanned_at": "2026-12-22T19:33:59+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.br/pt-br",
@@ -74,16 +1072,135 @@
    }
   },
   {
-   "iso": "DE",
-   "country": "Germany",
-   "url": "https://verwaltung.bund.de",
-   "scanned_at": "2026-12-22T19:23:48+00:00",
-   "ok": false,
-   "error": "Error: Page.add_script_tag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'nonce-r25tN6StHJDvNIQMmz5RrQ==' https://bundesportal.wpsanalytics.de/matomo.js",
-   "final_url": "https://verwaltung.bund.de/portal/",
+   "iso": "BS",
+   "country": "The Bahamas",
+   "url": "https://www.bahamas.gov.bs/",
+   "scanned_at": "2026-12-22T19:33:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.bahamas.gov.bs/",
    "status": 200,
-   "title": "Bundesportal | start page",
+   "title": "Official Bahamas Government Website - Services, News & Resou",
    "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 80,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 34,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 81,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BT",
+   "country": "Bhutan",
+   "url": "http://www.bhutan.gov.bt",
+   "scanned_at": "2026-12-22T19:34:07+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BW",
+   "country": "Botswana",
+   "url": "https://gov.bw/",
+   "scanned_at": "2026-12-22T19:34:09+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://gov.bw/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BY",
+   "country": "Belarus",
+   "url": "http://government.gov.by/by/",
+   "scanned_at": "2026-12-22T19:34:09+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "http://government.gov.by/by/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "BZ",
+   "country": "Belize",
+   "url": "http://www.belize.gov.bz/",
+   "scanned_at": "2026-12-22T19:34:11+00:00",
+   "ok": false,
+   "error": "HTTP 503",
+   "final_url": "https://www.belize.gov.bz/",
+   "status": 503,
+   "title": "",
+   "lang": "",
    "https": true,
    "violations": [],
    "passes": 0,
@@ -98,16 +1215,204 @@
    }
   },
   {
-   "iso": "GB",
-   "country": "United Kingdom",
-   "url": "https://www.gov.uk/",
-   "scanned_at": "2026-12-22T19:23:48+00:00",
-   "ok": false,
-   "error": "Error: Page.add_script_tag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' www.google-analytics.com ssl.google-analytics.com stats.g.doubleclick.net www.g",
-   "final_url": "https://www.gov.uk/",
+   "iso": "CA",
+   "country": "Canada",
+   "url": "https://www.canada.ca/en.html",
+   "scanned_at": "2026-12-22T19:34:13+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.canada.ca/en.html",
    "status": 200,
-   "title": "Welcome to GOV.UK",
+   "title": "Home - Canada.ca",
    "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CG",
+   "country": "Republic of the Congo",
+   "url": "https://gouvernement.cg/",
+   "scanned_at": "2026-12-22T19:34:14+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://gouvernement.cg/",
+   "status": 200,
+   "title": "Accueil - Gouvernement",
+   "lang": "fr-FR",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 12,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 17,
+   "elements": 18,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CH",
+   "country": "Switzerland",
+   "url": "https://www.admin.ch/gov/en/start.html",
+   "scanned_at": "2026-12-22T19:34:17+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.admin.ch/en",
+   "status": 200,
+   "title": "Welcome to the official website of the Swiss government",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 34,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 3,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CI",
+   "country": "Ivory Coast",
+   "url": "https://www.gouv.ci",
+   "scanned_at": "2026-12-22T19:34:22+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gouv.ci/",
+   "status": 200,
+   "title": "Côte d'Ivoire - Portail officiel du Gouvernement :: Bienvenue",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 12,
+   "incomplete": 2,
+   "score": 5,
+   "elements": 1,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CL",
+   "country": "Chile",
+   "url": "https://www.gob.cl/",
+   "scanned_at": "2026-12-22T19:34:27+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.gob.cl/",
+   "status": 403,
+   "title": "",
+   "lang": "",
    "https": true,
    "violations": [],
    "passes": 0,
@@ -117,6 +1422,1814 @@
    "by_impact": {
     "critical": 0,
     "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CM",
+   "country": "Cameroon",
+   "url": "https://www.prc.cm",
+   "scanned_at": "2026-12-22T19:34:30+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.prc.cm/fr/",
+   "status": 200,
+   "title": "Accueil",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 16,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 23,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 17,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 54,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CN",
+   "country": "People's Republic of China",
+   "url": "https://www.gov.cn/",
+   "scanned_at": "2026-12-22T19:34:33+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.cn/",
+   "status": 200,
+   "title": "中国政府网_中央人民政府门户网站",
+   "lang": "",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-roles",
+     "impact": "critical",
+     "help": "ARIA roles used must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-roles?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-valid-attr",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid names",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 21,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 13,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 21,
+   "incomplete": 2,
+   "score": 72,
+   "elements": 46,
+   "by_impact": {
+    "critical": 5,
+    "serious": 4,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CO",
+   "country": "Colombia",
+   "url": "https://www.gov.co/",
+   "scanned_at": "2026-12-22T19:34:38+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.co/#_=_",
+   "status": 200,
+   "title": "Chat · GOV.CO",
+   "lang": "es",
+   "https": true,
+   "violations": [],
+   "passes": 25,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CR",
+   "country": "Costa Rica",
+   "url": "https://www.presidencia.go.cr/",
+   "scanned_at": "2026-12-22T19:34:40+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.presidencia.go.cr/",
+   "status": 200,
+   "title": "Gobierno de Costa Rica | Presidencia de la República de Costa Rica",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 24,
+   "incomplete": 2,
+   "score": 15,
+   "elements": 13,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CU",
+   "country": "Cuba",
+   "url": "http://www.cuba.cu",
+   "scanned_at": "2026-12-22T19:34:43+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "http://www.cuba.cu/",
+   "status": 200,
+   "title": "Portal Cuba - Noticias, productos y servicios para Cuba y el mundo",
+   "lang": "es",
+   "https": false,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 13,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag141"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 45,
+   "elements": 21,
+   "by_impact": {
+    "critical": 2,
+    "serious": 5,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CV",
+   "country": "Cape Verde",
+   "url": "http://www.governo.cv",
+   "scanned_at": "2026-12-22T19:34:44+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.governo.cv/",
+   "status": 200,
+   "title": "Página Oficial do Governo de Cabo Verde",
+   "lang": "pt-PT",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 14,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 17,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 31,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CY",
+   "country": "Cyprus",
+   "url": "http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en",
+   "scanned_at": "2026-12-22T19:34:44+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.cy/",
+   "status": 200,
+   "title": "Κυβερνητική Πύλη - Gov.cy",
+   "lang": "el",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 25,
+   "incomplete": 2,
+   "score": 20,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "CZ",
+   "country": "Czech Republic",
+   "url": "https://vlada.gov.cz/",
+   "scanned_at": "2026-12-22T19:34:51+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://vlada.gov.cz/",
+   "status": 200,
+   "title": "Úvod | Vláda České republiky",
+   "lang": "cs",
+   "https": true,
+   "violations": [],
+   "passes": 29,
+   "incomplete": 4,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "DE",
+   "country": "Germany",
+   "url": "https://verwaltung.bund.de",
+   "scanned_at": "2026-12-22T19:34:52+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://verwaltung.bund.de/portal/",
+   "status": 200,
+   "title": "Bundesportal | start page",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 15,
+   "elements": 2,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "DJ",
+   "country": "Djibouti",
+   "url": "https://www.presidence.dj/",
+   "scanned_at": "2026-12-22T19:34:56+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.presidence.dj/",
+   "status": 200,
+   "title": "Présidence de la République de Djibouti",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 25,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 11,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "DM",
+   "country": "Dominica",
+   "url": "http://www.dominica.gov.dm/",
+   "scanned_at": "2026-12-22T19:34:58+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.dominica.gov.dm/",
+   "status": 200,
+   "title": "Home - Government of Dominica Web Portal",
+   "lang": "en-gb",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 25,
+   "elements": 14,
+   "by_impact": {
+    "critical": 2,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "DZ",
+   "country": "Algeria",
+   "url": "http://www.premier-ministre.gov.dz/fr",
+   "scanned_at": "2026-12-22T19:34:58+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://premier-ministre.gov.dz/ar",
+   "status": 200,
+   "title": "مصالح الوزير الأول",
+   "lang": "ar",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 24,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 7,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "EC",
+   "country": "Ecuador",
+   "url": "http://www.gob.ec/",
+   "scanned_at": "2026-12-22T19:35:04+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "EE",
+   "country": "Estonia",
+   "url": "https://valitsus.ee/",
+   "scanned_at": "2026-12-22T19:35:06+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://valitsus.ee/",
+   "status": 200,
+   "title": "Avaleht | Eesti Vabariigi Valitsus",
+   "lang": "et",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 28,
+   "incomplete": 2,
+   "score": 15,
+   "elements": 2,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "EG",
+   "country": "Egypt",
+   "url": "https://www.cabinet.gov.eg/",
+   "scanned_at": "2026-12-22T19:35:08+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.cabinet.gov.eg/",
+   "status": 200,
+   "title": "رئاسة مجلس الوزراء",
+   "lang": "ar",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "select-name",
+     "impact": "critical",
+     "help": "Select element must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 16,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 40,
+   "elements": 40,
+   "by_impact": {
+    "critical": 2,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ER",
+   "country": "Eritrea",
+   "url": "http://www.shabait.com/index.php",
+   "scanned_at": "2026-12-22T19:35:13+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://shabait.com/",
+   "status": 200,
+   "title": "Eritrea Ministry Of Information",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 43,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 23,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 56,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ES",
+   "country": "Spain",
+   "url": "https://administracion.gob.es/",
+   "scanned_at": "2026-12-22T19:35:13+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://administracion.gob.es/",
+   "status": 200,
+   "title": "Punto de Acceso General | Inicio",
+   "lang": "es",
+   "https": true,
+   "violations": [],
+   "passes": 22,
+   "incomplete": 2,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ET",
+   "country": "Ethiopia",
+   "url": "https://www.pmo.gov.et/",
+   "scanned_at": "2026-12-22T19:35:17+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.pmo.gov.et/",
+   "status": 200,
+   "title": "FDRE Office of Prime Minister",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 14,
+   "incomplete": 0,
+   "score": 10,
+   "elements": 10,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "FI",
+   "country": "Finland",
+   "url": "http://valtioneuvosto.fi/",
+   "scanned_at": "2026-12-22T19:35:19+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "http://valtioneuvosto.fi/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "FJ",
+   "country": "Fiji",
+   "url": "https://www.fiji.gov.fj/Home",
+   "scanned_at": "2026-12-22T19:35:23+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.fiji.gov.fj/",
+   "status": 200,
+   "title": "Fiji Government |",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 24,
+   "incomplete": 2,
+   "score": 17,
+   "elements": 9,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "FM",
+   "country": "Federated States of Micronesia",
+   "url": "https://gov.fm",
+   "scanned_at": "2026-12-22T19:35:24+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://gov.fm/",
+   "status": 200,
+   "title": "FSM Government – FSM Government",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 32,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "FR",
+   "country": "France",
+   "url": "https://www.gouvernement.fr/",
+   "scanned_at": "2026-12-22T19:35:25+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.info.gouv.fr/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GA",
+   "country": "Gabon",
+   "url": "https://gouvernement.ga",
+   "scanned_at": "2026-12-22T19:35:30+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://gouvernement.ga/",
+   "status": 200,
+   "title": "Portail Gouvernemental du Gabon - Gouvernement.ga",
+   "lang": "fr-FR",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 23,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 11,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 1,
+   "score": 37,
+   "elements": 47,
+   "by_impact": {
+    "critical": 2,
+    "serious": 3,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GB",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/",
+   "scanned_at": "2026-12-22T19:35:30+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.uk/",
+   "status": 200,
+   "title": "Welcome to GOV.UK",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 32,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GD",
+   "country": "Grenada",
+   "url": "https://www.gov.gd/",
+   "scanned_at": "2026-12-22T19:35:33+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.gd/",
+   "status": 200,
+   "title": "GOVERNMENT OF GRENADA | WEB PORTAL",
+   "lang": "en-gb",
+   "https": true,
+   "violations": [],
+   "passes": 24,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GE",
+   "country": "Georgia",
+   "url": "https://www.gov.ge/",
+   "scanned_at": "2026-12-22T19:35:34+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GH",
+   "country": "Ghana",
+   "url": "http://www.ghana.gov.gh/",
+   "scanned_at": "2026-12-22T19:35:39+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "http://www.ghana.gov.gh/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GM",
+   "country": "The Gambia",
+   "url": "http://statehouse.gm/",
+   "scanned_at": "2026-12-22T19:35:42+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://op.gov.gm/",
+   "status": 200,
+   "title": "Home | Office of The President | State House of The Gambia",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-valid-attr",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid names",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 17,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 71,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 89,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GN",
+   "country": "Guinea",
+   "url": "http://www.guinee.gov.gn",
+   "scanned_at": "2026-12-22T19:35:55+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.guinee.gov.gn/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GR",
+   "country": "Greece",
+   "url": "https://www.government.gov.gr",
+   "scanned_at": "2026-12-22T19:36:05+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.government.gov.gr/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GT",
+   "country": "Guatemala",
+   "url": "https://www.guatemala.gob.gt/",
+   "scanned_at": "2026-12-22T19:36:07+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.guatemala.gob.gt/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GW",
+   "country": "Guinea-Bissau",
+   "url": "https://www.guinebissaurepublic.com",
+   "scanned_at": "2026-12-22T19:36:08+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.guinebissaurepublic.com/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GY",
+   "country": "Guyana",
+   "url": "https://parliament.gov.gy/",
+   "scanned_at": "2026-12-22T19:36:08+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://parliament.gov.gy/",
+   "status": 200,
+   "title": "National Assembly of the Parliament of Guyana | Parliament of Guyana",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag141"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 11,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 16,
+   "incomplete": 1,
+   "score": 35,
+   "elements": 33,
+   "by_impact": {
+    "critical": 2,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "HR",
+   "country": "Croatia",
+   "url": "https://vlada.gov.hr/en",
+   "scanned_at": "2026-12-22T19:36:11+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://vlada.gov.hr/en",
+   "status": 200,
+   "title": "Government of the Republic of Croatia | Vlada Republike Hrvatske",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 24,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "HT",
+   "country": "Haiti",
+   "url": "http://primature.gouv.ht/",
+   "scanned_at": "2026-12-22T19:36:12+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.primature.gouv.ht/",
+   "status": 200,
+   "title": "République d’Haïti – Bienvenue sur le site officiel de la Primature",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 11,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 18,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 35,
+   "elements": 35,
+   "by_impact": {
+    "critical": 2,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "HU",
+   "country": "Hungary",
+   "url": "https://www.kormany.hu/",
+   "scanned_at": "2026-12-22T19:36:15+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://kormany.hu/",
+   "status": 200,
+   "title": "Magyarország Kormánya - Főoldal | Magyarország Kormánya",
+   "lang": "hu",
+   "https": true,
+   "violations": [],
+   "passes": 23,
+   "incomplete": 3,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ID",
+   "country": "Indonesia",
+   "url": "https://indonesia.go.id",
+   "scanned_at": "2026-12-22T19:36:19+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IE",
+   "country": "Republic of Ireland",
+   "url": "https://www.gov.ie/",
+   "scanned_at": "2026-12-22T19:36:20+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.ie/en/",
+   "status": 200,
+   "title": "Government of Ireland: Welcome to gov.ie",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 29,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IL",
+   "country": "Israel",
+   "url": "https://www.gov.il/en",
+   "scanned_at": "2026-12-22T19:36:24+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.il/en",
+   "status": 200,
+   "title": "gov.il - services and government information website",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 2,
+   "score": 5,
+   "elements": 3,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
     "moderate": 0,
     "minor": 0
    }
@@ -125,7 +3238,7 @@
    "iso": "IN",
    "country": "India",
    "url": "https://www.india.gov.in/",
-   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "scanned_at": "2026-12-22T19:36:25+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.india.gov.in/",
@@ -146,10 +3259,3851 @@
    }
   },
   {
+   "iso": "IQ",
+   "country": "Iraq",
+   "url": "https://gds.gov.iq/",
+   "scanned_at": "2026-12-22T19:36:31+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gds.gov.iq/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IR",
+   "country": "Iran",
+   "url": "https://president.ir/en",
+   "scanned_at": "2026-12-22T19:36:31+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://president.ir/en",
+   "status": 200,
+   "title": "First page",
+   "lang": "",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 22,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "valid-lang",
+     "impact": "serious",
+     "help": "lang attribute must have a valid value",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/valid-lang?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2aa",
+      "wcag312"
+     ]
+    }
+   ],
+   "passes": 22,
+   "incomplete": 1,
+   "score": 40,
+   "elements": 32,
+   "by_impact": {
+    "critical": 2,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IS",
+   "country": "Iceland",
+   "url": "https://www.stjornarradid.is/",
+   "scanned_at": "2026-12-22T19:36:33+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.stjornarradid.is/",
+   "status": 200,
+   "title": "Stjórnarráðið | Forsíða",
+   "lang": "is",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-prohibited-attr",
+     "impact": "serious",
+     "help": "Elements must only use permitted ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+     "elements": 13,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 5,
+   "elements": 13,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IT",
+   "country": "Italy",
+   "url": "http://www.governo.it/Sito",
+   "scanned_at": "2026-12-22T19:36:34+00:00",
+   "ok": false,
+   "error": "HTTP 404",
+   "final_url": "https://www.governo.it/it/Sito",
+   "status": 404,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "JM",
+   "country": "Jamaica",
+   "url": "https://www.gov.jm/",
+   "scanned_at": "2026-12-22T19:36:38+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.jm/",
+   "status": 200,
+   "title": "Government of Jamaica Portal - GOV.JM | Home",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "svg-img-alt",
+     "impact": "serious",
+     "help": "<svg> elements with an img or image role must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/svg-img-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 45,
+   "elements": 11,
+   "by_impact": {
+    "critical": 3,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "JO",
+   "country": "Jordan",
+   "url": "https://jordan.gov.jo/",
+   "scanned_at": "2026-12-22T19:36:38+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://jordan.gov.jo/Default/Ar",
+   "status": 200,
+   "title": "الصفحة الرئيسية - بوابة الاردن",
+   "lang": "ar",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 18,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 20,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 31,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "JP",
+   "country": "Japan",
+   "url": "https://www.kantei.go.jp/jp/naikaku/",
+   "scanned_at": "2026-12-22T19:36:41+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.kantei.go.jp/jp/naikaku/index.html",
+   "status": 200,
+   "title": "内閣 | 首相官邸",
+   "lang": "ja",
+   "https": true,
+   "violations": [],
+   "passes": 26,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KE",
+   "country": "Kenya",
+   "url": "http://www.president.go.ke",
+   "scanned_at": "2026-12-22T19:36:43+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.president.go.ke/",
+   "status": 200,
+   "title": "The Official Website of the President of the Republic of Kenya",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 2,
+   "score": 10,
+   "elements": 5,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KG",
+   "country": "Kyrgyzstan",
+   "url": "https://www.gov.kg/ky",
+   "scanned_at": "2026-12-22T19:36:45+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://www.gov.kg/ky",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KI",
+   "country": "Kiribati",
+   "url": "https://www.kiribati.gov.ki",
+   "scanned_at": "2026-12-22T19:36:48+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.kiribati.gov.ki/",
+   "status": 200,
+   "title": "Government of Kiribati | kiribati.gov.ki",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 28,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KM",
+   "country": "Comoros",
+   "url": "https://beit-salam.km/",
+   "scanned_at": "2026-12-22T19:36:53+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://beit-salam.km/",
+   "status": 200,
+   "title": "Beit-Salam | Site Web Officiel de la Présidence de l'Union des Comores - Informations et actualités présidentielles",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 18,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 22,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 24,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KN",
+   "country": "Saint Kitts and Nevis",
+   "url": "https://www.gov.kn/",
+   "scanned_at": "2026-12-22T19:36:56+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.kn/",
+   "status": 200,
+   "title": "The Government of St. Kitts and Nevis – Country Above Self!",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI",
+     "elements": 18,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 25,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 29,
+   "by_impact": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KR",
+   "country": "South Korea",
+   "url": "https://www.gov.kr",
+   "scanned_at": "2026-12-22T19:37:00+00:00",
+   "ok": false,
+   "error": "robots.txt does not allow this page; not scanned",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KW",
+   "country": "Kuwait",
+   "url": "https://www.e.gov.kw/",
+   "scanned_at": "2026-12-22T19:37:01+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.e.gov.kw/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "KZ",
+   "country": "Kazakhstan",
+   "url": "https://www.gov.kz/",
+   "scanned_at": "2026-12-22T19:37:02+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.kz/",
+   "status": 200,
+   "title": "GOV.KZ – Мемлекеттік органдардың цифрлық ресурстарының бірыңғай платформасы",
+   "lang": "kk",
+   "https": true,
+   "violations": [],
+   "passes": 31,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LB",
+   "country": "Lebanon",
+   "url": "http://www.presidency.gov.lb/english/Pages/default.aspx",
+   "scanned_at": "2026-12-22T19:37:06+00:00",
+   "ok": false,
+   "error": "HTTP 404",
+   "final_url": "https://www.presidency.gov.lb/english/Pages/default.aspx",
+   "status": 404,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LC",
+   "country": "Saint Lucia",
+   "url": "http://www.govt.lc/",
+   "scanned_at": "2026-12-22T19:37:10+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.govt.lc/",
+   "status": 307,
+   "title": "Home Page",
+   "lang": "",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 11,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "aria-command-name",
+     "impact": "serious",
+     "help": "ARIA commands must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-command-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 14,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 16,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 23,
+   "incomplete": 1,
+   "score": 35,
+   "elements": 53,
+   "by_impact": {
+    "critical": 1,
+    "serious": 5,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LI",
+   "country": "Liechtenstein",
+   "url": "https://www.regierung.li/",
+   "scanned_at": "2026-12-22T19:37:10+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.regierung.li/",
+   "status": 200,
+   "title": "Regierung des Fürstentums Liechtenstein - Startseite",
+   "lang": "de",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-prohibited-attr",
+     "impact": "serious",
+     "help": "Elements must only use permitted ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 23,
+   "incomplete": 3,
+   "score": 32,
+   "elements": 22,
+   "by_impact": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LK",
+   "country": "Sri Lanka",
+   "url": "http://www.gov.lk/",
+   "scanned_at": "2026-12-22T19:37:16+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LS",
+   "country": "Lesotho",
+   "url": "https://www.gov.ls/",
+   "scanned_at": "2026-12-22T19:37:17+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.ls/",
+   "status": 200,
+   "title": "Home - Government of Lesotho",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 33,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 17,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LT",
+   "country": "Lithuania",
+   "url": "https://lrv.lt/en/",
+   "scanned_at": "2026-12-22T19:37:17+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://lrv.lt/en/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LU",
+   "country": "Luxembourg",
+   "url": "https://luxembourg.public.lu",
+   "scanned_at": "2026-12-22T19:37:22+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://luxembourg.public.lu/fr.html",
+   "status": 200,
+   "title": "Luxembourg",
+   "lang": "fr",
+   "https": true,
+   "violations": [],
+   "passes": 32,
+   "incomplete": 2,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "LV",
+   "country": "Latvia",
+   "url": "https://www.president.lv/",
+   "scanned_at": "2026-12-22T19:37:23+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.president.lv/lv",
+   "status": 200,
+   "title": "Sākumlapa | Valsts prezidenta kanceleja",
+   "lang": "lv",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 28,
+   "incomplete": 3,
+   "score": 5,
+   "elements": 4,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MA",
+   "country": "Morocco",
+   "url": "https://www.maroc.ma/amz",
+   "scanned_at": "2026-12-22T19:37:29+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://maroc.ma/amz",
+   "status": 200,
+   "title": "البوابة الرسمية للمغرب - المؤسسات، الخدمات الإلكترونية، التراث | Maroc.ma",
+   "lang": "amz",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 5,
+   "elements": 1,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MC",
+   "country": "Monaco",
+   "url": "https://www.gouv.mc/",
+   "scanned_at": "2026-12-22T19:37:32+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gouv.mc/",
+   "status": 200,
+   "title": "Portail Officiel du Gouvernement Princier de Monaco",
+   "lang": "fr-FR",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "select-name",
+     "impact": "critical",
+     "help": "Select element must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 2,
+   "score": 45,
+   "elements": 16,
+   "by_impact": {
+    "critical": 4,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MD",
+   "country": "Moldova",
+   "url": "http://www.moldova.md/",
+   "scanned_at": "2026-12-22T19:37:36+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://moldova.md/",
+   "status": 200,
+   "title": "Republic of Moldova - Wine, Heritage & a Digital Nation - Republic of Moldova",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 23,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 24,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 23,
+   "by_impact": {
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ME",
+   "country": "Montenegro",
+   "url": "https://www.gov.me/",
+   "scanned_at": "2026-12-22T19:37:40+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MG",
+   "country": "Madagascar",
+   "url": "http://www.madagascar.gov.mg/",
+   "scanned_at": "2026-12-22T19:37:43+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.madagascar.gov.mg/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MH",
+   "country": "Marshall Islands",
+   "url": "https://rmiparliament.org/",
+   "scanned_at": "2026-12-22T19:37:44+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://rmiparliament.org/cms/",
+   "status": 200,
+   "title": "Overview",
+   "lang": "en-gb",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 2,
+   "score": 22,
+   "elements": 4,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MK",
+   "country": "North Macedonia",
+   "url": "https://vlada.mk/",
+   "scanned_at": "2026-12-22T19:37:48+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://vlada.mk/",
+   "status": 200,
+   "title": "Влада на Република Северна Македонија - Република Северна Македонија",
+   "lang": "mk",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/role-img-alt?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    }
+   ],
+   "passes": 34,
+   "incomplete": 2,
+   "score": 20,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ML",
+   "country": "Mali",
+   "url": "http://www.primature.gov.ml",
+   "scanned_at": "2026-12-22T19:37:52+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.primature.gov.ml/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MM",
+   "country": "Myanmar",
+   "url": "https://www.myanmar.gov.mm/",
+   "scanned_at": "2026-12-22T19:37:52+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MN",
+   "country": "Mongolia",
+   "url": "https://www.gov.mn/",
+   "scanned_at": "2026-12-22T19:37:58+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.mn/home",
+   "status": 200,
+   "title": "Нүүр хуудас | МОНГОЛ УЛСЫН ЗАСГИЙН ГАЗАР",
+   "lang": "mn",
+   "https": true,
+   "violations": [
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 5,
+   "elements": 2,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MR",
+   "country": "Mauritania",
+   "url": "https://www.mauritania.mr",
+   "scanned_at": "2026-12-22T19:38:04+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.mauritania.mr/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MT",
+   "country": "Malta",
+   "url": "http://www.gov.mt/",
+   "scanned_at": "2026-12-22T19:38:17+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.gov.mt/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MU",
+   "country": "Mauritius",
+   "url": "http://www.govmu.org/",
+   "scanned_at": "2026-12-22T19:38:21+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.govmu.org/EN/Pages/default.aspx",
+   "status": 200,
+   "title": "Republic of Mauritius",
+   "lang": "en-GB",
+   "https": true,
+   "violations": [
+    {
+     "rule": "input-button-name",
+     "impact": "critical",
+     "help": "Input buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/input-button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 32,
+   "incomplete": 3,
+   "score": 42,
+   "elements": 25,
+   "by_impact": {
+    "critical": 1,
+    "serious": 6,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MW",
+   "country": "Malawi",
+   "url": "http://www.malawi.gov.mw/",
+   "scanned_at": "2026-12-22T19:38:26+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.malawi.gov.mw/",
+   "status": 200,
+   "title": "Malawi Government Information and Services - Home",
+   "lang": "en-gb",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 24,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 18,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 27,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MX",
+   "country": "Mexico",
+   "url": "https://www.gob.mx/",
+   "scanned_at": "2026-12-22T19:38:36+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gob.mx/",
+   "status": 200,
+   "title": "Challenge Validation",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 7,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MY",
+   "country": "Malaysia",
+   "url": "https://www.malaysia.gov.my/",
+   "scanned_at": "2026-12-22T19:38:40+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.malaysia.gov.my/my",
+   "status": 200,
+   "title": "MyGovernment - Portal Rasmi Kerajaan Malaysia",
+   "lang": "ms",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 20,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 76,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/nested-interactive?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 2,
+   "score": 30,
+   "elements": 111,
+   "by_impact": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "MZ",
+   "country": "Mozambique",
+   "url": "http://www.portaldogoverno.gov.mz/",
+   "scanned_at": "2026-12-22T19:38:41+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://portaldogoverno.gov.mz/",
+   "status": 200,
+   "title": "Portal do Governo de Mocambique",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 12,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 3,
+   "score": 22,
+   "elements": 17,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NA",
+   "country": "Namibia",
+   "url": "https://gov.na/",
+   "scanned_at": "2026-12-22T19:38:41+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gov.na/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NE",
+   "country": "Niger",
+   "url": "https://www.presidence.ne/",
+   "scanned_at": "2026-12-22T19:38:43+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.presidence.ne/",
+   "status": 200,
+   "title": "République du Niger",
+   "lang": "fr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 2,
+   "score": 10,
+   "elements": 13,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NG",
+   "country": "Nigeria",
+   "url": "https://nigeria.gov.ng/",
+   "scanned_at": "2026-12-22T19:38:46+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://nigeria.gov.ng/",
+   "status": 200,
+   "title": "Welcome to Nigeria - Nigerian Information Portal",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 2,
+   "score": 5,
+   "elements": 6,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NL",
+   "country": "Kingdom of the Netherlands",
+   "url": "https://www.rijksoverheid.nl/",
+   "scanned_at": "2026-12-22T19:38:51+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.rijksoverheid.nl/",
+   "status": 200,
+   "title": "Informatie van de Rijksoverheid | Rijksoverheid.nl",
+   "lang": "nl",
+   "https": true,
+   "violations": [],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NO",
+   "country": "Norway",
+   "url": "https://regjeringen.no/en/id4",
+   "scanned_at": "2026-12-22T19:38:52+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.regjeringen.no/en/id4",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NP",
+   "country": "Nepal",
+   "url": "https://nepal.gov.np",
+   "scanned_at": "2026-12-22T19:38:53+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://nepal.gov.np/",
+   "status": 200,
+   "title": "Nepal Government Updates Portal",
+   "lang": "ne",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 13,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 28,
+   "incomplete": 4,
+   "score": 5,
+   "elements": 13,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NR",
+   "country": "Nauru",
+   "url": "http://www.naurugov.nr/",
+   "scanned_at": "2026-12-22T19:38:55+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.naurugov.nr/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "NZ",
+   "country": "New Zealand",
+   "url": "https://www.govt.nz/",
+   "scanned_at": "2026-12-22T19:38:56+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.govt.nz/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "OM",
+   "country": "Oman",
+   "url": "https://www.oman.om/",
+   "scanned_at": "2026-12-22T19:38:56+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.oman.om/",
+   "status": 200,
+   "title": "Site offline",
+   "lang": "",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    }
+   ],
+   "passes": 2,
+   "incomplete": 0,
+   "score": 10,
+   "elements": 2,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PE",
+   "country": "Peru",
+   "url": "https://www.gob.pe/",
+   "scanned_at": "2026-12-22T19:38:57+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gob.pe/",
+   "status": 200,
+   "title": "Plataforma del Estado Peruano",
+   "lang": "es-pe",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-parent",
+     "impact": "critical",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-parent?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 25,
+   "incomplete": 8,
+   "score": 15,
+   "elements": 5,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PH",
+   "country": "Philippines",
+   "url": "https://www.gov.ph",
+   "scanned_at": "2026-12-22T19:38:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.ph/",
+   "status": 200,
+   "title": "GOV.PH — Opening soon",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 11,
+   "incomplete": 0,
+   "score": 5,
+   "elements": 2,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PK",
+   "country": "Pakistan",
+   "url": "https://pakistan.gov.pk",
+   "scanned_at": "2026-12-22T19:38:59+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://pakistan.gov.pk/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PL",
+   "country": "Poland",
+   "url": "https://www.gov.pl/",
+   "scanned_at": "2026-12-22T19:39:01+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.pl/",
+   "status": 200,
+   "title": "Portal Gov.pl",
+   "lang": "pl-PL",
+   "https": true,
+   "violations": [],
+   "passes": 25,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PS",
+   "country": "Palestine",
+   "url": "https://president.ps/",
+   "scanned_at": "2026-12-22T19:39:03+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://president.ps/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PT",
+   "country": "Portugal",
+   "url": "https://portugal.gov.pt",
+   "scanned_at": "2026-12-22T19:39:04+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://portugal.gov.pt/gc25",
+   "status": 200,
+   "title": "XXV Governo Constitucional",
+   "lang": "pt",
+   "https": true,
+   "violations": [],
+   "passes": 23,
+   "incomplete": 4,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PW",
+   "country": "Palau",
+   "url": "https://www.palaugov.pw/",
+   "scanned_at": "2026-12-22T19:39:06+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.palaugov.pw/",
+   "status": 200,
+   "title": "PalauGov.pw – Your guide to finding and using Palau National Government services",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 22,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag141"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 2,
+   "score": 10,
+   "elements": 25,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "PY",
+   "country": "Paraguay",
+   "url": "https://www.paraguay.gov.py/",
+   "scanned_at": "2026-12-22T19:39:09+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.paraguay.gov.py/",
+   "status": 200,
+   "title": "Portal Paraguay | Informaciones y servicios orientados al ciudadano",
+   "lang": "es",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 35,
+   "elements": 8,
+   "by_impact": {
+    "critical": 2,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "QA",
+   "country": "Qatar",
+   "url": "https://www.diwan.gov.qa/",
+   "scanned_at": "2026-12-22T19:39:10+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.diwan.gov.qa/",
+   "status": 200,
+   "title": "الديوان الأميري في دولة قطر",
+   "lang": "ar",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 18,
+   "incomplete": 1,
+   "score": 35,
+   "elements": 13,
+   "by_impact": {
+    "critical": 2,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "RO",
+   "country": "Romania",
+   "url": "http://gov.ro/",
+   "scanned_at": "2026-12-22T19:39:12+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "RS",
+   "country": "Serbia",
+   "url": "https://www.srbija.gov.rs/",
+   "scanned_at": "2026-12-22T19:39:17+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.srbija.gov.rs/",
+   "status": 200,
+   "title": "Влада Републике Србије",
+   "lang": "sr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 17,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "scrollable-region-focusable",
+     "impact": "serious",
+     "help": "Scrollable region must have keyboard access",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag211",
+      "wcag213"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 37,
+   "by_impact": {
+    "critical": 0,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "RU",
+   "country": "Russia",
+   "url": "http://gov.ru/",
+   "scanned_at": "2026-12-22T19:39:25+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "http://gov.ru/",
+   "status": 200,
+   "title": "СЕРВЕР ОРГАНОВ ГОСУДАРСТВЕННОЙ ВЛАСТИ РОССИИ",
+   "lang": "",
+   "https": false,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 17,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag311"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 8,
+   "incomplete": 2,
+   "score": 30,
+   "elements": 25,
+   "by_impact": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "RW",
+   "country": "Rwanda",
+   "url": "https://www.gov.rw/",
+   "scanned_at": "2026-12-22T19:39:30+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.rw/",
+   "status": 200,
+   "title": "Welcome to Rwanda",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 16,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 22,
+   "incomplete": 1,
+   "score": 17,
+   "elements": 24,
+   "by_impact": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SA",
+   "country": "Saudi Arabia",
+   "url": "http://www.saudi.gov.sa",
+   "scanned_at": "2026-12-22T19:39:33+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.saudi.gov.sa/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SB",
+   "country": "Solomon Islands",
+   "url": "https://solomons.gov.sb",
+   "scanned_at": "2026-12-22T19:39:34+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://solomons.gov.sb/",
+   "status": 307,
+   "title": "Solomon Islands Government Services Portal",
+   "lang": "en-GB",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 128,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 14,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 143,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SC",
+   "country": "Seychelles",
+   "url": "https://egov.sc",
+   "scanned_at": "2026-12-22T19:39:44+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://egov.sc/",
+   "status": 200,
+   "title": "Home",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    }
+   ],
+   "passes": 22,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 4,
+   "by_impact": {
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SD",
+   "country": "Sudan",
+   "url": "http://www.sudan.gov.sd/",
+   "scanned_at": "2026-12-22T19:39:45+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "http://www.sudan.gov.sd/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SE",
+   "country": "Sweden",
+   "url": "https://government.se",
+   "scanned_at": "2026-12-22T19:39:50+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://government.se/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SG",
+   "country": "Singapore",
+   "url": "https://www.gov.sg/",
+   "scanned_at": "2026-12-22T19:39:55+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.sg/",
+   "status": 200,
+   "title": "Home | gov.sg",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 26,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SI",
+   "country": "Slovenia",
+   "url": "http://www.gov.si/",
+   "scanned_at": "2026-12-22T19:39:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.si/",
+   "status": 200,
+   "title": "Portal GOV.SI",
+   "lang": "sl",
+   "https": true,
+   "violations": [],
+   "passes": 28,
+   "incomplete": 2,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SK",
+   "country": "Slovakia",
+   "url": "https://www.vlada.gov.sk/",
+   "scanned_at": "2026-12-22T19:39:59+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.vlada.gov.sk/",
+   "status": 200,
+   "title": "Údržba systému",
+   "lang": "sk",
+   "https": true,
+   "violations": [],
+   "passes": 8,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SL",
+   "country": "Sierra Leone",
+   "url": "https://statehouse.gov.sl/",
+   "scanned_at": "2026-12-22T19:40:03+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://statehouse.gov.sl/",
+   "status": 200,
+   "title": "Home - Office of the President of Sierra Leone",
+   "lang": "en-US",
+   "https": true,
+   "violations": [],
+   "passes": 28,
+   "incomplete": 2,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SM",
+   "country": "San Marino",
+   "url": "https://www.gov.sm/",
+   "scanned_at": "2026-12-22T19:40:05+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.sm/",
+   "status": 200,
+   "title": "Home",
+   "lang": "it",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 5,
+   "elements": 6,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SN",
+   "country": "Senegal",
+   "url": "http://www.gouv.sn",
+   "scanned_at": "2026-12-22T19:40:05+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.gouv.sn/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SO",
+   "country": "Somalia",
+   "url": "https://www.somalia.gov.so",
+   "scanned_at": "2026-12-22T19:40:06+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.somalia.gov.so/",
+   "status": 200,
+   "title": "Federal Republic of Somalia - Federal Republic of Somalia",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 16,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 25,
+   "incomplete": 1,
+   "score": 15,
+   "elements": 19,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SR",
+   "country": "Suriname",
+   "url": "https://gov.sr/",
+   "scanned_at": "2026-12-22T19:40:09+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://gov.sr/",
+   "status": 200,
+   "title": "Home",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 1,
+   "score": 5,
+   "elements": 8,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ST",
+   "country": "São Tomé and Príncipe",
+   "url": "http://www.saotome.st/",
+   "scanned_at": "2026-12-22T19:40:13+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "http://www.saotome.st/",
+   "status": 200,
+   "title": "Sao tome e principe",
+   "lang": "en",
+   "https": false,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 27,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 13,
+   "incomplete": 2,
+   "score": 20,
+   "elements": 39,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SV",
+   "country": "El Salvador",
+   "url": "https://www.rree.gob.sv/",
+   "scanned_at": "2026-12-22T19:40:14+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://rree.gob.sv/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SY",
+   "country": "Syria",
+   "url": "http://www.egov.sy/",
+   "scanned_at": "2026-12-22T19:40:16+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.egov.sy/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "SZ",
+   "country": "Eswatini",
+   "url": "http://www.gov.sz/",
+   "scanned_at": "2026-12-22T19:40:18+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TG",
+   "country": "Togo",
+   "url": "https://www.republicoftogo.com",
+   "scanned_at": "2026-12-22T19:40:21+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.republicoftogo.com/",
+   "status": 200,
+   "title": "Home - République Togolaise",
+   "lang": "fr-FR",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 47,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 2,
+   "score": 25,
+   "elements": 59,
+   "by_impact": {
+    "critical": 1,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TH",
+   "country": "Thailand",
+   "url": "https://www.thaigov.go.th/",
+   "scanned_at": "2026-12-22T19:40:22+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.thaigov.go.th/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TL",
+   "country": "Timor-Leste",
+   "url": "https://timor-leste.gov.tl",
+   "scanned_at": "2026-12-22T19:40:24+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TM",
+   "country": "Turkmenistan",
+   "url": "http://www.turkmenistan.gov.tm/_eng/",
+   "scanned_at": "2026-12-22T19:40:26+00:00",
+   "ok": false,
+   "error": "HTTP 404",
+   "final_url": "https://www.turkmenistan.gov.tm/en/_eng",
+   "status": 404,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TN",
+   "country": "Tunisia",
+   "url": "http://www.tunisie.gov.tn/",
+   "scanned_at": "2026-12-22T19:40:26+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.tunisie.gov.tn/",
+   "status": 200,
+   "title": "الرئيسية - بوابة الحكومة التونسية",
+   "lang": "ar",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-input-field-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 14,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 30,
+   "incomplete": 2,
+   "score": 30,
+   "elements": 18,
+   "by_impact": {
+    "critical": 2,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TO",
+   "country": "Tonga",
+   "url": "http://www.mic.gov.to/",
+   "scanned_at": "2026-12-22T19:40:34+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TR",
+   "country": "Turkey",
+   "url": "https://www.turkiye.gov.tr/",
+   "scanned_at": "2026-12-22T19:41:12+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.turkiye.gov.tr/",
+   "status": 200,
+   "title": "e-Devlet Kapısı Devletin Kısayolu | www.türkiye.gov.tr",
+   "lang": "tr",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 6,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 33,
+   "incomplete": 2,
+   "score": 15,
+   "elements": 16,
+   "by_impact": {
+    "critical": 0,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TT",
+   "country": "Trinidad and Tobago",
+   "url": "http://www.gov.tt/",
+   "scanned_at": "2026-12-22T19:41:17+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://ttconnect.gov.tt/",
+   "status": 200,
+   "title": "ttconnect – Government at your service",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
+   "score": 5,
+   "elements": 3,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TW",
+   "country": "Taiwan",
+   "url": "https://www.gov.tw",
+   "scanned_at": "2026-12-22T19:41:21+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://www.gov.tw/",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "TZ",
+   "country": "Tanzania",
+   "url": "https://www.tanzania.go.tz/",
+   "scanned_at": "2026-12-22T19:41:24+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.tanzania.go.tz/",
+   "status": 200,
+   "title": "Tovuti Kuu ya Serikali | Mwanzo",
+   "lang": "sw",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag141"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 40,
+   "elements": 8,
+   "by_impact": {
+    "critical": 2,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "UA",
+   "country": "Ukraine",
+   "url": "https://www.kmu.gov.ua/",
+   "scanned_at": "2026-12-22T19:41:24+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.kmu.gov.ua/",
+   "status": 200,
+   "title": "Головна | Кабінет Міністрів України",
+   "lang": "uk",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 1,
+   "score": 10,
+   "elements": 4,
+   "by_impact": {
+    "critical": 0,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "UG",
+   "country": "Uganda",
+   "url": "http://www.statehouse.go.ug/",
+   "scanned_at": "2026-12-22T19:41:26+00:00",
+   "ok": false,
+   "error": "HTTP 526",
+   "final_url": "https://www.statehouse.go.ug/",
+   "status": 526,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
    "iso": "US",
    "country": "United States",
    "url": "https://www.usa.gov/",
-   "scanned_at": "2026-12-22T19:23:51+00:00",
+   "scanned_at": "2026-12-22T19:41:30+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.usa.gov/",
@@ -159,6 +7113,548 @@
    "https": true,
    "violations": [],
    "passes": 30,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "UY",
+   "country": "Uruguay",
+   "url": "https://www.gub.uy/",
+   "scanned_at": "2026-12-22T19:41:30+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gub.uy/",
+   "status": 200,
+   "title": "Sitio oficial de la República Oriental del Uruguay - GUB.UY",
+   "lang": "es",
+   "https": true,
+   "violations": [],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "UZ",
+   "country": "Uzbekistan",
+   "url": "https://www.gov.uz/en",
+   "scanned_at": "2026-12-22T19:41:34+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "https://gov.uz/en",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "VA",
+   "country": "Vatican City",
+   "url": "http://www.vaticanstate.va/es.html",
+   "scanned_at": "2026-12-22T19:41:34+00:00",
+   "ok": false,
+   "error": "HTTP 403",
+   "final_url": "http://www.vaticanstate.va/es.html",
+   "status": 403,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "VC",
+   "country": "Saint Vincent and the Grenadines",
+   "url": "https://www.gov.vc/",
+   "scanned_at": "2026-12-22T19:41:38+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.vc/",
+   "status": 200,
+   "title": "Government",
+   "lang": "en-GB",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 28,
+   "incomplete": 2,
+   "score": 25,
+   "elements": 23,
+   "by_impact": {
+    "critical": 1,
+    "serious": 3,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "VE",
+   "country": "Venezuela",
+   "url": "https://mppre.gob.ve/",
+   "scanned_at": "2026-12-22T19:41:40+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://mppre.gob.ve/",
+   "status": 200,
+   "title": "MPPRE | Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "score": 5,
+   "elements": 4,
+   "by_impact": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "VN",
+   "country": "Vietnam",
+   "url": "https://vietnam.gov.vn/",
+   "scanned_at": "2026-12-22T19:41:42+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://vietnam.gov.vn/",
+   "status": 200,
+   "title": "Viet Nam Goverment Portal",
+   "lang": "vi",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "marquee",
+     "impact": "serious",
+     "help": "<marquee> elements are deprecated and must not be used",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/marquee?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag222"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 19,
+   "incomplete": 1,
+   "score": 30,
+   "elements": 9,
+   "by_impact": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "VU",
+   "country": "Vanuatu",
+   "url": "https://www.gov.vu/",
+   "scanned_at": "2026-12-22T19:41:44+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.vu/",
+   "status": 200,
+   "title": "Government of Vanuatu",
+   "lang": "en-gb",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 11,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "WS",
+   "country": "Samoa",
+   "url": "http://www.samoagovt.ws/",
+   "scanned_at": "2026-12-22T19:41:47+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.samoagovt.ws/",
+   "status": 200,
+   "title": "Home - Government of Samoa",
+   "lang": "en-US",
+   "https": true,
+   "violations": [
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 21,
+   "incomplete": 1,
+   "score": 22,
+   "elements": 21,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 1,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "XK",
+   "country": "Kosovo",
+   "url": "http://www.rks-gov.net",
+   "scanned_at": "2026-12-22T19:41:50+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.rks-gov.net/",
+   "status": 200,
+   "title": "Platforma eKosova",
+   "lang": "sq-al",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 5,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 1,
+   "score": 20,
+   "elements": 9,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "YE",
+   "country": "Yemen",
+   "url": "http://www.yemen.gov.ye/",
+   "scanned_at": "2026-12-22T19:41:52+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ZA",
+   "country": "South Africa",
+   "url": "https://gov.za",
+   "scanned_at": "2026-12-22T19:41:57+00:00",
+   "ok": false,
+   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ZM",
+   "country": "Zambia",
+   "url": "http://www.statehouse.gov.zm",
+   "scanned_at": "2026-12-22T19:42:01+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.statehouse.gov.zm/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "ZW",
+   "country": "Zimbabwe",
+   "url": "https://www.zim.gov.zw/index.php/",
+   "scanned_at": "2026-12-22T19:42:01+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.zim.gov.zw/index.php/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
    "incomplete": 0,
    "score": 0,
    "elements": 0,
