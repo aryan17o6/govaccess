@@ -792,9 +792,9 @@
    "iso": "BE",
    "country": "Belgium",
    "url": "https://www.belgium.be/",
-   "scanned_at": "2026-12-22T20:12:51+00:00",
+   "scanned_at": "2026-12-22T20:28:52+00:00",
    "ok": false,
-   "error": "interstitial page instead of the home page (title: '', 183 characters)",
+   "error": "interstitial page instead of the home page (title: '', 0 characters)",
    "final_url": "https://www.belgium.be/",
    "status": 200,
    "title": "",
@@ -1586,9 +1586,9 @@
    "iso": "CI",
    "country": "Ivory Coast",
    "url": "https://www.gouv.ci",
-   "scanned_at": "2026-12-22T20:13:59+00:00",
+   "scanned_at": "2026-12-22T20:28:52+00:00",
    "ok": false,
-   "error": "interstitial page instead of the home page (title: \"Côte d'Ivoire - Portail officiel du Gouvernement :: Bienvenu\", 40 characters)",
+   "error": "interstitial page instead of the home page (title: \"Côte d'Ivoire - Portail officiel du Gouvernement :: Bienvenu\", 38 characters)",
    "final_url": "https://www.gouv.ci/",
    "status": 200,
    "title": "Côte d'Ivoire - Portail officiel du Gouvernement :: Bienvenue",
@@ -2174,29 +2174,52 @@
    "iso": "DE",
    "country": "Germany",
    "url": "https://verwaltung.bund.de",
-   "scanned_at": "2026-12-22T20:14:23+00:00",
-   "ok": false,
-   "error": "interstitial page instead of the home page (title: 'Bundesportal | start page', 0 characters)",
+   "scanned_at": "2026-12-22T20:28:52+00:00",
+   "ok": true,
+   "error": "",
    "final_url": "https://verwaltung.bund.de/portal/",
    "status": 200,
    "title": "Bundesportal | start page",
    "lang": "en",
    "https": true,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 2,
    "tried": [
     "https://verwaltung.bund.de"
    ],
-   "score": 0,
-   "elements": 0,
+   "score": 15,
+   "elements": 2,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 1,
+    "serious": 1,
     "moderate": 0,
     "minor": 0
    },
-   "failure": "the site showed a bot check, error or maintenance page instead of its home page"
+   "failure": ""
   },
   {
    "iso": "DJ",
@@ -5629,7 +5652,7 @@
    "iso": "MX",
    "country": "Mexico",
    "url": "https://www.gob.mx/",
-   "scanned_at": "2026-12-22T20:18:56+00:00",
+   "scanned_at": "2026-12-22T20:28:52+00:00",
    "ok": false,
    "error": "interstitial page instead of the home page (title: 'Challenge Validation', 0 characters)",
    "final_url": "https://www.gob.mx/",
@@ -6089,9 +6112,9 @@
    "iso": "OM",
    "country": "Oman",
    "url": "https://www.oman.om/",
-   "scanned_at": "2026-12-22T20:19:20+00:00",
+   "scanned_at": "2026-12-22T20:28:55+00:00",
    "ok": false,
-   "error": "interstitial page instead of the home page (title: 'Site offline', 219 characters)",
+   "error": "interstitial page instead of the home page (title: 'Site offline', 220 characters)",
    "final_url": "https://www.oman.om/",
    "status": 200,
    "title": "Site offline",
@@ -6168,41 +6191,29 @@
    "iso": "PH",
    "country": "Philippines",
    "url": "https://www.gov.ph",
-   "scanned_at": "2026-12-22T20:19:23+00:00",
-   "ok": true,
-   "error": "",
+   "scanned_at": "2026-12-22T20:28:55+00:00",
+   "ok": false,
+   "error": "interstitial page instead of the home page (title: 'GOV.PH — Opening soon', 363 characters)",
    "final_url": "https://www.gov.ph/",
    "status": 200,
    "title": "GOV.PH — Opening soon",
    "lang": "en",
    "https": true,
-   "violations": [
-    {
-     "rule": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
-     "elements": 2,
-     "wcag": [
-      "wcag2aa",
-      "wcag143"
-     ]
-    }
-   ],
-   "passes": 11,
+   "violations": [],
+   "passes": 0,
    "incomplete": 0,
    "tried": [
     "https://www.gov.ph"
    ],
-   "score": 5,
-   "elements": 2,
+   "score": 0,
+   "elements": 0,
    "by_impact": {
     "critical": 0,
-    "serious": 1,
+    "serious": 0,
     "moderate": 0,
     "minor": 0
    },
-   "failure": ""
+   "failure": "the site showed a bot check, error or maintenance page instead of its home page"
   },
   {
    "iso": "PK",
@@ -6457,29 +6468,86 @@
    "iso": "QA",
    "country": "Qatar",
    "url": "https://www.diwan.gov.qa/",
-   "scanned_at": "2026-12-22T20:19:36+00:00",
-   "ok": false,
-   "error": "interstitial page instead of the home page (title: '', 0 characters)",
+   "scanned_at": "2026-12-22T20:28:57+00:00",
+   "ok": true,
+   "error": "",
    "final_url": "https://www.diwan.gov.qa/",
    "status": 200,
-   "title": "",
+   "title": "الديوان الأميري في دولة قطر",
    "lang": "ar",
    "https": true,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 18,
+   "incomplete": 1,
    "tried": [
     "https://www.diwan.gov.qa/"
    ],
-   "score": 0,
-   "elements": 0,
+   "score": 35,
+   "elements": 13,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 2,
+    "serious": 3,
     "moderate": 0,
     "minor": 0
    },
-   "failure": "the site showed a bot check, error or maintenance page instead of its home page"
+   "failure": ""
   },
   {
    "iso": "RO",
@@ -6980,9 +7048,9 @@
    "iso": "SK",
    "country": "Slovakia",
    "url": "https://www.vlada.gov.sk/",
-   "scanned_at": "2026-12-22T20:20:31+00:00",
+   "scanned_at": "2026-12-22T20:28:58+00:00",
    "ok": false,
-   "error": "interstitial page instead of the home page (title: 'Údržba systému', 351 characters)",
+   "error": "interstitial page instead of the home page (title: 'Údržba systému', 331 characters)",
    "final_url": "https://www.vlada.gov.sk/",
    "status": 200,
    "title": "Údržba systému",
