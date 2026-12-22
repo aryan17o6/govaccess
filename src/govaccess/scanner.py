@@ -118,7 +118,8 @@ async def _scan_one(browser, axe_js: str, portal: dict, timeout_ms: int, check_r
         return res
     ua = (f"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
           f"Chrome/{browser.version} Safari/537.36 {UA_TOKEN}")
-    ctx = await browser.new_context(locale="en-US", viewport={"width": 1280, "height": 900}, user_agent=ua)
+    ctx = await browser.new_context(locale="en-US", viewport={"width": 1280, "height": 900}, user_agent=ua,
+                                    bypass_csp=True)  # many government sites block injected scripts
     page = await ctx.new_page()
     try:
         resp = await page.goto(portal["url"], wait_until="load", timeout=timeout_ms)

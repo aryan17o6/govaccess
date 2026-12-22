@@ -23,7 +23,8 @@ def portals(site_url):
     return [{"iso": "AA", "country": "Goodland", "url": site_url("good.html")},
             {"iso": "BB", "country": "Badland", "url": site_url("bad.html")},
             {"iso": "CC", "country": "Privateland", "url": site_url("private/page.html")},
-            {"iso": "DD", "country": "Nowhere", "url": site_url("missing.html")}]
+            {"iso": "DD", "country": "Nowhere", "url": site_url("missing.html")},
+            {"iso": "EE", "country": "Strictland", "url": site_url("csp.html")}]
 
 
 @pytest.fixture(scope="module")
@@ -41,6 +42,12 @@ def test_accessible_page_scores_better(results):
     assert bad.by_impact()["critical"] >= 2
 
 
+def test_strict_content_security_policy_is_handled(results):
+    r = results["EE"]
+    assert r.ok, r.error
+    assert "image-alt" in {v.rule for v in r.violations}
+
+
 def test_robots_txt_is_obeyed(results):
     assert not results["CC"].ok and "robots.txt" in results["CC"].error
 
@@ -51,12 +58,12 @@ def test_missing_page_is_reported(results):
 
 def test_ranking_and_outputs(results, tmp_path):
     ok = ranked(list(results.values()))
-    assert [r.iso for r in ok] == ["AA", "BB"]
+    assert [r.iso for r in ok][0] == "AA" and set(r.iso for r in ok) == {"AA", "BB", "EE"}
     save_scan(list(results.values()), tmp_path, "2026-12", "4.x")
     rows = list(csv.DictReader((tmp_path / "ranking.csv").open(encoding="utf-8")))
-    assert [r["iso"] for r in rows] == ["AA", "BB"] and rows[0]["rank"] == "1"
+    assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 3
     latest = json.loads((tmp_path / "latest.json").read_text("utf-8"))
-    assert len(latest["results"]) == 4 and latest["month"] == "2026-12"
+    assert len(latest["results"]) == 5 and latest["month"] == "2026-12"
     page = build_site(tmp_path, tmp_path / "site").read_text("utf-8")
     assert "Badland" in page and "Not checked this month" in page and "Read this first" in page
 
