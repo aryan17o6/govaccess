@@ -1,0 +1,8 @@
+# Run at https://query.wikidata.org/ and save as data/wikidata_snapshot.tsv (columns: iso, country, country_site, government_site)
+SELECT ?iso ?countryLabel (SAMPLE(?cs) AS ?countrySite) (SAMPLE(?gs) AS ?govSite) WHERE {
+  ?country wdt:P31 wd:Q3624078; wdt:P297 ?iso.
+  FILTER NOT EXISTS { ?country wdt:P576 ?end }
+  OPTIONAL { ?country p:P856 ?st. ?st ps:P856 ?cs. FILTER NOT EXISTS { ?st pq:P582 ?e } }
+  OPTIONAL { ?country wdt:P208 ?gov. ?gov wdt:P856 ?gs }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} GROUP BY ?iso ?countryLabel ORDER BY ?iso

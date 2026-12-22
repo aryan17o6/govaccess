@@ -1,0 +1,67 @@
+name: Monthly scan
+
+# On the 1st of every month (and on demand): check every government home page, commit the results,
+# and publish the ranking website.
+on:
+  schedule:
+    - cron: "11 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated ISO codes to scan (empty = all)"
+        required: false
+        default: ""
+
+concurrency:
+  group: monthly-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install --no-audit --no-fund
+      - run: pip install -e .
+      - run: playwright install --with-deps chromium
+      - name: Scan
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then
+            govaccess scan --only "${{ github.event.inputs.only }}"
+          else
+            govaccess scan
+          fi
+      - run: govaccess rank --top 200
+      - name: Commit results
+        run: |
+          git config user.name "govaccess bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scans data/latest.json data/ranking.csv
+          git diff --cached --quiet || git commit -m "data: scan $(date -u +%Y-%m)"
+          git push
+      - run: govaccess site --data data --out site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  pages:
+    needs: scan
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
