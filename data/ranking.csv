@@ -1,0 +1,4 @@
+rank,iso,country,url,final_url,issue_score,critical_rules,serious_rules,moderate_rules,minor_rules,elements_affected,failed_rules
+1,IN,India,https://www.india.gov.in/,https://www.india.gov.in/,0,0,0,0,0,0,
+2,US,United States,https://www.usa.gov/,https://www.usa.gov/,0,0,0,0,0,0,
+3,BR,Brazil,https://www.gov.br,https://www.gov.br/pt-br,20,1,2,0,0,13,button-name label-content-name-mismatch target-size

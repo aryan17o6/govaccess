@@ -1,0 +1,173 @@
+{
+ "month": "2026-12",
+ "axe_version": "4.14.1",
+ "wcag_tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa"
+ ],
+ "impact_weights": {
+  "critical": 10,
+  "serious": 5,
+  "moderate": 2,
+  "minor": 1
+ },
+ "results": [
+  {
+   "iso": "BR",
+   "country": "Brazil",
+   "url": "https://www.gov.br",
+   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.br/pt-br",
+   "status": 200,
+   "title": "GOV.BR",
+   "lang": "pt-br",
+   "https": true,
+   "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 32,
+   "incomplete": 2,
+   "score": 20,
+   "elements": 13,
+   "by_impact": {
+    "critical": 1,
+    "serious": 2,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "DE",
+   "country": "Germany",
+   "url": "https://verwaltung.bund.de",
+   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "ok": false,
+   "error": "Error: Page.add_script_tag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' 'nonce-r25tN6StHJDvNIQMmz5RrQ==' https://bundesportal.wpsanalytics.de/matomo.js",
+   "final_url": "https://verwaltung.bund.de/portal/",
+   "status": 200,
+   "title": "Bundesportal | start page",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "GB",
+   "country": "United Kingdom",
+   "url": "https://www.gov.uk/",
+   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "ok": false,
+   "error": "Error: Page.add_script_tag: Executing inline script violates the following Content Security Policy directive 'script-src 'self' www.google-analytics.com ssl.google-analytics.com stats.g.doubleclick.net www.g",
+   "final_url": "https://www.gov.uk/",
+   "status": 200,
+   "title": "Welcome to GOV.UK",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "IN",
+   "country": "India",
+   "url": "https://www.india.gov.in/",
+   "scanned_at": "2026-12-22T19:23:48+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.india.gov.in/",
+   "status": 200,
+   "title": "Home | National Portal of India",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 26,
+   "incomplete": 1,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  },
+  {
+   "iso": "US",
+   "country": "United States",
+   "url": "https://www.usa.gov/",
+   "scanned_at": "2026-12-22T19:23:51+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.usa.gov/",
+   "status": 200,
+   "title": "Making government services easier to find | USAGov",
+   "lang": "en",
+   "https": true,
+   "violations": [],
+   "passes": 30,
+   "incomplete": 0,
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   }
+  }
+ ]
+}
