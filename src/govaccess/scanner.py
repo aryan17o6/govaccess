@@ -141,10 +141,29 @@ async def _launch(pw):
 _INTERSTITIAL = re.compile(
     r"challenge|captcha|just a moment|attention required|are you (a )?human|verify(ing)? you|access denied|"
     r"request rejected|site (is )?offline|under maintenance|maintenance mode|temporarily unavailable|"
-    r"údržba|wartung|mantenimiento|maintenance|service unavailable|forbidden|not found|404|503",
+    r"údržba|wartung|mantenimiento|maintenance|service unavailable|forbidden|not found|404|503|"
+    r"coming soon|opening soon|under construction",
     re.I,
 )
 MIN_TEXT = 200  # characters of visible text a real government home page has at the very least
+
+# Visible text length, including text inside web components (shadow DOM), which innerText leaves out.
+_TEXT_LEN_JS = """() => {
+  const skip = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEMPLATE']);
+  let n = 0;
+  const walk = (root) => {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+    for (let node = w.currentNode; node; node = w.nextNode()) {
+      if (node.nodeType === 3) {
+        if (!skip.has(node.parentNode && node.parentNode.nodeName)) n += node.nodeValue.trim().length;
+      } else if (node.shadowRoot) {
+        walk(node.shadowRoot);
+      }
+    }
+  };
+  if (document.body) walk(document.body);
+  return n;
+}"""
 
 
 def interstitial(title: str, text_len: int) -> bool:
@@ -212,7 +231,7 @@ async def _scan_url(browser, axe_js: str, url: str, res: Result, timeout_ms: int
             return
         res.title = (await page.title())[:200]
         res.lang = (await page.evaluate("document.documentElement.getAttribute('lang') || ''"))[:20]
-        text_len = await page.evaluate("(document.body && document.body.innerText || '').trim().length")
+        text_len = await page.evaluate(_TEXT_LEN_JS)
         if interstitial(res.title, text_len):
             res.error = f"interstitial page instead of the home page (title: {res.title[:60]!r}, {text_len} characters)"
             return

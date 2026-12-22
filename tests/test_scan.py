@@ -25,7 +25,8 @@ def portals(site_url):
             {"iso": "CC", "country": "Privateland", "url": site_url("private/page.html")},
             {"iso": "DD", "country": "Nowhere", "url": site_url("missing.html")},
             {"iso": "EE", "country": "Strictland", "url": site_url("csp.html")},
-            {"iso": "GG", "country": "Challengeland", "url": site_url("challenge.html")}]
+            {"iso": "GG", "country": "Challengeland", "url": site_url("challenge.html")},
+            {"iso": "HH", "country": "Componentland", "url": site_url("shadow.html")}]
 
 
 @pytest.fixture(scope="module")
@@ -80,10 +81,14 @@ def test_bot_check_page_is_not_ranked(results):
     assert not g.ok and "bot check" in g.failure
 
 
+def test_text_inside_web_components_counts(results):
+    assert results["HH"].ok, results["HH"].error
+
+
 def test_interstitial_rules():
     from govaccess.scanner import interstitial
     assert interstitial("Challenge Validation", 5000) and interstitial("Údržba systému", 900)
-    assert interstitial("Home", 40)
+    assert interstitial("Home", 40) and interstitial("GOV.PH — Opening soon", 900)
     assert not interstitial("GOV.UK - The best place to find government services", 3000)
 
 
@@ -98,12 +103,12 @@ def test_missing_page_falls_back_to_home_page(results):
 
 def test_ranking_and_outputs(results, tmp_path):
     ok = ranked(list(results.values()))
-    assert [r.iso for r in ok][0] == "AA" and set(r.iso for r in ok) == {"AA", "BB", "DD", "EE"}
+    assert [r.iso for r in ok][0] == "AA" and set(r.iso for r in ok) == {"AA", "BB", "DD", "EE", "HH"}
     save_scan(list(results.values()), tmp_path, "2026-12", "4.x")
     rows = list(csv.DictReader((tmp_path / "ranking.csv").open(encoding="utf-8")))
-    assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 4
+    assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 5
     latest = json.loads((tmp_path / "latest.json").read_text("utf-8"))
-    assert len(latest["results"]) == 6 and latest["month"] == "2026-12"
+    assert len(latest["results"]) == 7 and latest["month"] == "2026-12"
     page = build_site(tmp_path, tmp_path / "site").read_text("utf-8")
     assert "Badland" in page and "Not checked this month" in page and "Read this first" in page
 

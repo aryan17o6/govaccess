@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Web component portal</title></head>
+<body><gov-app></gov-app>
+<script>
+customElements.define('gov-app', class extends HTMLElement {
+  connectedCallback() {
+    const r = this.attachShadow({mode: 'open'});
+    r.innerHTML = '<main><h1>Federal portal</h1><p>' + 'Government services, information and guidance for citizens and businesses. '.repeat(5) + '</p></main>';
+  }
+});
+</script></body></html>
