@@ -24,7 +24,8 @@ def portals(site_url):
             {"iso": "BB", "country": "Badland", "url": site_url("bad.html")},
             {"iso": "CC", "country": "Privateland", "url": site_url("private/page.html")},
             {"iso": "DD", "country": "Nowhere", "url": site_url("missing.html")},
-            {"iso": "EE", "country": "Strictland", "url": site_url("csp.html")}]
+            {"iso": "EE", "country": "Strictland", "url": site_url("csp.html")},
+            {"iso": "GG", "country": "Challengeland", "url": site_url("challenge.html")}]
 
 
 @pytest.fixture(scope="module")
@@ -74,6 +75,18 @@ def test_refusal_is_not_worked_around(tmp_path):
     assert not any(k in "HTTP 403" for k in _TRY_NEXT) and not any(k in "robots.txt" for k in _TRY_NEXT)
 
 
+def test_bot_check_page_is_not_ranked(results):
+    g = results["GG"]
+    assert not g.ok and "bot check" in g.failure
+
+
+def test_interstitial_rules():
+    from govaccess.scanner import interstitial
+    assert interstitial("Challenge Validation", 5000) and interstitial("Údržba systému", 900)
+    assert interstitial("Home", 40)
+    assert not interstitial("GOV.UK - The best place to find government services", 3000)
+
+
 def test_robots_txt_is_obeyed(results):
     assert not results["CC"].ok and "robots.txt" in results["CC"].error
 
@@ -90,7 +103,7 @@ def test_ranking_and_outputs(results, tmp_path):
     rows = list(csv.DictReader((tmp_path / "ranking.csv").open(encoding="utf-8")))
     assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 4
     latest = json.loads((tmp_path / "latest.json").read_text("utf-8"))
-    assert len(latest["results"]) == 5 and latest["month"] == "2026-12"
+    assert len(latest["results"]) == 6 and latest["month"] == "2026-12"
     page = build_site(tmp_path, tmp_path / "site").read_text("utf-8")
     assert "Badland" in page and "Not checked this month" in page and "Read this first" in page
 

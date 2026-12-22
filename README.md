@@ -20,7 +20,8 @@ Government websites are where people pay taxes, apply for benefits and find out 
 3. **The score.** Each failed rule counts once, weighted by axe-core's impact: critical 10, serious 5, moderate 2, minor 1. **Lower is better.** Ties are broken by the number of page elements affected.
 4. **Politeness.** robots.txt is obeyed. Each site gets one page load a month. Requests say who is asking: `govaccess/<version> (+https://github.com/aryan17o6/govaccess)`.
 5. **Refusals are respected.** A site that answers 401, 403 or 429, or whose robots.txt disallows the page, is listed as "refused automated access" and left alone. It is never retried with another identity or from another address.
-6. **Outdated addresses.** Wikidata links are sometimes old. If an address no longer exists (domain not found, 404, connection refused, invalid certificate or time-out), the scanner tries the site's home page, then the same address over HTTPS, then the other official address Wikidata lists, and records every address it tried. Sites that still cannot be checked are listed with the reason, such as an invalid HTTPS certificate, which is useful to know in itself.
+6. **Stand-in pages are not ranked.** If a site shows a bot check, CAPTCHA, maintenance or error screen instead of its home page (or a page with almost no text), the country is listed as not checked. Bot checks are never solved or bypassed.
+7. **Outdated addresses.** Wikidata links are sometimes old. If an address no longer exists (domain not found, 404, connection refused, invalid certificate or time-out), the scanner tries the site's home page, then the same address over HTTPS, then the other official address Wikidata lists, and records every address it tried. Sites that still cannot be checked are listed with the reason, such as an invalid HTTPS certificate, which is useful to know in itself.
 
 ## Data
 

@@ -8,6 +8,7 @@ from __future__ import annotations
 import asyncio
 import datetime as dt
 import os
+import re
 import shutil
 import urllib.request
 import urllib.robotparser
@@ -56,6 +57,8 @@ class Result:
         e = self.error
         if self.ok or not e:
             return ""
+        if e.startswith("interstitial"):
+            return "the site showed a bot check, error or maintenance page instead of its home page"
         if "robots.txt" in e:
             return "robots.txt asks automated tools not to load this page"
         if e.startswith(("HTTP 401", "HTTP 403", "HTTP 429")):
@@ -133,6 +136,21 @@ async def _launch(pw):
         return await pw.chromium.launch(headless=True, executable_path=exe, args=["--no-sandbox"])
 
 
+# Pages that stand in for the real home page: bot checks, maintenance and error screens. They are
+# reported as "not checked" (and never solved or bypassed), so they cannot rank as accessible.
+_INTERSTITIAL = re.compile(
+    r"challenge|captcha|just a moment|attention required|are you (a )?human|verify(ing)? you|access denied|"
+    r"request rejected|site (is )?offline|under maintenance|maintenance mode|temporarily unavailable|"
+    r"údržba|wartung|mantenimiento|maintenance|service unavailable|forbidden|not found|404|503",
+    re.I,
+)
+MIN_TEXT = 200  # characters of visible text a real government home page has at the very least
+
+
+def interstitial(title: str, text_len: int) -> bool:
+    return bool(_INTERSTITIAL.search(title or "")) or text_len < MIN_TEXT
+
+
 # Errors after which another address for the same government is worth trying. A refusal (403/429)
 # or a robots.txt rule is respected and never worked around.
 _TRY_NEXT = ("ERR_NAME_NOT_RESOLVED", "ERR_CONNECTION_REFUSED", "ERR_CONNECTION_RESET", "ERR_CERT",
@@ -194,6 +212,10 @@ async def _scan_url(browser, axe_js: str, url: str, res: Result, timeout_ms: int
             return
         res.title = (await page.title())[:200]
         res.lang = (await page.evaluate("document.documentElement.getAttribute('lang') || ''"))[:20]
+        text_len = await page.evaluate("(document.body && document.body.innerText || '').trim().length")
+        if interstitial(res.title, text_len):
+            res.error = f"interstitial page instead of the home page (title: {res.title[:60]!r}, {text_len} characters)"
+            return
         await page.add_script_tag(content=axe_js)
         out = await page.evaluate(
             """async (tags) => {
