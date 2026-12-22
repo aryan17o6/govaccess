@@ -19,7 +19,7 @@
    "iso": "AD",
    "country": "Andorra",
    "url": "https://www.govern.ad/",
-   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "scanned_at": "2026-12-22T19:55:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.govern.ad/ca/inici",
@@ -76,6 +76,9 @@
    ],
    "passes": 30,
    "incomplete": 2,
+   "tried": [
+    "https://www.govern.ad/"
+   ],
    "score": 30,
    "elements": 22,
    "by_impact": {
@@ -83,15 +86,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AE",
    "country": "United Arab Emirates",
    "url": "https://u.ae",
-   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "scanned_at": "2026-12-22T19:55:50+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -100,6 +104,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://u.ae"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -107,13 +114,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "AF",
    "country": "Afghanistan",
    "url": "https://alemarahenglish.af/",
-   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "scanned_at": "2026-12-22T19:55:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.alemarahenglish.af/",
@@ -192,6 +200,9 @@
    ],
    "passes": 30,
    "incomplete": 3,
+   "tried": [
+    "https://alemarahenglish.af/"
+   ],
    "score": 35,
    "elements": 118,
    "by_impact": {
@@ -199,15 +210,16 @@
     "serious": 5,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AG",
    "country": "Antigua and Barbuda",
    "url": "http://www.ab.gov.ag",
-   "scanned_at": "2026-12-22T19:32:59+00:00",
+   "scanned_at": "2026-12-22T19:55:50+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ab.gov.ag/",
+   "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.ab.gov.ag/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -216,6 +228,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.ab.gov.ag",
+    "https://www.ab.gov.ag"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -223,37 +239,88 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site's HTTPS certificate is not valid"
   },
   {
    "iso": "AL",
    "country": "Albania",
    "url": "http://www.e-albania.al",
-   "scanned_at": "2026-12-22T19:33:00+00:00",
-   "ok": false,
-   "error": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.e-albania.al/",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "scanned_at": "2026-12-22T19:55:51+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://e-albania.al/",
+   "status": 200,
+   "title": "Faqja kryesore - eAlbania",
+   "lang": "sq-AL",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-children?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "aria-roles",
+     "impact": "critical",
+     "help": "ARIA roles used must conform to valid values",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-roles?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    }
+   ],
+   "passes": 33,
+   "incomplete": 5,
+   "tried": [
+    "http://www.e-albania.al",
+    "https://www.e-albania.al"
+   ],
+   "score": 30,
+   "elements": 13,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 2,
+    "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AM",
    "country": "Armenia",
    "url": "https://e-gov.am",
-   "scanned_at": "2026-12-22T19:33:01+00:00",
+   "scanned_at": "2026-12-22T19:55:57+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://e-gov.am/",
@@ -264,6 +331,9 @@
    "violations": [],
    "passes": 13,
    "incomplete": 1,
+   "tried": [
+    "https://e-gov.am"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -271,13 +341,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AO",
    "country": "Angola",
    "url": "https://www.governo.gov.ao/",
-   "scanned_at": "2026-12-22T19:33:06+00:00",
+   "scanned_at": "2026-12-22T19:56:00+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.governo.gov.ao/",
@@ -312,6 +383,9 @@
    ],
    "passes": 16,
    "incomplete": 1,
+   "tried": [
+    "https://www.governo.gov.ao/"
+   ],
    "score": 10,
    "elements": 27,
    "by_impact": {
@@ -319,13 +393,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AR",
    "country": "Argentina",
    "url": "https://www.argentina.gob.ar/",
-   "scanned_at": "2026-12-22T19:33:07+00:00",
+   "scanned_at": "2026-12-22T19:56:02+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.argentina.gob.ar/",
@@ -336,6 +411,9 @@
    "violations": [],
    "passes": 29,
    "incomplete": 0,
+   "tried": [
+    "https://www.argentina.gob.ar/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -343,13 +421,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AT",
    "country": "Austria",
    "url": "https://www.oesterreich.gv.at/en",
-   "scanned_at": "2026-12-22T19:33:10+00:00",
+   "scanned_at": "2026-12-22T19:56:02+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.oesterreich.gv.at/en",
@@ -383,6 +462,9 @@
    ],
    "passes": 31,
    "incomplete": 1,
+   "tried": [
+    "https://www.oesterreich.gv.at/en"
+   ],
    "score": 15,
    "elements": 5,
    "by_impact": {
@@ -390,13 +472,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AU",
    "country": "Australia",
    "url": "https://www.australia.gov.au/",
-   "scanned_at": "2026-12-22T19:33:11+00:00",
+   "scanned_at": "2026-12-22T19:56:06+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://my.gov.au/en/services?redirectFrom=australia.gov.au",
@@ -441,6 +524,9 @@
    ],
    "passes": 26,
    "incomplete": 1,
+   "tried": [
+    "https://www.australia.gov.au/"
+   ],
    "score": 22,
    "elements": 6,
    "by_impact": {
@@ -448,13 +534,14 @@
     "serious": 0,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "AZ",
    "country": "Azerbaijan",
    "url": "http://mfa.gov.az/en",
-   "scanned_at": "2026-12-22T19:33:15+00:00",
+   "scanned_at": "2026-12-22T19:56:08+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://mfa.gov.az/en",
@@ -511,6 +598,9 @@
    ],
    "passes": 26,
    "incomplete": 2,
+   "tried": [
+    "http://mfa.gov.az/en"
+   ],
    "score": 25,
    "elements": 41,
    "by_impact": {
@@ -518,15 +608,16 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BA",
    "country": "Bosnia and Herzegovina",
    "url": "https://www.vijeceministara.gov.ba/",
-   "scanned_at": "2026-12-22T19:33:16+00:00",
+   "scanned_at": "2026-12-22T19:56:10+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -535,6 +626,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.vijeceministara.gov.ba/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -542,13 +636,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "BB",
    "country": "Barbados",
    "url": "https://www.gov.bb/",
-   "scanned_at": "2026-12-22T19:33:18+00:00",
+   "scanned_at": "2026-12-22T19:56:10+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.bb/",
@@ -605,6 +700,9 @@
    ],
    "passes": 21,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.bb/"
+   ],
    "score": 30,
    "elements": 22,
    "by_impact": {
@@ -612,13 +710,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BD",
    "country": "Bangladesh",
    "url": "https://bangladesh.gov.bd/index.php",
-   "scanned_at": "2026-12-22T19:33:22+00:00",
+   "scanned_at": "2026-12-22T19:56:14+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://bangladesh.gov.bd/",
@@ -664,6 +763,9 @@
    ],
    "passes": 18,
    "incomplete": 1,
+   "tried": [
+    "https://bangladesh.gov.bd/index.php"
+   ],
    "score": 20,
    "elements": 5,
    "by_impact": {
@@ -671,13 +773,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BE",
    "country": "Belgium",
    "url": "https://www.belgium.be/",
-   "scanned_at": "2026-12-22T19:33:28+00:00",
+   "scanned_at": "2026-12-22T19:56:19+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.belgium.be/",
@@ -733,6 +836,9 @@
    ],
    "passes": 8,
    "incomplete": 1,
+   "tried": [
+    "https://www.belgium.be/"
+   ],
    "score": 30,
    "elements": 4,
    "by_impact": {
@@ -740,13 +846,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BF",
    "country": "Burkina Faso",
    "url": "https://www.gouvernement.gov.bf/accueil",
-   "scanned_at": "2026-12-22T19:33:33+00:00",
+   "scanned_at": "2026-12-22T19:56:23+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://gouvernement.gov.bf/",
@@ -792,6 +899,9 @@
    ],
    "passes": 31,
    "incomplete": 1,
+   "tried": [
+    "https://www.gouvernement.gov.bf/accueil"
+   ],
    "score": 15,
    "elements": 43,
    "by_impact": {
@@ -799,13 +909,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BG",
    "country": "Bulgaria",
    "url": "http://www.government.bg/",
-   "scanned_at": "2026-12-22T19:33:37+00:00",
+   "scanned_at": "2026-12-22T19:56:27+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.government.bg/",
@@ -862,6 +973,9 @@
    ],
    "passes": 15,
    "incomplete": 1,
+   "tried": [
+    "http://www.government.bg/"
+   ],
    "score": 22,
    "elements": 10,
    "by_impact": {
@@ -869,13 +983,14 @@
     "serious": 2,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BH",
    "country": "Bahrain",
    "url": "https://www.bahrain.bh",
-   "scanned_at": "2026-12-22T19:33:44+00:00",
+   "scanned_at": "2026-12-22T19:56:34+00:00",
    "ok": false,
    "error": "robots.txt does not allow this page; not scanned",
    "final_url": "",
@@ -886,6 +1001,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.bahrain.bh"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -893,15 +1011,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "robots.txt asks automated tools not to load this page"
   },
   {
    "iso": "BI",
    "country": "Burundi",
    "url": "http://www.burundi-gov.bi/",
-   "scanned_at": "2026-12-22T19:33:44+00:00",
+   "scanned_at": "2026-12-22T19:56:34+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.burundi-gov.bi/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.burundi-gov.bi/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -910,6 +1029,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.burundi-gov.bi/",
+    "https://www.burundi-gov.bi/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -917,13 +1040,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "BJ",
    "country": "Benin",
    "url": "https://www.gouv.bj/",
-   "scanned_at": "2026-12-22T19:33:46+00:00",
+   "scanned_at": "2026-12-22T19:56:52+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gouv.bj/",
@@ -980,6 +1104,9 @@
    ],
    "passes": 17,
    "incomplete": 1,
+   "tried": [
+    "https://www.gouv.bj/"
+   ],
    "score": 22,
    "elements": 31,
    "by_impact": {
@@ -987,37 +1114,122 @@
     "serious": 2,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BN",
    "country": "Brunei",
    "url": "https://www.gov.bn/bm/Home.aspx",
-   "scanned_at": "2026-12-22T19:33:57+00:00",
-   "ok": false,
-   "error": "HTTP 404",
-   "final_url": "https://www.gov.bn/bm/Home.aspx",
-   "status": 404,
-   "title": "",
-   "lang": "",
+   "scanned_at": "2026-12-22T19:56:53+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.bn/",
+   "status": 200,
+   "title": "GOV.BN |",
+   "lang": "en-US",
    "https": true,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 20,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag21a",
+      "wcag253"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 15,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    },
+    {
+     "rule": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag144"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 2,
+   "tried": [
+    "https://www.gov.bn/bm/Home.aspx",
+    "https://www.gov.bn/"
+   ],
+   "score": 42,
+   "elements": 41,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
-    "moderate": 0,
+    "critical": 2,
+    "serious": 4,
+    "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BR",
    "country": "Brazil",
    "url": "https://www.gov.br",
-   "scanned_at": "2026-12-22T19:33:59+00:00",
+   "scanned_at": "2026-12-22T19:56:59+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.br/pt-br",
@@ -1062,6 +1274,9 @@
    ],
    "passes": 32,
    "incomplete": 2,
+   "tried": [
+    "https://www.gov.br"
+   ],
    "score": 20,
    "elements": 13,
    "by_impact": {
@@ -1069,13 +1284,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BS",
    "country": "The Bahamas",
    "url": "https://www.bahamas.gov.bs/",
-   "scanned_at": "2026-12-22T19:33:59+00:00",
+   "scanned_at": "2026-12-22T19:57:03+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.bahamas.gov.bs/",
@@ -1109,6 +1325,9 @@
    ],
    "passes": 34,
    "incomplete": 1,
+   "tried": [
+    "https://www.bahamas.gov.bs/"
+   ],
    "score": 10,
    "elements": 81,
    "by_impact": {
@@ -1116,15 +1335,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "BT",
    "country": "Bhutan",
    "url": "http://www.bhutan.gov.bt",
-   "scanned_at": "2026-12-22T19:34:07+00:00",
+   "scanned_at": "2026-12-22T19:57:09+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -1133,6 +1353,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.bhutan.gov.bt",
+    "https://www.bhutan.gov.bt"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1140,13 +1364,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "BW",
    "country": "Botswana",
    "url": "https://gov.bw/",
-   "scanned_at": "2026-12-22T19:34:09+00:00",
+   "scanned_at": "2026-12-22T19:57:11+00:00",
    "ok": false,
    "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://gov.bw/",
    "final_url": "",
@@ -1157,6 +1382,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://gov.bw/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1164,13 +1392,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site's HTTPS certificate is not valid"
   },
   {
    "iso": "BY",
    "country": "Belarus",
    "url": "http://government.gov.by/by/",
-   "scanned_at": "2026-12-22T19:34:09+00:00",
+   "scanned_at": "2026-12-22T19:57:12+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "http://government.gov.by/by/",
@@ -1181,6 +1410,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://government.gov.by/by/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1188,13 +1420,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "BZ",
    "country": "Belize",
    "url": "http://www.belize.gov.bz/",
-   "scanned_at": "2026-12-22T19:34:11+00:00",
+   "scanned_at": "2026-12-22T19:57:13+00:00",
    "ok": false,
    "error": "HTTP 503",
    "final_url": "https://www.belize.gov.bz/",
@@ -1205,6 +1438,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.belize.gov.bz/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1212,13 +1448,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site returned a server error"
   },
   {
    "iso": "CA",
    "country": "Canada",
    "url": "https://www.canada.ca/en.html",
-   "scanned_at": "2026-12-22T19:34:13+00:00",
+   "scanned_at": "2026-12-22T19:57:16+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.canada.ca/en.html",
@@ -1229,6 +1466,9 @@
    "violations": [],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "https://www.canada.ca/en.html"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1236,13 +1476,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CG",
    "country": "Republic of the Congo",
    "url": "https://gouvernement.cg/",
-   "scanned_at": "2026-12-22T19:34:14+00:00",
+   "scanned_at": "2026-12-22T19:57:16+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://gouvernement.cg/",
@@ -1299,6 +1540,9 @@
    ],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://gouvernement.cg/"
+   ],
    "score": 17,
    "elements": 18,
    "by_impact": {
@@ -1306,13 +1550,14 @@
     "serious": 3,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CH",
    "country": "Switzerland",
    "url": "https://www.admin.ch/gov/en/start.html",
-   "scanned_at": "2026-12-22T19:34:17+00:00",
+   "scanned_at": "2026-12-22T19:57:26+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.admin.ch/en",
@@ -1357,6 +1602,9 @@
    ],
    "passes": 34,
    "incomplete": 1,
+   "tried": [
+    "https://www.admin.ch/gov/en/start.html"
+   ],
    "score": 15,
    "elements": 3,
    "by_impact": {
@@ -1364,13 +1612,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CI",
    "country": "Ivory Coast",
    "url": "https://www.gouv.ci",
-   "scanned_at": "2026-12-22T19:34:22+00:00",
+   "scanned_at": "2026-12-22T19:57:30+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gouv.ci/",
@@ -1393,6 +1642,9 @@
    ],
    "passes": 12,
    "incomplete": 2,
+   "tried": [
+    "https://www.gouv.ci"
+   ],
    "score": 5,
    "elements": 1,
    "by_impact": {
@@ -1400,13 +1652,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CL",
    "country": "Chile",
    "url": "https://www.gob.cl/",
-   "scanned_at": "2026-12-22T19:34:27+00:00",
+   "scanned_at": "2026-12-22T19:57:30+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.gob.cl/",
@@ -1417,6 +1670,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gob.cl/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1424,13 +1680,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "CM",
    "country": "Cameroon",
    "url": "https://www.prc.cm",
-   "scanned_at": "2026-12-22T19:34:30+00:00",
+   "scanned_at": "2026-12-22T19:57:33+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.prc.cm/fr/",
@@ -1476,6 +1733,9 @@
    ],
    "passes": 17,
    "incomplete": 1,
+   "tried": [
+    "https://www.prc.cm"
+   ],
    "score": 20,
    "elements": 54,
    "by_impact": {
@@ -1483,13 +1743,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CN",
    "country": "People's Republic of China",
    "url": "https://www.gov.cn/",
-   "scanned_at": "2026-12-22T19:34:33+00:00",
+   "scanned_at": "2026-12-22T19:57:34+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.cn/",
@@ -1612,6 +1873,9 @@
    ],
    "passes": 21,
    "incomplete": 2,
+   "tried": [
+    "https://www.gov.cn/"
+   ],
    "score": 72,
    "elements": 46,
    "by_impact": {
@@ -1619,13 +1883,14 @@
     "serious": 4,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CO",
    "country": "Colombia",
    "url": "https://www.gov.co/",
-   "scanned_at": "2026-12-22T19:34:38+00:00",
+   "scanned_at": "2026-12-22T19:57:37+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.co/#_=_",
@@ -1636,6 +1901,9 @@
    "violations": [],
    "passes": 25,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.co/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1643,13 +1911,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CR",
    "country": "Costa Rica",
    "url": "https://www.presidencia.go.cr/",
-   "scanned_at": "2026-12-22T19:34:40+00:00",
+   "scanned_at": "2026-12-22T19:57:41+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.presidencia.go.cr/",
@@ -1684,6 +1953,9 @@
    ],
    "passes": 24,
    "incomplete": 2,
+   "tried": [
+    "https://www.presidencia.go.cr/"
+   ],
    "score": 15,
    "elements": 13,
    "by_impact": {
@@ -1691,13 +1963,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CU",
    "country": "Cuba",
    "url": "http://www.cuba.cu",
-   "scanned_at": "2026-12-22T19:34:43+00:00",
+   "scanned_at": "2026-12-22T19:57:42+00:00",
    "ok": true,
    "error": "",
    "final_url": "http://www.cuba.cu/",
@@ -1787,6 +2060,9 @@
    ],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "http://www.cuba.cu"
+   ],
    "score": 45,
    "elements": 21,
    "by_impact": {
@@ -1794,61 +2070,43 @@
     "serious": 5,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CV",
    "country": "Cape Verde",
    "url": "http://www.governo.cv",
-   "scanned_at": "2026-12-22T19:34:44+00:00",
-   "ok": true,
-   "error": "",
-   "final_url": "https://www.governo.cv/",
-   "status": 200,
-   "title": "Página Oficial do Governo de Cabo Verde",
-   "lang": "pt-PT",
-   "https": true,
-   "violations": [
-    {
-     "rule": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
-     "elements": 14,
-     "wcag": [
-      "wcag2aa",
-      "wcag143"
-     ]
-    },
-    {
-     "rule": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
-     "elements": 17,
-     "wcag": [
-      "wcag2a",
-      "wcag244",
-      "wcag412"
-     ]
-    }
+   "scanned_at": "2026-12-22T19:57:44+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.governo.cv/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "tried": [
+    "http://www.governo.cv",
+    "https://www.governo.cv"
    ],
-   "passes": 30,
-   "incomplete": 1,
-   "score": 10,
-   "elements": 31,
+   "score": 0,
+   "elements": 0,
    "by_impact": {
     "critical": 0,
-    "serious": 2,
+    "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "CY",
    "country": "Cyprus",
    "url": "http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en",
-   "scanned_at": "2026-12-22T19:34:44+00:00",
+   "scanned_at": "2026-12-22T19:57:45+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.cy/",
@@ -1893,6 +2151,9 @@
    ],
    "passes": 25,
    "incomplete": 2,
+   "tried": [
+    "http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en"
+   ],
    "score": 20,
    "elements": 5,
    "by_impact": {
@@ -1900,13 +2161,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "CZ",
    "country": "Czech Republic",
    "url": "https://vlada.gov.cz/",
-   "scanned_at": "2026-12-22T19:34:51+00:00",
+   "scanned_at": "2026-12-22T19:57:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://vlada.gov.cz/",
@@ -1917,6 +2179,9 @@
    "violations": [],
    "passes": 29,
    "incomplete": 4,
+   "tried": [
+    "https://vlada.gov.cz/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -1924,13 +2189,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "DE",
    "country": "Germany",
    "url": "https://verwaltung.bund.de",
-   "scanned_at": "2026-12-22T19:34:52+00:00",
+   "scanned_at": "2026-12-22T19:57:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://verwaltung.bund.de/portal/",
@@ -1964,6 +2230,9 @@
    ],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "https://verwaltung.bund.de"
+   ],
    "score": 15,
    "elements": 2,
    "by_impact": {
@@ -1971,13 +2240,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "DJ",
    "country": "Djibouti",
    "url": "https://www.presidence.dj/",
-   "scanned_at": "2026-12-22T19:34:56+00:00",
+   "scanned_at": "2026-12-22T19:57:52+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.presidence.dj/",
@@ -2023,6 +2293,9 @@
    ],
    "passes": 25,
    "incomplete": 1,
+   "tried": [
+    "https://www.presidence.dj/"
+   ],
    "score": 15,
    "elements": 11,
    "by_impact": {
@@ -2030,13 +2303,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "DM",
    "country": "Dominica",
    "url": "http://www.dominica.gov.dm/",
-   "scanned_at": "2026-12-22T19:34:58+00:00",
+   "scanned_at": "2026-12-22T19:57:55+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.dominica.gov.dm/",
@@ -2081,6 +2355,9 @@
    ],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "http://www.dominica.gov.dm/"
+   ],
    "score": 25,
    "elements": 14,
    "by_impact": {
@@ -2088,13 +2365,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "DZ",
    "country": "Algeria",
    "url": "http://www.premier-ministre.gov.dz/fr",
-   "scanned_at": "2026-12-22T19:34:58+00:00",
+   "scanned_at": "2026-12-22T19:57:56+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://premier-ministre.gov.dz/ar",
@@ -2128,6 +2406,9 @@
    ],
    "passes": 24,
    "incomplete": 1,
+   "tried": [
+    "http://www.premier-ministre.gov.dz/fr"
+   ],
    "score": 10,
    "elements": 7,
    "by_impact": {
@@ -2135,37 +2416,89 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "EC",
    "country": "Ecuador",
    "url": "http://www.gob.ec/",
-   "scanned_at": "2026-12-22T19:35:04+00:00",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "scanned_at": "2026-12-22T19:58:01+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gob.ec/",
+   "status": 200,
+   "title": "Inicio | Ecuador - Guía Oficial de Trámites y Servicios",
+   "lang": "es",
+   "https": true,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 4,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    }
+   ],
+   "passes": 26,
+   "incomplete": 1,
+   "tried": [
+    "http://www.gob.ec/",
+    "https://www.gob.ec/"
+   ],
+   "score": 25,
+   "elements": 10,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 1,
+    "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "EE",
    "country": "Estonia",
    "url": "https://valitsus.ee/",
-   "scanned_at": "2026-12-22T19:35:06+00:00",
+   "scanned_at": "2026-12-22T19:58:01+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://valitsus.ee/",
@@ -2200,6 +2533,9 @@
    ],
    "passes": 28,
    "incomplete": 2,
+   "tried": [
+    "https://valitsus.ee/"
+   ],
    "score": 15,
    "elements": 2,
    "by_impact": {
@@ -2207,13 +2543,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "EG",
    "country": "Egypt",
    "url": "https://www.cabinet.gov.eg/",
-   "scanned_at": "2026-12-22T19:35:08+00:00",
+   "scanned_at": "2026-12-22T19:58:07+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.cabinet.gov.eg/",
@@ -2292,6 +2629,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.cabinet.gov.eg/"
+   ],
    "score": 40,
    "elements": 40,
    "by_impact": {
@@ -2299,13 +2639,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ER",
    "country": "Eritrea",
    "url": "http://www.shabait.com/index.php",
-   "scanned_at": "2026-12-22T19:35:13+00:00",
+   "scanned_at": "2026-12-22T19:58:12+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://shabait.com/",
@@ -2351,6 +2692,9 @@
    ],
    "passes": 23,
    "incomplete": 1,
+   "tried": [
+    "http://www.shabait.com/index.php"
+   ],
    "score": 15,
    "elements": 56,
    "by_impact": {
@@ -2358,13 +2702,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ES",
    "country": "Spain",
    "url": "https://administracion.gob.es/",
-   "scanned_at": "2026-12-22T19:35:13+00:00",
+   "scanned_at": "2026-12-22T19:58:16+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://administracion.gob.es/",
@@ -2375,6 +2720,9 @@
    "violations": [],
    "passes": 22,
    "incomplete": 2,
+   "tried": [
+    "https://administracion.gob.es/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2382,13 +2730,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ET",
    "country": "Ethiopia",
    "url": "https://www.pmo.gov.et/",
-   "scanned_at": "2026-12-22T19:35:17+00:00",
+   "scanned_at": "2026-12-22T19:58:20+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.pmo.gov.et/",
@@ -2397,6 +2746,17 @@
    "lang": "en",
    "https": true,
    "violations": [
+    {
+     "rule": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+     "elements": 10,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
     {
      "rule": "color-contrast",
      "impact": "serious",
@@ -2419,24 +2779,39 @@
       "wcag244",
       "wcag412"
      ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 7,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
     }
    ],
    "passes": 14,
-   "incomplete": 0,
-   "score": 10,
-   "elements": 10,
+   "incomplete": 2,
+   "tried": [
+    "https://www.pmo.gov.et/"
+   ],
+   "score": 25,
+   "elements": 27,
    "by_impact": {
-    "critical": 0,
-    "serious": 2,
+    "critical": 1,
+    "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "FI",
    "country": "Finland",
    "url": "http://valtioneuvosto.fi/",
-   "scanned_at": "2026-12-22T19:35:19+00:00",
+   "scanned_at": "2026-12-22T19:58:21+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "http://valtioneuvosto.fi/",
@@ -2447,6 +2822,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://valtioneuvosto.fi/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2454,13 +2832,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "FJ",
    "country": "Fiji",
    "url": "https://www.fiji.gov.fj/Home",
-   "scanned_at": "2026-12-22T19:35:23+00:00",
+   "scanned_at": "2026-12-22T19:58:25+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.fiji.gov.fj/",
@@ -2505,6 +2884,9 @@
    ],
    "passes": 24,
    "incomplete": 2,
+   "tried": [
+    "https://www.fiji.gov.fj/Home"
+   ],
    "score": 17,
    "elements": 9,
    "by_impact": {
@@ -2512,13 +2894,14 @@
     "serious": 1,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "FM",
    "country": "Federated States of Micronesia",
    "url": "https://gov.fm",
-   "scanned_at": "2026-12-22T19:35:24+00:00",
+   "scanned_at": "2026-12-22T19:58:29+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://gov.fm/",
@@ -2564,6 +2947,9 @@
    ],
    "passes": 32,
    "incomplete": 1,
+   "tried": [
+    "https://gov.fm"
+   ],
    "score": 20,
    "elements": 5,
    "by_impact": {
@@ -2571,13 +2957,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "FR",
    "country": "France",
    "url": "https://www.gouvernement.fr/",
-   "scanned_at": "2026-12-22T19:35:25+00:00",
+   "scanned_at": "2026-12-22T19:58:34+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.info.gouv.fr/",
@@ -2588,6 +2975,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gouvernement.fr/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2595,13 +2985,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "GA",
    "country": "Gabon",
    "url": "https://gouvernement.ga",
-   "scanned_at": "2026-12-22T19:35:30+00:00",
+   "scanned_at": "2026-12-22T19:58:37+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://gouvernement.ga/",
@@ -2678,8 +3069,11 @@
      ]
     }
    ],
-   "passes": 30,
+   "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://gouvernement.ga"
+   ],
    "score": 37,
    "elements": 47,
    "by_impact": {
@@ -2687,13 +3081,14 @@
     "serious": 3,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "GB",
    "country": "United Kingdom",
    "url": "https://www.gov.uk/",
-   "scanned_at": "2026-12-22T19:35:30+00:00",
+   "scanned_at": "2026-12-22T19:58:39+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.uk/",
@@ -2704,6 +3099,9 @@
    "violations": [],
    "passes": 32,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.uk/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2711,13 +3109,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "GD",
    "country": "Grenada",
    "url": "https://www.gov.gd/",
-   "scanned_at": "2026-12-22T19:35:33+00:00",
+   "scanned_at": "2026-12-22T19:58:42+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.gd/",
@@ -2728,6 +3127,9 @@
    "violations": [],
    "passes": 24,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.gd/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2735,15 +3137,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "GE",
    "country": "Georgia",
    "url": "https://www.gov.ge/",
-   "scanned_at": "2026-12-22T19:35:34+00:00",
+   "scanned_at": "2026-12-22T19:58:48+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -2752,6 +3155,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.ge/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2759,13 +3165,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "GH",
    "country": "Ghana",
    "url": "http://www.ghana.gov.gh/",
-   "scanned_at": "2026-12-22T19:35:39+00:00",
+   "scanned_at": "2026-12-22T19:59:08+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "http://www.ghana.gov.gh/",
@@ -2776,6 +3183,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.ghana.gov.gh/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2783,13 +3193,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "GM",
    "country": "The Gambia",
    "url": "http://statehouse.gm/",
-   "scanned_at": "2026-12-22T19:35:42+00:00",
+   "scanned_at": "2026-12-22T19:59:11+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://op.gov.gm/",
@@ -2835,6 +3246,9 @@
    ],
    "passes": 30,
    "incomplete": 1,
+   "tried": [
+    "http://statehouse.gm/"
+   ],
    "score": 20,
    "elements": 89,
    "by_impact": {
@@ -2842,15 +3256,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "GN",
    "country": "Guinea",
    "url": "http://www.guinee.gov.gn",
-   "scanned_at": "2026-12-22T19:35:55+00:00",
+   "scanned_at": "2026-12-22T19:59:21+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.guinee.gov.gn/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.guinee.gov.gn/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -2859,6 +3274,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.guinee.gov.gn",
+    "https://www.guinee.gov.gn"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2866,13 +3285,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "GR",
    "country": "Greece",
    "url": "https://www.government.gov.gr",
-   "scanned_at": "2026-12-22T19:36:05+00:00",
+   "scanned_at": "2026-12-22T19:59:22+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.government.gov.gr/",
@@ -2883,6 +3303,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.government.gov.gr"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2890,13 +3313,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "GT",
    "country": "Guatemala",
    "url": "https://www.guatemala.gob.gt/",
-   "scanned_at": "2026-12-22T19:36:07+00:00",
+   "scanned_at": "2026-12-22T19:59:24+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.guatemala.gob.gt/",
@@ -2907,6 +3331,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.guatemala.gob.gt/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2914,13 +3341,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "GW",
    "country": "Guinea-Bissau",
    "url": "https://www.guinebissaurepublic.com",
-   "scanned_at": "2026-12-22T19:36:08+00:00",
+   "scanned_at": "2026-12-22T19:59:28+00:00",
    "ok": false,
    "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.guinebissaurepublic.com/",
    "final_url": "",
@@ -2931,6 +3359,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.guinebissaurepublic.com"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -2938,13 +3369,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "GY",
    "country": "Guyana",
    "url": "https://parliament.gov.gy/",
-   "scanned_at": "2026-12-22T19:36:08+00:00",
+   "scanned_at": "2026-12-22T19:59:29+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://parliament.gov.gy/",
@@ -3012,6 +3444,9 @@
    ],
    "passes": 16,
    "incomplete": 1,
+   "tried": [
+    "https://parliament.gov.gy/"
+   ],
    "score": 35,
    "elements": 33,
    "by_impact": {
@@ -3019,13 +3454,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "HR",
    "country": "Croatia",
    "url": "https://vlada.gov.hr/en",
-   "scanned_at": "2026-12-22T19:36:11+00:00",
+   "scanned_at": "2026-12-22T19:59:33+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://vlada.gov.hr/en",
@@ -3036,6 +3472,9 @@
    "violations": [],
    "passes": 24,
    "incomplete": 1,
+   "tried": [
+    "https://vlada.gov.hr/en"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3043,13 +3482,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "HT",
    "country": "Haiti",
    "url": "http://primature.gouv.ht/",
-   "scanned_at": "2026-12-22T19:36:12+00:00",
+   "scanned_at": "2026-12-22T19:59:40+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.primature.gouv.ht/",
@@ -3117,6 +3557,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "http://primature.gouv.ht/"
+   ],
    "score": 35,
    "elements": 35,
    "by_impact": {
@@ -3124,13 +3567,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "HU",
    "country": "Hungary",
    "url": "https://www.kormany.hu/",
-   "scanned_at": "2026-12-22T19:36:15+00:00",
+   "scanned_at": "2026-12-22T19:59:40+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://kormany.hu/",
@@ -3141,6 +3585,9 @@
    "violations": [],
    "passes": 23,
    "incomplete": 3,
+   "tried": [
+    "https://www.kormany.hu/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3148,15 +3595,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ID",
    "country": "Indonesia",
    "url": "https://indonesia.go.id",
-   "scanned_at": "2026-12-22T19:36:19+00:00",
+   "scanned_at": "2026-12-22T19:59:40+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -3165,6 +3613,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://indonesia.go.id",
+    "http://indonesia.go.id"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3172,13 +3624,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "IE",
    "country": "Republic of Ireland",
    "url": "https://www.gov.ie/",
-   "scanned_at": "2026-12-22T19:36:20+00:00",
+   "scanned_at": "2026-12-22T19:59:47+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.ie/en/",
@@ -3189,6 +3642,9 @@
    "violations": [],
    "passes": 29,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.ie/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3196,13 +3652,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "IL",
    "country": "Israel",
    "url": "https://www.gov.il/en",
-   "scanned_at": "2026-12-22T19:36:24+00:00",
+   "scanned_at": "2026-12-22T19:59:48+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.il/en",
@@ -3225,6 +3682,9 @@
    ],
    "passes": 30,
    "incomplete": 2,
+   "tried": [
+    "https://www.gov.il/en"
+   ],
    "score": 5,
    "elements": 3,
    "by_impact": {
@@ -3232,13 +3692,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "IN",
    "country": "India",
    "url": "https://www.india.gov.in/",
-   "scanned_at": "2026-12-22T19:36:25+00:00",
+   "scanned_at": "2026-12-22T19:59:52+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.india.gov.in/",
@@ -3249,6 +3710,9 @@
    "violations": [],
    "passes": 26,
    "incomplete": 1,
+   "tried": [
+    "https://www.india.gov.in/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3256,13 +3720,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "IQ",
    "country": "Iraq",
    "url": "https://gds.gov.iq/",
-   "scanned_at": "2026-12-22T19:36:31+00:00",
+   "scanned_at": "2026-12-22T19:59:54+00:00",
    "ok": false,
    "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gds.gov.iq/",
    "final_url": "",
@@ -3273,6 +3738,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://gds.gov.iq/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3280,13 +3748,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "IR",
    "country": "Iran",
    "url": "https://president.ir/en",
-   "scanned_at": "2026-12-22T19:36:31+00:00",
+   "scanned_at": "2026-12-22T19:59:54+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://president.ir/en",
@@ -3365,6 +3834,9 @@
    ],
    "passes": 22,
    "incomplete": 1,
+   "tried": [
+    "https://president.ir/en"
+   ],
    "score": 40,
    "elements": 32,
    "by_impact": {
@@ -3372,13 +3844,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "IS",
    "country": "Iceland",
    "url": "https://www.stjornarradid.is/",
-   "scanned_at": "2026-12-22T19:36:33+00:00",
+   "scanned_at": "2026-12-22T20:00:00+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.stjornarradid.is/",
@@ -3401,6 +3874,9 @@
    ],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://www.stjornarradid.is/"
+   ],
    "score": 5,
    "elements": 13,
    "by_impact": {
@@ -3408,37 +3884,78 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "IT",
    "country": "Italy",
    "url": "http://www.governo.it/Sito",
-   "scanned_at": "2026-12-22T19:36:34+00:00",
-   "ok": false,
-   "error": "HTTP 404",
-   "final_url": "https://www.governo.it/it/Sito",
-   "status": 404,
-   "title": "",
-   "lang": "",
+   "scanned_at": "2026-12-22T20:00:02+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.governo.it/it",
+   "status": 200,
+   "title": "www.governo.it | Governo Italiano Presidenza del Consiglio dei Ministri",
+   "lang": "it",
    "https": true,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "violations": [
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 21,
+   "incomplete": 1,
+   "tried": [
+    "http://www.governo.it/Sito",
+    "http://www.governo.it/"
+   ],
+   "score": 20,
+   "elements": 5,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 1,
+    "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "JM",
    "country": "Jamaica",
    "url": "https://www.gov.jm/",
-   "scanned_at": "2026-12-22T19:36:38+00:00",
+   "scanned_at": "2026-12-22T20:00:03+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.jm/",
@@ -3517,6 +4034,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.jm/"
+   ],
    "score": 45,
    "elements": 11,
    "by_impact": {
@@ -3524,13 +4044,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "JO",
    "country": "Jordan",
    "url": "https://jordan.gov.jo/",
-   "scanned_at": "2026-12-22T19:36:38+00:00",
+   "scanned_at": "2026-12-22T20:00:05+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://jordan.gov.jo/Default/Ar",
@@ -3587,6 +4108,9 @@
    ],
    "passes": 20,
    "incomplete": 1,
+   "tried": [
+    "https://jordan.gov.jo/"
+   ],
    "score": 30,
    "elements": 31,
    "by_impact": {
@@ -3594,13 +4118,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "JP",
    "country": "Japan",
    "url": "https://www.kantei.go.jp/jp/naikaku/",
-   "scanned_at": "2026-12-22T19:36:41+00:00",
+   "scanned_at": "2026-12-22T20:00:09+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.kantei.go.jp/jp/naikaku/index.html",
@@ -3611,6 +4136,9 @@
    "violations": [],
    "passes": 26,
    "incomplete": 1,
+   "tried": [
+    "https://www.kantei.go.jp/jp/naikaku/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3618,13 +4146,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KE",
    "country": "Kenya",
    "url": "http://www.president.go.ke",
-   "scanned_at": "2026-12-22T19:36:43+00:00",
+   "scanned_at": "2026-12-22T20:00:12+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.president.go.ke/",
@@ -3658,6 +4187,9 @@
    ],
    "passes": 27,
    "incomplete": 2,
+   "tried": [
+    "http://www.president.go.ke"
+   ],
    "score": 10,
    "elements": 5,
    "by_impact": {
@@ -3665,37 +4197,66 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KG",
    "country": "Kyrgyzstan",
    "url": "https://www.gov.kg/ky",
-   "scanned_at": "2026-12-22T19:36:45+00:00",
-   "ok": false,
-   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://www.gov.kg/ky",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "scanned_at": "2026-12-22T20:00:13+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.kg/ky",
+   "status": 200,
+   "title": "Башкы | Кыргыз Республикасынын Министрлер Кабинети",
+   "lang": "ky",
+   "https": true,
+   "violations": [
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 31,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    }
+   ],
+   "passes": 27,
+   "incomplete": 1,
+   "tried": [
+    "https://www.gov.kg/ky"
+   ],
+   "score": 10,
+   "elements": 33,
    "by_impact": {
     "critical": 0,
-    "serious": 0,
+    "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KI",
    "country": "Kiribati",
    "url": "https://www.kiribati.gov.ki",
-   "scanned_at": "2026-12-22T19:36:48+00:00",
+   "scanned_at": "2026-12-22T20:00:15+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.kiribati.gov.ki/",
@@ -3706,6 +4267,9 @@
    "violations": [],
    "passes": 28,
    "incomplete": 0,
+   "tried": [
+    "https://www.kiribati.gov.ki"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3713,13 +4277,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KM",
    "country": "Comoros",
    "url": "https://beit-salam.km/",
-   "scanned_at": "2026-12-22T19:36:53+00:00",
+   "scanned_at": "2026-12-22T20:00:22+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://beit-salam.km/",
@@ -3776,6 +4341,9 @@
    ],
    "passes": 22,
    "incomplete": 1,
+   "tried": [
+    "https://beit-salam.km/"
+   ],
    "score": 30,
    "elements": 24,
    "by_impact": {
@@ -3783,13 +4351,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KN",
    "country": "Saint Kitts and Nevis",
    "url": "https://www.gov.kn/",
-   "scanned_at": "2026-12-22T19:36:56+00:00",
+   "scanned_at": "2026-12-22T20:00:22+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.kn/",
@@ -3857,6 +4426,9 @@
    ],
    "passes": 25,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.kn/"
+   ],
    "score": 30,
    "elements": 29,
    "by_impact": {
@@ -3864,13 +4436,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "KR",
    "country": "South Korea",
    "url": "https://www.gov.kr",
-   "scanned_at": "2026-12-22T19:37:00+00:00",
+   "scanned_at": "2026-12-22T20:00:26+00:00",
    "ok": false,
    "error": "robots.txt does not allow this page; not scanned",
    "final_url": "",
@@ -3881,6 +4454,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.kr"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3888,13 +4464,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "robots.txt asks automated tools not to load this page"
   },
   {
    "iso": "KW",
    "country": "Kuwait",
    "url": "https://www.e.gov.kw/",
-   "scanned_at": "2026-12-22T19:37:01+00:00",
+   "scanned_at": "2026-12-22T20:00:26+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.e.gov.kw/",
@@ -3905,6 +4482,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.e.gov.kw/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3912,23 +4492,27 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "KZ",
    "country": "Kazakhstan",
    "url": "https://www.gov.kz/",
-   "scanned_at": "2026-12-22T19:37:02+00:00",
+   "scanned_at": "2026-12-22T20:00:27+00:00",
    "ok": true,
    "error": "",
-   "final_url": "https://www.gov.kz/",
+   "final_url": "https://www.gov.kz/?lang=kk",
    "status": 200,
-   "title": "GOV.KZ – Мемлекеттік органдардың цифрлық ресурстарының бірыңғай платформасы",
+   "title": "GOV.KZ - Мемлекеттік органдардың цифрлық ресурстарының бірыңғай платформасы (МО ЦРБП)",
    "lang": "kk",
    "https": true,
    "violations": [],
    "passes": 31,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.kz/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -3936,37 +4520,66 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LB",
    "country": "Lebanon",
    "url": "http://www.presidency.gov.lb/english/Pages/default.aspx",
-   "scanned_at": "2026-12-22T19:37:06+00:00",
-   "ok": false,
-   "error": "HTTP 404",
-   "final_url": "https://www.presidency.gov.lb/english/Pages/default.aspx",
-   "status": 404,
-   "title": "",
-   "lang": "",
+   "scanned_at": "2026-12-22T20:00:28+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.presidency.gov.lb/",
+   "status": 200,
+   "title": "Presidency of the Lebanese Republic",
+   "lang": "ar",
    "https": true,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "violations": [
+    {
+     "rule": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "elements": 8,
+     "wcag": [
+      "wcag2a",
+      "wcag141"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 17,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 31,
+   "incomplete": 4,
+   "tried": [
+    "http://www.presidency.gov.lb/english/Pages/default.aspx",
+    "http://www.presidency.gov.lb/"
+   ],
+   "score": 10,
+   "elements": 25,
    "by_impact": {
     "critical": 0,
-    "serious": 0,
+    "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LC",
    "country": "Saint Lucia",
    "url": "http://www.govt.lc/",
-   "scanned_at": "2026-12-22T19:37:10+00:00",
+   "scanned_at": "2026-12-22T20:00:32+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.govt.lc/",
@@ -4045,6 +4658,9 @@
    ],
    "passes": 23,
    "incomplete": 1,
+   "tried": [
+    "http://www.govt.lc/"
+   ],
    "score": 35,
    "elements": 53,
    "by_impact": {
@@ -4052,13 +4668,14 @@
     "serious": 5,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LI",
    "country": "Liechtenstein",
    "url": "https://www.regierung.li/",
-   "scanned_at": "2026-12-22T19:37:10+00:00",
+   "scanned_at": "2026-12-22T20:00:33+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.regierung.li/",
@@ -4136,6 +4753,9 @@
    ],
    "passes": 23,
    "incomplete": 3,
+   "tried": [
+    "https://www.regierung.li/"
+   ],
    "score": 32,
    "elements": 22,
    "by_impact": {
@@ -4143,15 +4763,16 @@
     "serious": 4,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LK",
    "country": "Sri Lanka",
    "url": "http://www.gov.lk/",
-   "scanned_at": "2026-12-22T19:37:16+00:00",
+   "scanned_at": "2026-12-22T20:00:37+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -4160,6 +4781,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.gov.lk/",
+    "https://www.gov.lk/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4167,13 +4792,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "LS",
    "country": "Lesotho",
    "url": "https://www.gov.ls/",
-   "scanned_at": "2026-12-22T19:37:17+00:00",
+   "scanned_at": "2026-12-22T20:00:38+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.ls/",
@@ -4230,6 +4856,9 @@
    ],
    "passes": 33,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.ls/"
+   ],
    "score": 30,
    "elements": 17,
    "by_impact": {
@@ -4237,13 +4866,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LT",
    "country": "Lithuania",
    "url": "https://lrv.lt/en/",
-   "scanned_at": "2026-12-22T19:37:17+00:00",
+   "scanned_at": "2026-12-22T20:00:39+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://lrv.lt/en/",
@@ -4254,6 +4884,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://lrv.lt/en/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4261,13 +4894,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "LU",
    "country": "Luxembourg",
    "url": "https://luxembourg.public.lu",
-   "scanned_at": "2026-12-22T19:37:22+00:00",
+   "scanned_at": "2026-12-22T20:00:43+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://luxembourg.public.lu/fr.html",
@@ -4278,6 +4912,9 @@
    "violations": [],
    "passes": 32,
    "incomplete": 2,
+   "tried": [
+    "https://luxembourg.public.lu"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4285,13 +4922,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "LV",
    "country": "Latvia",
    "url": "https://www.president.lv/",
-   "scanned_at": "2026-12-22T19:37:23+00:00",
+   "scanned_at": "2026-12-22T20:00:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.president.lv/lv",
@@ -4314,6 +4952,9 @@
    ],
    "passes": 28,
    "incomplete": 3,
+   "tried": [
+    "https://www.president.lv/"
+   ],
    "score": 5,
    "elements": 4,
    "by_impact": {
@@ -4321,13 +4962,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MA",
    "country": "Morocco",
    "url": "https://www.maroc.ma/amz",
-   "scanned_at": "2026-12-22T19:37:29+00:00",
+   "scanned_at": "2026-12-22T20:00:57+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://maroc.ma/amz",
@@ -4350,6 +4992,9 @@
    ],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "https://www.maroc.ma/amz"
+   ],
    "score": 5,
    "elements": 1,
    "by_impact": {
@@ -4357,13 +5002,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MC",
    "country": "Monaco",
    "url": "https://www.gouv.mc/",
-   "scanned_at": "2026-12-22T19:37:32+00:00",
+   "scanned_at": "2026-12-22T20:01:01+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gouv.mc/",
@@ -4431,6 +5077,9 @@
    ],
    "passes": 27,
    "incomplete": 2,
+   "tried": [
+    "https://www.gouv.mc/"
+   ],
    "score": 45,
    "elements": 16,
    "by_impact": {
@@ -4438,13 +5087,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MD",
    "country": "Moldova",
    "url": "http://www.moldova.md/",
-   "scanned_at": "2026-12-22T19:37:36+00:00",
+   "scanned_at": "2026-12-22T20:01:05+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://moldova.md/",
@@ -4467,6 +5117,9 @@
    ],
    "passes": 24,
    "incomplete": 1,
+   "tried": [
+    "http://www.moldova.md/"
+   ],
    "score": 10,
    "elements": 23,
    "by_impact": {
@@ -4474,89 +5127,31 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ME",
    "country": "Montenegro",
    "url": "https://www.gov.me/",
-   "scanned_at": "2026-12-22T19:37:40+00:00",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
-   "by_impact": {
-    "critical": 0,
-    "serious": 0,
-    "moderate": 0,
-    "minor": 0
-   }
-  },
-  {
-   "iso": "MG",
-   "country": "Madagascar",
-   "url": "http://www.madagascar.gov.mg/",
-   "scanned_at": "2026-12-22T19:37:43+00:00",
-   "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.madagascar.gov.mg/",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
-   "by_impact": {
-    "critical": 0,
-    "serious": 0,
-    "moderate": 0,
-    "minor": 0
-   }
-  },
-  {
-   "iso": "MH",
-   "country": "Marshall Islands",
-   "url": "https://rmiparliament.org/",
-   "scanned_at": "2026-12-22T19:37:44+00:00",
+   "scanned_at": "2026-12-22T20:01:07+00:00",
    "ok": true,
    "error": "",
-   "final_url": "https://rmiparliament.org/cms/",
+   "final_url": "https://www.gov.me/",
    "status": 200,
-   "title": "Overview",
-   "lang": "en-gb",
+   "title": "Vlada Crne Gore - GOV.ME",
+   "lang": "cnr-Latn-ME",
    "https": true,
    "violations": [
     {
-     "rule": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
-     "elements": 1,
-     "wcag": [
-      "wcag2a",
-      "wcag111"
-     ]
-    },
-    {
-     "rule": "color-contrast",
+     "rule": "label-content-name-mismatch",
      "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
-     "elements": 1,
+     "help": "Elements must have their visible text as part of their accessible name",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=axeAPI",
+     "elements": 6,
      "wcag": [
-      "wcag2aa",
-      "wcag143"
+      "wcag21a",
+      "wcag253"
      ]
     },
     {
@@ -4570,35 +5165,85 @@
       "wcag244",
       "wcag412"
      ]
-    },
-    {
-     "rule": "meta-viewport",
-     "impact": "moderate",
-     "help": "Zooming and scaling must not be disabled",
-     "help_url": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
-     "elements": 1,
-     "wcag": [
-      "wcag2aa",
-      "wcag144"
-     ]
     }
    ],
-   "passes": 29,
-   "incomplete": 2,
-   "score": 22,
-   "elements": 4,
+   "passes": 26,
+   "incomplete": 3,
+   "tried": [
+    "https://www.gov.me/"
+   ],
+   "score": 10,
+   "elements": 7,
    "by_impact": {
-    "critical": 1,
+    "critical": 0,
     "serious": 2,
-    "moderate": 1,
+    "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
+  },
+  {
+   "iso": "MG",
+   "country": "Madagascar",
+   "url": "http://www.madagascar.gov.mg/",
+   "scanned_at": "2026-12-22T20:01:17+00:00",
+   "ok": false,
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.madagascar.gov.mg/",
+   "final_url": "",
+   "status": 0,
+   "title": "",
+   "lang": "",
+   "https": false,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "tried": [
+    "http://www.madagascar.gov.mg/",
+    "https://www.madagascar.gov.mg/"
+   ],
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "failure": "the web address no longer exists (domain not found)"
+  },
+  {
+   "iso": "MH",
+   "country": "Marshall Islands",
+   "url": "https://rmiparliament.org/",
+   "scanned_at": "2026-12-22T20:01:19+00:00",
+   "ok": false,
+   "error": "Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+   "final_url": "https://rmiparliament.org/",
+   "status": 200,
+   "title": "Loading https://rmiparliament.org/cms/",
+   "lang": "",
+   "https": true,
+   "violations": [],
+   "passes": 0,
+   "incomplete": 0,
+   "tried": [
+    "https://rmiparliament.org/"
+   ],
+   "score": 0,
+   "elements": 0,
+   "by_impact": {
+    "critical": 0,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "failure": "the site could not be reached"
   },
   {
    "iso": "MK",
    "country": "North Macedonia",
    "url": "https://vlada.mk/",
-   "scanned_at": "2026-12-22T19:37:48+00:00",
+   "scanned_at": "2026-12-22T20:01:24+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://vlada.mk/",
@@ -4643,6 +5288,9 @@
    ],
    "passes": 34,
    "incomplete": 2,
+   "tried": [
+    "https://vlada.mk/"
+   ],
    "score": 20,
    "elements": 5,
    "by_impact": {
@@ -4650,15 +5298,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ML",
    "country": "Mali",
    "url": "http://www.primature.gov.ml",
-   "scanned_at": "2026-12-22T19:37:52+00:00",
+   "scanned_at": "2026-12-22T20:01:28+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.primature.gov.ml/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.primature.gov.ml/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -4667,6 +5316,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.primature.gov.ml",
+    "https://www.primature.gov.ml"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4674,15 +5327,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "MM",
    "country": "Myanmar",
    "url": "https://www.myanmar.gov.mm/",
-   "scanned_at": "2026-12-22T19:37:52+00:00",
+   "scanned_at": "2026-12-22T20:01:29+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -4691,6 +5345,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.myanmar.gov.mm/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4698,13 +5355,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "MN",
    "country": "Mongolia",
    "url": "https://www.gov.mn/",
-   "scanned_at": "2026-12-22T19:37:58+00:00",
+   "scanned_at": "2026-12-22T20:01:32+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.mn/home",
@@ -4727,6 +5385,9 @@
    ],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.mn/"
+   ],
    "score": 5,
    "elements": 2,
    "by_impact": {
@@ -4734,13 +5395,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MR",
    "country": "Mauritania",
    "url": "https://www.mauritania.mr",
-   "scanned_at": "2026-12-22T19:38:04+00:00",
+   "scanned_at": "2026-12-22T20:01:38+00:00",
    "ok": false,
    "error": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.mauritania.mr/",
    "final_url": "",
@@ -4751,6 +5413,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.mauritania.mr"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4758,13 +5423,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site could not be reached"
   },
   {
    "iso": "MT",
    "country": "Malta",
    "url": "http://www.gov.mt/",
-   "scanned_at": "2026-12-22T19:38:17+00:00",
+   "scanned_at": "2026-12-22T20:02:11+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.gov.mt/",
@@ -4775,6 +5441,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.gov.mt/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4782,13 +5451,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "MU",
    "country": "Mauritius",
    "url": "http://www.govmu.org/",
-   "scanned_at": "2026-12-22T19:38:21+00:00",
+   "scanned_at": "2026-12-22T20:02:11+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.govmu.org/EN/Pages/default.aspx",
@@ -4889,6 +5559,9 @@
    ],
    "passes": 32,
    "incomplete": 3,
+   "tried": [
+    "http://www.govmu.org/"
+   ],
    "score": 42,
    "elements": 25,
    "by_impact": {
@@ -4896,13 +5569,14 @@
     "serious": 6,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MW",
    "country": "Malawi",
    "url": "http://www.malawi.gov.mw/",
-   "scanned_at": "2026-12-22T19:38:26+00:00",
+   "scanned_at": "2026-12-22T20:02:14+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.malawi.gov.mw/",
@@ -4937,6 +5611,9 @@
    ],
    "passes": 18,
    "incomplete": 1,
+   "tried": [
+    "http://www.malawi.gov.mw/"
+   ],
    "score": 10,
    "elements": 27,
    "by_impact": {
@@ -4944,13 +5621,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MX",
    "country": "Mexico",
    "url": "https://www.gob.mx/",
-   "scanned_at": "2026-12-22T19:38:36+00:00",
+   "scanned_at": "2026-12-22T20:02:26+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gob.mx/",
@@ -4961,6 +5639,9 @@
    "violations": [],
    "passes": 7,
    "incomplete": 0,
+   "tried": [
+    "https://www.gob.mx/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -4968,13 +5649,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MY",
    "country": "Malaysia",
    "url": "https://www.malaysia.gov.my/",
-   "scanned_at": "2026-12-22T19:38:40+00:00",
+   "scanned_at": "2026-12-22T20:02:29+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.malaysia.gov.my/my",
@@ -5042,6 +5724,9 @@
    ],
    "passes": 27,
    "incomplete": 2,
+   "tried": [
+    "https://www.malaysia.gov.my/"
+   ],
    "score": 30,
    "elements": 111,
    "by_impact": {
@@ -5049,13 +5734,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "MZ",
    "country": "Mozambique",
    "url": "http://www.portaldogoverno.gov.mz/",
-   "scanned_at": "2026-12-22T19:38:41+00:00",
+   "scanned_at": "2026-12-22T20:02:29+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://portaldogoverno.gov.mz/",
@@ -5112,6 +5798,9 @@
    ],
    "passes": 30,
    "incomplete": 3,
+   "tried": [
+    "http://www.portaldogoverno.gov.mz/"
+   ],
    "score": 22,
    "elements": 17,
    "by_impact": {
@@ -5119,13 +5808,14 @@
     "serious": 2,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "NA",
    "country": "Namibia",
    "url": "https://gov.na/",
-   "scanned_at": "2026-12-22T19:38:41+00:00",
+   "scanned_at": "2026-12-22T20:02:35+00:00",
    "ok": false,
    "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gov.na/",
    "final_url": "",
@@ -5136,6 +5826,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://gov.na/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5143,13 +5836,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "NE",
    "country": "Niger",
    "url": "https://www.presidence.ne/",
-   "scanned_at": "2026-12-22T19:38:43+00:00",
+   "scanned_at": "2026-12-22T20:02:37+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.presidence.ne/",
@@ -5183,6 +5877,9 @@
    ],
    "passes": 26,
    "incomplete": 2,
+   "tried": [
+    "https://www.presidence.ne/"
+   ],
    "score": 10,
    "elements": 13,
    "by_impact": {
@@ -5190,13 +5887,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "NG",
    "country": "Nigeria",
    "url": "https://nigeria.gov.ng/",
-   "scanned_at": "2026-12-22T19:38:46+00:00",
+   "scanned_at": "2026-12-22T20:02:44+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://nigeria.gov.ng/",
@@ -5220,6 +5918,9 @@
    ],
    "passes": 27,
    "incomplete": 2,
+   "tried": [
+    "https://nigeria.gov.ng/"
+   ],
    "score": 5,
    "elements": 6,
    "by_impact": {
@@ -5227,13 +5928,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "NL",
    "country": "Kingdom of the Netherlands",
    "url": "https://www.rijksoverheid.nl/",
-   "scanned_at": "2026-12-22T19:38:51+00:00",
+   "scanned_at": "2026-12-22T20:02:44+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.rijksoverheid.nl/",
@@ -5244,6 +5946,9 @@
    "violations": [],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.rijksoverheid.nl/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5251,13 +5956,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "NO",
    "country": "Norway",
    "url": "https://regjeringen.no/en/id4",
-   "scanned_at": "2026-12-22T19:38:52+00:00",
+   "scanned_at": "2026-12-22T20:02:45+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.regjeringen.no/en/id4",
@@ -5268,6 +5974,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://regjeringen.no/en/id4"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5275,13 +5984,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "NP",
    "country": "Nepal",
    "url": "https://nepal.gov.np",
-   "scanned_at": "2026-12-22T19:38:53+00:00",
+   "scanned_at": "2026-12-22T20:02:48+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://nepal.gov.np/",
@@ -5304,6 +6014,9 @@
    ],
    "passes": 28,
    "incomplete": 4,
+   "tried": [
+    "https://nepal.gov.np"
+   ],
    "score": 5,
    "elements": 13,
    "by_impact": {
@@ -5311,15 +6024,16 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "NR",
    "country": "Nauru",
    "url": "http://www.naurugov.nr/",
-   "scanned_at": "2026-12-22T19:38:55+00:00",
+   "scanned_at": "2026-12-22T20:02:48+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.naurugov.nr/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.naurugov.nr/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -5328,6 +6042,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.naurugov.nr/",
+    "https://www.naurugov.nr/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5335,13 +6053,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "NZ",
    "country": "New Zealand",
    "url": "https://www.govt.nz/",
-   "scanned_at": "2026-12-22T19:38:56+00:00",
+   "scanned_at": "2026-12-22T20:02:49+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.govt.nz/",
@@ -5352,6 +6071,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.govt.nz/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5359,13 +6081,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "OM",
    "country": "Oman",
    "url": "https://www.oman.om/",
-   "scanned_at": "2026-12-22T19:38:56+00:00",
+   "scanned_at": "2026-12-22T20:02:50+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.oman.om/",
@@ -5399,6 +6122,9 @@
    ],
    "passes": 2,
    "incomplete": 0,
+   "tried": [
+    "https://www.oman.om/"
+   ],
    "score": 10,
    "elements": 2,
    "by_impact": {
@@ -5406,13 +6132,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PE",
    "country": "Peru",
    "url": "https://www.gob.pe/",
-   "scanned_at": "2026-12-22T19:38:57+00:00",
+   "scanned_at": "2026-12-22T20:02:53+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gob.pe/",
@@ -5446,6 +6173,9 @@
    ],
    "passes": 25,
    "incomplete": 8,
+   "tried": [
+    "https://www.gob.pe/"
+   ],
    "score": 15,
    "elements": 5,
    "by_impact": {
@@ -5453,13 +6183,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PH",
    "country": "Philippines",
    "url": "https://www.gov.ph",
-   "scanned_at": "2026-12-22T19:38:59+00:00",
+   "scanned_at": "2026-12-22T20:02:54+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.ph/",
@@ -5482,6 +6213,9 @@
    ],
    "passes": 11,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.ph"
+   ],
    "score": 5,
    "elements": 2,
    "by_impact": {
@@ -5489,15 +6223,16 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PK",
    "country": "Pakistan",
    "url": "https://pakistan.gov.pk",
-   "scanned_at": "2026-12-22T19:38:59+00:00",
+   "scanned_at": "2026-12-22T20:02:56+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://pakistan.gov.pk/",
+   "error": "Error: Page.goto: net::ERR_TIMED_OUT at http://www.pakistan.gov.pk/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -5506,6 +6241,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://pakistan.gov.pk",
+    "http://www.pakistan.gov.pk/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5513,13 +6252,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "PL",
    "country": "Poland",
    "url": "https://www.gov.pl/",
-   "scanned_at": "2026-12-22T19:39:01+00:00",
+   "scanned_at": "2026-12-22T20:02:58+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.pl/",
@@ -5530,6 +6270,9 @@
    "violations": [],
    "passes": 25,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.pl/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5537,13 +6280,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PS",
    "country": "Palestine",
    "url": "https://president.ps/",
-   "scanned_at": "2026-12-22T19:39:03+00:00",
+   "scanned_at": "2026-12-22T20:03:03+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://president.ps/",
@@ -5554,6 +6298,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://president.ps/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5561,13 +6308,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "PT",
    "country": "Portugal",
    "url": "https://portugal.gov.pt",
-   "scanned_at": "2026-12-22T19:39:04+00:00",
+   "scanned_at": "2026-12-22T20:03:05+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://portugal.gov.pt/gc25",
@@ -5578,6 +6326,9 @@
    "violations": [],
    "passes": 23,
    "incomplete": 4,
+   "tried": [
+    "https://portugal.gov.pt"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5585,13 +6336,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PW",
    "country": "Palau",
    "url": "https://www.palaugov.pw/",
-   "scanned_at": "2026-12-22T19:39:06+00:00",
+   "scanned_at": "2026-12-22T20:03:06+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.palaugov.pw/",
@@ -5625,6 +6377,9 @@
    ],
    "passes": 30,
    "incomplete": 2,
+   "tried": [
+    "https://www.palaugov.pw/"
+   ],
    "score": 10,
    "elements": 25,
    "by_impact": {
@@ -5632,13 +6387,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "PY",
    "country": "Paraguay",
    "url": "https://www.paraguay.gov.py/",
-   "scanned_at": "2026-12-22T19:39:09+00:00",
+   "scanned_at": "2026-12-22T20:03:08+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.paraguay.gov.py/",
@@ -5706,6 +6462,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.paraguay.gov.py/"
+   ],
    "score": 35,
    "elements": 8,
    "by_impact": {
@@ -5713,13 +6472,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "QA",
    "country": "Qatar",
    "url": "https://www.diwan.gov.qa/",
-   "scanned_at": "2026-12-22T19:39:10+00:00",
+   "scanned_at": "2026-12-22T20:03:10+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.diwan.gov.qa/",
@@ -5787,6 +6547,9 @@
    ],
    "passes": 18,
    "incomplete": 1,
+   "tried": [
+    "https://www.diwan.gov.qa/"
+   ],
    "score": 35,
    "elements": 13,
    "by_impact": {
@@ -5794,15 +6557,16 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "RO",
    "country": "Romania",
    "url": "http://gov.ro/",
-   "scanned_at": "2026-12-22T19:39:12+00:00",
+   "scanned_at": "2026-12-22T20:03:13+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -5811,6 +6575,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://gov.ro/",
+    "https://gov.ro/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -5818,13 +6586,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "RS",
    "country": "Serbia",
    "url": "https://www.srbija.gov.rs/",
-   "scanned_at": "2026-12-22T19:39:17+00:00",
+   "scanned_at": "2026-12-22T20:03:17+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.srbija.gov.rs/",
@@ -5882,6 +6651,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.srbija.gov.rs/"
+   ],
    "score": 20,
    "elements": 37,
    "by_impact": {
@@ -5889,13 +6661,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "RU",
    "country": "Russia",
    "url": "http://gov.ru/",
-   "scanned_at": "2026-12-22T19:39:25+00:00",
+   "scanned_at": "2026-12-22T20:03:24+00:00",
    "ok": true,
    "error": "",
    "final_url": "http://gov.ru/",
@@ -5963,6 +6736,9 @@
    ],
    "passes": 8,
    "incomplete": 2,
+   "tried": [
+    "http://gov.ru/"
+   ],
    "score": 30,
    "elements": 25,
    "by_impact": {
@@ -5970,13 +6746,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "RW",
    "country": "Rwanda",
    "url": "https://www.gov.rw/",
-   "scanned_at": "2026-12-22T19:39:30+00:00",
+   "scanned_at": "2026-12-22T20:03:29+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.rw/",
@@ -6021,6 +6798,9 @@
    ],
    "passes": 22,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.rw/"
+   ],
    "score": 17,
    "elements": 24,
    "by_impact": {
@@ -6028,15 +6808,16 @@
     "serious": 1,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SA",
    "country": "Saudi Arabia",
    "url": "http://www.saudi.gov.sa",
-   "scanned_at": "2026-12-22T19:39:33+00:00",
+   "scanned_at": "2026-12-22T20:03:34+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.saudi.gov.sa/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.saudi.gov.sa/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6045,6 +6826,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.saudi.gov.sa",
+    "https://www.saudi.gov.sa"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6052,13 +6837,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "SB",
    "country": "Solomon Islands",
    "url": "https://solomons.gov.sb",
-   "scanned_at": "2026-12-22T19:39:34+00:00",
+   "scanned_at": "2026-12-22T20:03:36+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://solomons.gov.sb/",
@@ -6104,6 +6890,9 @@
    ],
    "passes": 30,
    "incomplete": 1,
+   "tried": [
+    "https://solomons.gov.sb"
+   ],
    "score": 15,
    "elements": 143,
    "by_impact": {
@@ -6111,13 +6900,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SC",
    "country": "Seychelles",
    "url": "https://egov.sc",
-   "scanned_at": "2026-12-22T19:39:44+00:00",
+   "scanned_at": "2026-12-22T20:03:45+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://egov.sc/",
@@ -6140,6 +6930,9 @@
    ],
    "passes": 22,
    "incomplete": 1,
+   "tried": [
+    "https://egov.sc"
+   ],
    "score": 10,
    "elements": 4,
    "by_impact": {
@@ -6147,13 +6940,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SD",
    "country": "Sudan",
    "url": "http://www.sudan.gov.sd/",
-   "scanned_at": "2026-12-22T19:39:45+00:00",
+   "scanned_at": "2026-12-22T20:03:57+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "http://www.sudan.gov.sd/",
@@ -6164,6 +6958,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.sudan.gov.sd/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6171,13 +6968,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "SE",
    "country": "Sweden",
    "url": "https://government.se",
-   "scanned_at": "2026-12-22T19:39:50+00:00",
+   "scanned_at": "2026-12-22T20:03:59+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://government.se/",
@@ -6188,6 +6986,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://government.se"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6195,13 +6996,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "SG",
    "country": "Singapore",
    "url": "https://www.gov.sg/",
-   "scanned_at": "2026-12-22T19:39:55+00:00",
+   "scanned_at": "2026-12-22T20:04:01+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.sg/",
@@ -6212,6 +7014,9 @@
    "violations": [],
    "passes": 26,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.sg/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6219,13 +7024,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SI",
    "country": "Slovenia",
    "url": "http://www.gov.si/",
-   "scanned_at": "2026-12-22T19:39:59+00:00",
+   "scanned_at": "2026-12-22T20:04:03+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.si/",
@@ -6236,6 +7042,9 @@
    "violations": [],
    "passes": 28,
    "incomplete": 2,
+   "tried": [
+    "http://www.gov.si/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6243,13 +7052,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SK",
    "country": "Slovakia",
    "url": "https://www.vlada.gov.sk/",
-   "scanned_at": "2026-12-22T19:39:59+00:00",
+   "scanned_at": "2026-12-22T20:04:05+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.vlada.gov.sk/",
@@ -6260,6 +7070,9 @@
    "violations": [],
    "passes": 8,
    "incomplete": 0,
+   "tried": [
+    "https://www.vlada.gov.sk/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6267,13 +7080,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SL",
    "country": "Sierra Leone",
    "url": "https://statehouse.gov.sl/",
-   "scanned_at": "2026-12-22T19:40:03+00:00",
+   "scanned_at": "2026-12-22T20:04:09+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://statehouse.gov.sl/",
@@ -6284,6 +7098,9 @@
    "violations": [],
    "passes": 28,
    "incomplete": 2,
+   "tried": [
+    "https://statehouse.gov.sl/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6291,13 +7108,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SM",
    "country": "San Marino",
    "url": "https://www.gov.sm/",
-   "scanned_at": "2026-12-22T19:40:05+00:00",
+   "scanned_at": "2026-12-22T20:04:09+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.sm/",
@@ -6320,6 +7138,9 @@
    ],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.sm/"
+   ],
    "score": 5,
    "elements": 6,
    "by_impact": {
@@ -6327,15 +7148,16 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SN",
    "country": "Senegal",
    "url": "http://www.gouv.sn",
-   "scanned_at": "2026-12-22T19:40:05+00:00",
+   "scanned_at": "2026-12-22T20:04:14+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.gouv.sn/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gouv.sn/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6344,6 +7166,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.gouv.sn",
+    "https://www.gouv.sn"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6351,13 +7177,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "SO",
    "country": "Somalia",
    "url": "https://www.somalia.gov.so",
-   "scanned_at": "2026-12-22T19:40:06+00:00",
+   "scanned_at": "2026-12-22T20:04:16+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.somalia.gov.so/",
@@ -6403,6 +7230,9 @@
    ],
    "passes": 25,
    "incomplete": 1,
+   "tried": [
+    "https://www.somalia.gov.so"
+   ],
    "score": 15,
    "elements": 19,
    "by_impact": {
@@ -6410,13 +7240,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SR",
    "country": "Suriname",
    "url": "https://gov.sr/",
-   "scanned_at": "2026-12-22T19:40:09+00:00",
+   "scanned_at": "2026-12-22T20:04:23+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://gov.sr/",
@@ -6440,6 +7271,9 @@
    ],
    "passes": 30,
    "incomplete": 1,
+   "tried": [
+    "https://gov.sr/"
+   ],
    "score": 5,
    "elements": 8,
    "by_impact": {
@@ -6447,13 +7281,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ST",
    "country": "São Tomé and Príncipe",
    "url": "http://www.saotome.st/",
-   "scanned_at": "2026-12-22T19:40:13+00:00",
+   "scanned_at": "2026-12-22T20:04:24+00:00",
    "ok": true,
    "error": "",
    "final_url": "http://www.saotome.st/",
@@ -6499,6 +7334,9 @@
    ],
    "passes": 13,
    "incomplete": 2,
+   "tried": [
+    "http://www.saotome.st/"
+   ],
    "score": 20,
    "elements": 39,
    "by_impact": {
@@ -6506,16 +7344,17 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "SV",
    "country": "El Salvador",
    "url": "https://www.rree.gob.sv/",
-   "scanned_at": "2026-12-22T19:40:14+00:00",
+   "scanned_at": "2026-12-22T20:04:28+00:00",
    "ok": false,
    "error": "HTTP 403",
-   "final_url": "https://rree.gob.sv/",
+   "final_url": "https://www.rree.gob.sv/",
    "status": 403,
    "title": "",
    "lang": "",
@@ -6523,6 +7362,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.rree.gob.sv/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6530,15 +7372,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "SY",
    "country": "Syria",
    "url": "http://www.egov.sy/",
-   "scanned_at": "2026-12-22T19:40:16+00:00",
+   "scanned_at": "2026-12-22T20:04:30+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.egov.sy/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gov.sy/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6547,6 +7390,11 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.egov.sy/",
+    "https://www.egov.sy/",
+    "https://www.gov.sy"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6554,15 +7402,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "SZ",
    "country": "Eswatini",
    "url": "http://www.gov.sz/",
-   "scanned_at": "2026-12-22T19:40:18+00:00",
+   "scanned_at": "2026-12-22T20:04:32+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6571,6 +7420,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.gov.sz/",
+    "https://www.gov.sz/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6578,13 +7431,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "TG",
    "country": "Togo",
    "url": "https://www.republicoftogo.com",
-   "scanned_at": "2026-12-22T19:40:21+00:00",
+   "scanned_at": "2026-12-22T20:04:32+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.republicoftogo.com/",
@@ -6641,6 +7495,9 @@
    ],
    "passes": 29,
    "incomplete": 2,
+   "tried": [
+    "https://www.republicoftogo.com"
+   ],
    "score": 25,
    "elements": 59,
    "by_impact": {
@@ -6648,13 +7505,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "TH",
    "country": "Thailand",
    "url": "https://www.thaigov.go.th/",
-   "scanned_at": "2026-12-22T19:40:22+00:00",
+   "scanned_at": "2026-12-22T20:04:34+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.thaigov.go.th/",
@@ -6665,6 +7523,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.thaigov.go.th/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6672,15 +7533,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "TL",
    "country": "Timor-Leste",
    "url": "https://timor-leste.gov.tl",
-   "scanned_at": "2026-12-22T19:40:24+00:00",
+   "scanned_at": "2026-12-22T20:04:37+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6689,6 +7551,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://timor-leste.gov.tl"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6696,23 +7561,28 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "TM",
    "country": "Turkmenistan",
    "url": "http://www.turkmenistan.gov.tm/_eng/",
-   "scanned_at": "2026-12-22T19:40:26+00:00",
-   "ok": false,
-   "error": "HTTP 404",
-   "final_url": "https://www.turkmenistan.gov.tm/en/_eng",
-   "status": 404,
-   "title": "",
-   "lang": "",
+   "scanned_at": "2026-12-22T20:04:39+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.turkmenistan.gov.tm/tk",
+   "status": 200,
+   "title": "Türkmenistan: Altyn Asyr",
+   "lang": "tk",
    "https": true,
    "violations": [],
-   "passes": 0,
+   "passes": 15,
    "incomplete": 0,
+   "tried": [
+    "http://www.turkmenistan.gov.tm/_eng/",
+    "http://www.turkmenistan.gov.tm/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6720,13 +7590,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "TN",
    "country": "Tunisia",
    "url": "http://www.tunisie.gov.tn/",
-   "scanned_at": "2026-12-22T19:40:26+00:00",
+   "scanned_at": "2026-12-22T20:04:58+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.tunisie.gov.tn/",
@@ -6783,6 +7654,9 @@
    ],
    "passes": 30,
    "incomplete": 2,
+   "tried": [
+    "http://www.tunisie.gov.tn/"
+   ],
    "score": 30,
    "elements": 18,
    "by_impact": {
@@ -6790,15 +7664,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "TO",
    "country": "Tonga",
    "url": "http://www.mic.gov.to/",
-   "scanned_at": "2026-12-22T19:40:34+00:00",
+   "scanned_at": "2026-12-22T20:05:27+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -6807,6 +7682,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.mic.gov.to/",
+    "https://www.mic.gov.to/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6814,13 +7693,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "TR",
    "country": "Turkey",
    "url": "https://www.turkiye.gov.tr/",
-   "scanned_at": "2026-12-22T19:41:12+00:00",
+   "scanned_at": "2026-12-22T20:05:40+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.turkiye.gov.tr/",
@@ -6865,6 +7745,9 @@
    ],
    "passes": 33,
    "incomplete": 2,
+   "tried": [
+    "https://www.turkiye.gov.tr/"
+   ],
    "score": 15,
    "elements": 16,
    "by_impact": {
@@ -6872,13 +7755,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "TT",
    "country": "Trinidad and Tobago",
    "url": "http://www.gov.tt/",
-   "scanned_at": "2026-12-22T19:41:17+00:00",
+   "scanned_at": "2026-12-22T20:05:44+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://ttconnect.gov.tt/",
@@ -6902,6 +7786,9 @@
    ],
    "passes": 31,
    "incomplete": 2,
+   "tried": [
+    "http://www.gov.tt/"
+   ],
    "score": 5,
    "elements": 3,
    "by_impact": {
@@ -6909,13 +7796,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "TW",
    "country": "Taiwan",
    "url": "https://www.gov.tw",
-   "scanned_at": "2026-12-22T19:41:21+00:00",
+   "scanned_at": "2026-12-22T20:05:45+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://www.gov.tw/",
@@ -6926,6 +7814,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.tw"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -6933,13 +7824,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "TZ",
    "country": "Tanzania",
    "url": "https://www.tanzania.go.tz/",
-   "scanned_at": "2026-12-22T19:41:24+00:00",
+   "scanned_at": "2026-12-22T20:05:48+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.tanzania.go.tz/",
@@ -7018,6 +7910,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.tanzania.go.tz/"
+   ],
    "score": 40,
    "elements": 8,
    "by_impact": {
@@ -7025,13 +7920,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "UA",
    "country": "Ukraine",
    "url": "https://www.kmu.gov.ua/",
-   "scanned_at": "2026-12-22T19:41:24+00:00",
+   "scanned_at": "2026-12-22T20:05:51+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.kmu.gov.ua/",
@@ -7066,6 +7962,9 @@
    ],
    "passes": 29,
    "incomplete": 1,
+   "tried": [
+    "https://www.kmu.gov.ua/"
+   ],
    "score": 10,
    "elements": 4,
    "by_impact": {
@@ -7073,13 +7972,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "UG",
    "country": "Uganda",
    "url": "http://www.statehouse.go.ug/",
-   "scanned_at": "2026-12-22T19:41:26+00:00",
+   "scanned_at": "2026-12-22T20:05:57+00:00",
    "ok": false,
    "error": "HTTP 526",
    "final_url": "https://www.statehouse.go.ug/",
@@ -7090,6 +7990,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.statehouse.go.ug/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7097,13 +8000,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site returned a server error"
   },
   {
    "iso": "US",
    "country": "United States",
    "url": "https://www.usa.gov/",
-   "scanned_at": "2026-12-22T19:41:30+00:00",
+   "scanned_at": "2026-12-22T20:06:01+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.usa.gov/",
@@ -7114,6 +8018,9 @@
    "violations": [],
    "passes": 30,
    "incomplete": 0,
+   "tried": [
+    "https://www.usa.gov/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7121,13 +8028,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "UY",
    "country": "Uruguay",
    "url": "https://www.gub.uy/",
-   "scanned_at": "2026-12-22T19:41:30+00:00",
+   "scanned_at": "2026-12-22T20:06:05+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gub.uy/",
@@ -7138,6 +8046,9 @@
    "violations": [],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://www.gub.uy/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7145,13 +8056,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "UZ",
    "country": "Uzbekistan",
    "url": "https://www.gov.uz/en",
-   "scanned_at": "2026-12-22T19:41:34+00:00",
+   "scanned_at": "2026-12-22T20:06:16+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "https://gov.uz/en",
@@ -7162,6 +8074,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.gov.uz/en"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7169,13 +8084,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "VA",
    "country": "Vatican City",
    "url": "http://www.vaticanstate.va/es.html",
-   "scanned_at": "2026-12-22T19:41:34+00:00",
+   "scanned_at": "2026-12-22T20:06:17+00:00",
    "ok": false,
    "error": "HTTP 403",
    "final_url": "http://www.vaticanstate.va/es.html",
@@ -7186,6 +8102,9 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.vaticanstate.va/es.html"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7193,13 +8112,14 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site refused automated access"
   },
   {
    "iso": "VC",
    "country": "Saint Vincent and the Grenadines",
    "url": "https://www.gov.vc/",
-   "scanned_at": "2026-12-22T19:41:38+00:00",
+   "scanned_at": "2026-12-22T20:06:21+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.vc/",
@@ -7256,6 +8176,9 @@
    ],
    "passes": 28,
    "incomplete": 2,
+   "tried": [
+    "https://www.gov.vc/"
+   ],
    "score": 25,
    "elements": 23,
    "by_impact": {
@@ -7263,13 +8186,14 @@
     "serious": 3,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "VE",
    "country": "Venezuela",
    "url": "https://mppre.gob.ve/",
-   "scanned_at": "2026-12-22T19:41:40+00:00",
+   "scanned_at": "2026-12-22T20:06:24+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://mppre.gob.ve/",
@@ -7292,6 +8216,9 @@
    ],
    "passes": 27,
    "incomplete": 1,
+   "tried": [
+    "https://mppre.gob.ve/"
+   ],
    "score": 5,
    "elements": 4,
    "by_impact": {
@@ -7299,13 +8226,14 @@
     "serious": 1,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "VN",
    "country": "Vietnam",
    "url": "https://vietnam.gov.vn/",
-   "scanned_at": "2026-12-22T19:41:42+00:00",
+   "scanned_at": "2026-12-22T20:06:26+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://vietnam.gov.vn/",
@@ -7373,6 +8301,9 @@
    ],
    "passes": 19,
    "incomplete": 1,
+   "tried": [
+    "https://vietnam.gov.vn/"
+   ],
    "score": 30,
    "elements": 9,
    "by_impact": {
@@ -7380,13 +8311,14 @@
     "serious": 4,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "VU",
    "country": "Vanuatu",
    "url": "https://www.gov.vu/",
-   "scanned_at": "2026-12-22T19:41:44+00:00",
+   "scanned_at": "2026-12-22T20:06:28+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.gov.vu/",
@@ -7432,6 +8364,9 @@
    ],
    "passes": 26,
    "incomplete": 1,
+   "tried": [
+    "https://www.gov.vu/"
+   ],
    "score": 20,
    "elements": 11,
    "by_impact": {
@@ -7439,13 +8374,14 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "WS",
    "country": "Samoa",
    "url": "http://www.samoagovt.ws/",
-   "scanned_at": "2026-12-22T19:41:47+00:00",
+   "scanned_at": "2026-12-22T20:06:34+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.samoagovt.ws/",
@@ -7502,6 +8438,9 @@
    ],
    "passes": 21,
    "incomplete": 1,
+   "tried": [
+    "http://www.samoagovt.ws/"
+   ],
    "score": 22,
    "elements": 21,
    "by_impact": {
@@ -7509,13 +8448,14 @@
     "serious": 2,
     "moderate": 1,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "XK",
    "country": "Kosovo",
    "url": "http://www.rks-gov.net",
-   "scanned_at": "2026-12-22T19:41:50+00:00",
+   "scanned_at": "2026-12-22T20:06:39+00:00",
    "ok": true,
    "error": "",
    "final_url": "https://www.rks-gov.net/",
@@ -7560,6 +8500,9 @@
    ],
    "passes": 26,
    "incomplete": 1,
+   "tried": [
+    "http://www.rks-gov.net"
+   ],
    "score": 20,
    "elements": 9,
    "by_impact": {
@@ -7567,15 +8510,16 @@
     "serious": 2,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "YE",
    "country": "Yemen",
    "url": "http://www.yemen.gov.ye/",
-   "scanned_at": "2026-12-22T19:41:52+00:00",
+   "scanned_at": "2026-12-22T20:06:43+00:00",
    "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -7584,6 +8528,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.yemen.gov.ye/",
+    "https://www.yemen.gov.ye/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7591,39 +8539,124 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the page did not finish loading in time"
   },
   {
    "iso": "ZA",
    "country": "South Africa",
    "url": "https://gov.za",
-   "scanned_at": "2026-12-22T19:41:57+00:00",
-   "ok": false,
-   "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
-   "final_url": "",
-   "status": 0,
-   "title": "",
-   "lang": "",
-   "https": false,
-   "violations": [],
-   "passes": 0,
-   "incomplete": 0,
-   "score": 0,
-   "elements": 0,
+   "scanned_at": "2026-12-22T20:06:50+00:00",
+   "ok": true,
+   "error": "",
+   "final_url": "https://www.gov.za/",
+   "status": 200,
+   "title": "Frontpage | South African Government",
+   "lang": "en",
+   "https": true,
+   "violations": [
+    {
+     "rule": "aria-required-attr",
+     "impact": "critical",
+     "help": "Required ARIA attributes must be provided",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/aria-required-attr?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag111"
+     ]
+    },
+    {
+     "rule": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "elements": 13,
+     "wcag": [
+      "wcag2aa",
+      "wcag143"
+     ]
+    },
+    {
+     "rule": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "elements": 9,
+     "wcag": [
+      "wcag2a",
+      "wcag244",
+      "wcag412"
+     ]
+    },
+    {
+     "rule": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/list?application=axeAPI",
+     "elements": 1,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "elements": 2,
+     "wcag": [
+      "wcag2a",
+      "wcag131"
+     ]
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "help_url": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+     "elements": 3,
+     "wcag": [
+      "wcag22aa",
+      "wcag258"
+     ]
+    }
+   ],
+   "passes": 29,
+   "incomplete": 3,
+   "tried": [
+    "https://gov.za",
+    "https://www.gov.za/"
+   ],
+   "score": 45,
+   "elements": 30,
    "by_impact": {
-    "critical": 0,
-    "serious": 0,
+    "critical": 2,
+    "serious": 5,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": ""
   },
   {
    "iso": "ZM",
    "country": "Zambia",
    "url": "http://www.statehouse.gov.zm",
-   "scanned_at": "2026-12-22T19:42:01+00:00",
+   "scanned_at": "2026-12-22T20:07:03+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.statehouse.gov.zm/",
+   "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.statehouse.gov.zm/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -7632,6 +8665,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "http://www.statehouse.gov.zm",
+    "https://www.statehouse.gov.zm"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7639,15 +8676,16 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the web address no longer exists (domain not found)"
   },
   {
    "iso": "ZW",
    "country": "Zimbabwe",
    "url": "https://www.zim.gov.zw/index.php/",
-   "scanned_at": "2026-12-22T19:42:01+00:00",
+   "scanned_at": "2026-12-22T20:07:07+00:00",
    "ok": false,
-   "error": "Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.zim.gov.zw/index.php/",
+   "error": "Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.zim.gov.zw/",
    "final_url": "",
    "status": 0,
    "title": "",
@@ -7656,6 +8694,10 @@
    "violations": [],
    "passes": 0,
    "incomplete": 0,
+   "tried": [
+    "https://www.zim.gov.zw/index.php/",
+    "https://www.zim.gov.zw/"
+   ],
    "score": 0,
    "elements": 0,
    "by_impact": {
@@ -7663,7 +8705,8 @@
     "serious": 0,
     "moderate": 0,
     "minor": 0
-   }
+   },
+   "failure": "the site's HTTPS certificate is not valid"
   }
  ]
 }

@@ -13,7 +13,7 @@ rank,iso,country,url,final_url,issue_score,critical_rules,serious_rules,moderate
 12,IN,India,https://www.india.gov.in/,https://www.india.gov.in/,0,0,0,0,0,0,
 13,JP,Japan,https://www.kantei.go.jp/jp/naikaku/,https://www.kantei.go.jp/jp/naikaku/index.html,0,0,0,0,0,0,
 14,KI,Kiribati,https://www.kiribati.gov.ki,https://www.kiribati.gov.ki/,0,0,0,0,0,0,
-15,KZ,Kazakhstan,https://www.gov.kz/,https://www.gov.kz/,0,0,0,0,0,0,
+15,KZ,Kazakhstan,https://www.gov.kz/,https://www.gov.kz/?lang=kk,0,0,0,0,0,0,
 16,LU,Luxembourg,https://luxembourg.public.lu,https://luxembourg.public.lu/fr.html,0,0,0,0,0,0,
 17,MX,Mexico,https://www.gob.mx/,https://www.gob.mx/,0,0,0,0,0,0,
 18,NL,Kingdom of the Netherlands,https://www.rijksoverheid.nl/,https://www.rijksoverheid.nl/,0,0,0,0,0,0,
@@ -23,94 +23,101 @@ rank,iso,country,url,final_url,issue_score,critical_rules,serious_rules,moderate
 22,SI,Slovenia,http://www.gov.si/,https://www.gov.si/,0,0,0,0,0,0,
 23,SK,Slovakia,https://www.vlada.gov.sk/,https://www.vlada.gov.sk/,0,0,0,0,0,0,
 24,SL,Sierra Leone,https://statehouse.gov.sl/,https://statehouse.gov.sl/,0,0,0,0,0,0,
-25,US,United States,https://www.usa.gov/,https://www.usa.gov/,0,0,0,0,0,0,
-26,UY,Uruguay,https://www.gub.uy/,https://www.gub.uy/,0,0,0,0,0,0,
-27,CI,Ivory Coast,https://www.gouv.ci,https://www.gouv.ci/,5,0,1,0,0,1,color-contrast
-28,MA,Morocco,https://www.maroc.ma/amz,https://maroc.ma/amz,5,0,1,0,0,1,label-content-name-mismatch
-29,MN,Mongolia,https://www.gov.mn/,https://www.gov.mn/home,5,0,1,0,0,2,target-size
-30,PH,Philippines,https://www.gov.ph,https://www.gov.ph/,5,0,1,0,0,2,color-contrast
-31,IL,Israel,https://www.gov.il/en,https://www.gov.il/en,5,0,1,0,0,3,label-content-name-mismatch
-32,TT,Trinidad and Tobago,http://www.gov.tt/,https://ttconnect.gov.tt/,5,0,1,0,0,3,link-name
-33,LV,Latvia,https://www.president.lv/,https://www.president.lv/lv,5,0,1,0,0,4,label-content-name-mismatch
-34,VE,Venezuela,https://mppre.gob.ve/,https://mppre.gob.ve/,5,0,1,0,0,4,color-contrast
-35,NG,Nigeria,https://nigeria.gov.ng/,https://nigeria.gov.ng/,5,0,1,0,0,6,link-name
-36,SM,San Marino,https://www.gov.sm/,https://www.gov.sm/,5,0,1,0,0,6,color-contrast
-37,SR,Suriname,https://gov.sr/,https://gov.sr/,5,0,1,0,0,8,link-name
-38,IS,Iceland,https://www.stjornarradid.is/,https://www.stjornarradid.is/,5,0,1,0,0,13,aria-prohibited-attr
-39,NP,Nepal,https://nepal.gov.np,https://nepal.gov.np/,5,0,1,0,0,13,label-content-name-mismatch
-40,OM,Oman,https://www.oman.om/,https://www.oman.om/,10,0,2,0,0,2,color-contrast html-has-lang
-41,SC,Seychelles,https://egov.sc,https://egov.sc/,10,1,0,0,0,4,image-alt
-42,UA,Ukraine,https://www.kmu.gov.ua/,https://www.kmu.gov.ua/,10,0,2,0,0,4,label-content-name-mismatch link-name
-43,KE,Kenya,http://www.president.go.ke,https://www.president.go.ke/,10,0,2,0,0,5,color-contrast target-size
-44,DZ,Algeria,http://www.premier-ministre.gov.dz/fr,https://premier-ministre.gov.dz/ar,10,0,2,0,0,7,color-contrast target-size
-45,ET,Ethiopia,https://www.pmo.gov.et/,https://www.pmo.gov.et/,10,0,2,0,0,10,color-contrast link-name
-46,NE,Niger,https://www.presidence.ne/,https://www.presidence.ne/,10,0,2,0,0,13,color-contrast target-size
-47,MD,Moldova,http://www.moldova.md/,https://moldova.md/,10,1,0,0,0,23,button-name
-48,PW,Palau,https://www.palaugov.pw/,https://www.palaugov.pw/,10,0,2,0,0,25,color-contrast link-in-text-block
-49,AO,Angola,https://www.governo.gov.ao/,https://www.governo.gov.ao/,10,0,2,0,0,27,color-contrast link-name
-50,MW,Malawi,http://www.malawi.gov.mw/,https://www.malawi.gov.mw/,10,0,2,0,0,27,color-contrast link-name
-51,CV,Cape Verde,http://www.governo.cv,https://www.governo.cv/,10,0,2,0,0,31,color-contrast link-name
-52,BS,The Bahamas,https://www.bahamas.gov.bs/,https://www.bahamas.gov.bs/,10,0,2,0,0,81,color-contrast target-size
-53,DE,Germany,https://verwaltung.bund.de,https://verwaltung.bund.de/portal/,15,1,1,0,0,2,button-name color-contrast
-54,EE,Estonia,https://valitsus.ee/,https://valitsus.ee/,15,1,1,0,0,2,aria-allowed-attr link-name
-55,CH,Switzerland,https://www.admin.ch/gov/en/start.html,https://www.admin.ch/en,15,0,3,0,0,3,color-contrast frame-title label-content-name-mismatch
-56,AT,Austria,https://www.oesterreich.gv.at/en,https://www.oesterreich.gv.at/en,15,1,1,0,0,5,image-alt label-content-name-mismatch
-57,PE,Peru,https://www.gob.pe/,https://www.gob.pe/,15,1,1,0,0,5,aria-required-parent list
-58,DJ,Djibouti,https://www.presidence.dj/,https://www.presidence.dj/,15,0,3,0,0,11,color-contrast frame-title link-name
-59,CR,Costa Rica,https://www.presidencia.go.cr/,https://www.presidencia.go.cr/,15,1,1,0,0,13,aria-allowed-attr link-name
-60,TR,Turkey,https://www.turkiye.gov.tr/,https://www.turkiye.gov.tr/,15,0,3,0,0,16,color-contrast label-content-name-mismatch target-size
-61,SO,Somalia,https://www.somalia.gov.so,https://www.somalia.gov.so/,15,0,3,0,0,19,color-contrast link-name target-size
-62,BF,Burkina Faso,https://www.gouvernement.gov.bf/accueil,https://gouvernement.gov.bf/,15,0,3,0,0,43,color-contrast label-content-name-mismatch link-name
-63,ER,Eritrea,http://www.shabait.com/index.php,https://shabait.com/,15,0,3,0,0,56,color-contrast link-name target-size
-64,SB,Solomon Islands,https://solomons.gov.sb,https://solomons.gov.sb/,15,0,3,0,0,143,color-contrast link-name target-size
-65,FJ,Fiji,https://www.fiji.gov.fj/Home,https://www.fiji.gov.fj/,17,1,1,1,0,9,button-name color-contrast meta-viewport
-66,CG,Republic of the Congo,https://gouvernement.cg/,https://gouvernement.cg/,17,0,3,1,0,18,label-content-name-mismatch link-name target-size meta-viewport
-67,RW,Rwanda,https://www.gov.rw/,https://www.gov.rw/,17,1,1,1,0,24,button-name color-contrast meta-viewport
-68,BD,Bangladesh,https://bangladesh.gov.bd/index.php,https://bangladesh.gov.bd/,20,1,2,0,0,5,select-name color-contrast link-name
-69,CY,Cyprus,http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en,https://www.gov.cy/,20,1,2,0,0,5,label color-contrast label-content-name-mismatch
-70,FM,Federated States of Micronesia,https://gov.fm,https://gov.fm/,20,1,2,0,0,5,aria-allowed-attr color-contrast link-name
-71,MK,North Macedonia,https://vlada.mk/,https://vlada.mk/,20,1,2,0,0,5,button-name color-contrast role-img-alt
-72,XK,Kosovo,http://www.rks-gov.net,https://www.rks-gov.net/,20,1,2,0,0,9,button-name color-contrast listitem
-73,VU,Vanuatu,https://www.gov.vu/,https://www.gov.vu/,20,1,2,0,0,11,image-alt color-contrast link-name
-74,BR,Brazil,https://www.gov.br,https://www.gov.br/pt-br,20,1,2,0,0,13,button-name label-content-name-mismatch target-size
-75,RS,Serbia,https://www.srbija.gov.rs/,https://www.srbija.gov.rs/,20,0,4,0,0,37,color-contrast link-name scrollable-region-focusable target-size
-76,ST,São Tomé and Príncipe,http://www.saotome.st/,http://www.saotome.st/,20,1,2,0,0,39,image-alt color-contrast link-name
-77,CM,Cameroon,https://www.prc.cm,https://www.prc.cm/fr/,20,1,2,0,0,54,image-alt link-name target-size
-78,GM,The Gambia,http://statehouse.gm/,https://op.gov.gm/,20,1,2,0,0,89,aria-valid-attr color-contrast link-name
-79,MH,Marshall Islands,https://rmiparliament.org/,https://rmiparliament.org/cms/,22,1,2,1,0,4,image-alt color-contrast link-name meta-viewport
-80,AU,Australia,https://www.australia.gov.au/,https://my.gov.au/en/services?redirectFrom=australia.gov.au,22,2,0,1,0,6,aria-required-children aria-required-parent meta-viewport
-81,BG,Bulgaria,http://www.government.bg/,https://www.government.bg/,22,1,2,1,0,10,image-alt color-contrast link-name meta-viewport
-82,MZ,Mozambique,http://www.portaldogoverno.gov.mz/,https://portaldogoverno.gov.mz/,22,1,2,1,0,17,image-alt color-contrast link-name meta-viewport
-83,WS,Samoa,http://www.samoagovt.ws/,https://www.samoagovt.ws/,22,1,2,1,0,21,label color-contrast link-name meta-viewport
-84,BJ,Benin,https://www.gouv.bj/,https://www.gouv.bj/,22,1,2,1,0,31,image-alt color-contrast link-name meta-viewport
-85,DM,Dominica,http://www.dominica.gov.dm/,https://www.dominica.gov.dm/,25,2,1,0,0,14,aria-valid-attr-value button-name color-contrast
-86,VC,Saint Vincent and the Grenadines,https://www.gov.vc/,https://www.gov.vc/,25,1,3,0,0,23,image-alt color-contrast link-name target-size
-87,AZ,Azerbaijan,http://mfa.gov.az/en,https://mfa.gov.az/en,25,1,3,0,0,41,image-alt color-contrast link-name target-size
-88,TG,Togo,https://www.republicoftogo.com,https://www.republicoftogo.com/,25,1,3,0,0,59,button-name color-contrast link-name target-size
-89,BE,Belgium,https://www.belgium.be/,https://www.belgium.be/,30,2,2,0,0,4,image-alt label document-title html-has-lang
-90,VN,Vietnam,https://vietnam.gov.vn/,https://vietnam.gov.vn/,30,1,4,0,0,9,image-alt color-contrast link-name marquee target-size
-91,LS,Lesotho,https://www.gov.ls/,https://www.gov.ls/,30,2,2,0,0,17,aria-required-children button-name color-contrast link-name
-92,TN,Tunisia,http://www.tunisie.gov.tn/,https://www.tunisie.gov.tn/,30,2,2,0,0,18,aria-required-children image-alt aria-input-field-name link-name
-93,AD,Andorra,https://www.govern.ad/,https://www.govern.ad/ca/inici,30,2,2,0,0,22,aria-required-children aria-required-parent link-name list
-94,BB,Barbados,https://www.gov.bb/,https://www.gov.bb/,30,2,2,0,0,22,button-name image-alt color-contrast link-name
-95,KM,Comoros,https://beit-salam.km/,https://beit-salam.km/,30,2,2,0,0,24,button-name image-alt color-contrast link-name
-96,RU,Russia,http://gov.ru/,http://gov.ru/,30,1,4,0,0,25,image-alt color-contrast html-has-lang link-name target-size
-97,KN,Saint Kitts and Nevis,https://www.gov.kn/,https://www.gov.kn/,30,1,4,0,0,29,image-alt color-contrast link-name role-img-alt target-size
-98,JO,Jordan,https://jordan.gov.jo/,https://jordan.gov.jo/Default/Ar,30,2,2,0,0,31,button-name image-alt link-name target-size
-99,MY,Malaysia,https://www.malaysia.gov.my/,https://www.malaysia.gov.my/my,30,1,4,0,0,111,button-name color-contrast link-name nested-interactive target-size
-100,LI,Liechtenstein,https://www.regierung.li/,https://www.regierung.li/,32,1,4,1,0,22,aria-allowed-attr aria-prohibited-attr list listitem target-size meta-viewport
-101,PY,Paraguay,https://www.paraguay.gov.py/,https://www.paraguay.gov.py/,35,2,3,0,0,8,aria-allowed-attr image-alt color-contrast frame-title link-name
-102,QA,Qatar,https://www.diwan.gov.qa/,https://www.diwan.gov.qa/,35,2,3,0,0,13,button-name image-alt color-contrast link-name target-size
-103,GY,Guyana,https://parliament.gov.gy/,https://parliament.gov.gy/,35,2,3,0,0,33,button-name image-alt color-contrast link-in-text-block link-name
-104,HT,Haiti,http://primature.gouv.ht/,https://www.primature.gouv.ht/,35,2,3,0,0,35,button-name image-alt color-contrast link-name list
-105,LC,Saint Lucia,http://www.govt.lc/,https://www.govt.lc/,35,1,5,0,0,53,image-alt aria-command-name color-contrast html-has-lang link-name target-size
-106,AF,Afghanistan,https://alemarahenglish.af/,https://www.alemarahenglish.af/,35,1,5,0,0,118,image-alt color-contrast link-name list listitem target-size
-107,GA,Gabon,https://gouvernement.ga,https://gouvernement.ga/,37,2,3,1,0,47,button-name image-alt color-contrast link-name target-size meta-viewport
-108,TZ,Tanzania,https://www.tanzania.go.tz/,https://www.tanzania.go.tz/,40,2,4,0,0,8,aria-valid-attr-value image-alt aria-hidden-focus color-contrast link-in-text-block link-name
-109,IR,Iran,https://president.ir/en,https://president.ir/en,40,2,4,0,0,32,button-name image-alt color-contrast html-has-lang link-name valid-lang
-110,EG,Egypt,https://www.cabinet.gov.eg/,https://www.cabinet.gov.eg/,40,2,4,0,0,40,image-alt select-name aria-hidden-focus frame-title link-name target-size
-111,MU,Mauritius,http://www.govmu.org/,https://www.govmu.org/EN/Pages/default.aspx,42,1,6,1,0,25,input-button-name aria-hidden-focus color-contrast link-name list listitem target-size meta-viewport
-112,JM,Jamaica,https://www.gov.jm/,https://www.gov.jm/,45,3,3,0,0,11,aria-allowed-attr aria-required-children image-alt aria-input-field-name link-name svg-img-alt
-113,MC,Monaco,https://www.gouv.mc/,https://www.gouv.mc/,45,4,1,0,0,16,aria-allowed-attr aria-valid-attr-value button-name select-name link-name
-114,CU,Cuba,http://www.cuba.cu,http://www.cuba.cu/,45,2,5,0,0,21,aria-required-children label aria-input-field-name color-contrast link-in-text-block link-name list
-115,CN,People's Republic of China,https://www.gov.cn/,https://www.gov.cn/,72,5,4,1,0,46,aria-roles aria-valid-attr button-name image-alt label color-contrast html-has-lang link-name target-size meta-viewport
+25,TM,Turkmenistan,http://www.turkmenistan.gov.tm/_eng/,https://www.turkmenistan.gov.tm/tk,0,0,0,0,0,0,
+26,US,United States,https://www.usa.gov/,https://www.usa.gov/,0,0,0,0,0,0,
+27,UY,Uruguay,https://www.gub.uy/,https://www.gub.uy/,0,0,0,0,0,0,
+28,CI,Ivory Coast,https://www.gouv.ci,https://www.gouv.ci/,5,0,1,0,0,1,color-contrast
+29,MA,Morocco,https://www.maroc.ma/amz,https://maroc.ma/amz,5,0,1,0,0,1,label-content-name-mismatch
+30,MN,Mongolia,https://www.gov.mn/,https://www.gov.mn/home,5,0,1,0,0,2,target-size
+31,PH,Philippines,https://www.gov.ph,https://www.gov.ph/,5,0,1,0,0,2,color-contrast
+32,IL,Israel,https://www.gov.il/en,https://www.gov.il/en,5,0,1,0,0,3,label-content-name-mismatch
+33,TT,Trinidad and Tobago,http://www.gov.tt/,https://ttconnect.gov.tt/,5,0,1,0,0,3,link-name
+34,LV,Latvia,https://www.president.lv/,https://www.president.lv/lv,5,0,1,0,0,4,label-content-name-mismatch
+35,VE,Venezuela,https://mppre.gob.ve/,https://mppre.gob.ve/,5,0,1,0,0,4,color-contrast
+36,NG,Nigeria,https://nigeria.gov.ng/,https://nigeria.gov.ng/,5,0,1,0,0,6,link-name
+37,SM,San Marino,https://www.gov.sm/,https://www.gov.sm/,5,0,1,0,0,6,color-contrast
+38,SR,Suriname,https://gov.sr/,https://gov.sr/,5,0,1,0,0,8,link-name
+39,IS,Iceland,https://www.stjornarradid.is/,https://www.stjornarradid.is/,5,0,1,0,0,13,aria-prohibited-attr
+40,NP,Nepal,https://nepal.gov.np,https://nepal.gov.np/,5,0,1,0,0,13,label-content-name-mismatch
+41,OM,Oman,https://www.oman.om/,https://www.oman.om/,10,0,2,0,0,2,color-contrast html-has-lang
+42,SC,Seychelles,https://egov.sc,https://egov.sc/,10,1,0,0,0,4,image-alt
+43,UA,Ukraine,https://www.kmu.gov.ua/,https://www.kmu.gov.ua/,10,0,2,0,0,4,label-content-name-mismatch link-name
+44,KE,Kenya,http://www.president.go.ke,https://www.president.go.ke/,10,0,2,0,0,5,color-contrast target-size
+45,DZ,Algeria,http://www.premier-ministre.gov.dz/fr,https://premier-ministre.gov.dz/ar,10,0,2,0,0,7,color-contrast target-size
+46,ME,Montenegro,https://www.gov.me/,https://www.gov.me/,10,0,2,0,0,7,label-content-name-mismatch link-name
+47,NE,Niger,https://www.presidence.ne/,https://www.presidence.ne/,10,0,2,0,0,13,color-contrast target-size
+48,MD,Moldova,http://www.moldova.md/,https://moldova.md/,10,1,0,0,0,23,button-name
+49,LB,Lebanon,http://www.presidency.gov.lb/english/Pages/default.aspx,https://www.presidency.gov.lb/,10,0,2,0,0,25,link-in-text-block target-size
+50,PW,Palau,https://www.palaugov.pw/,https://www.palaugov.pw/,10,0,2,0,0,25,color-contrast link-in-text-block
+51,AO,Angola,https://www.governo.gov.ao/,https://www.governo.gov.ao/,10,0,2,0,0,27,color-contrast link-name
+52,MW,Malawi,http://www.malawi.gov.mw/,https://www.malawi.gov.mw/,10,0,2,0,0,27,color-contrast link-name
+53,KG,Kyrgyzstan,https://www.gov.kg/ky,https://www.gov.kg/ky,10,0,2,0,0,33,color-contrast link-name
+54,BS,The Bahamas,https://www.bahamas.gov.bs/,https://www.bahamas.gov.bs/,10,0,2,0,0,81,color-contrast target-size
+55,DE,Germany,https://verwaltung.bund.de,https://verwaltung.bund.de/portal/,15,1,1,0,0,2,button-name color-contrast
+56,EE,Estonia,https://valitsus.ee/,https://valitsus.ee/,15,1,1,0,0,2,aria-allowed-attr link-name
+57,CH,Switzerland,https://www.admin.ch/gov/en/start.html,https://www.admin.ch/en,15,0,3,0,0,3,color-contrast frame-title label-content-name-mismatch
+58,AT,Austria,https://www.oesterreich.gv.at/en,https://www.oesterreich.gv.at/en,15,1,1,0,0,5,image-alt label-content-name-mismatch
+59,PE,Peru,https://www.gob.pe/,https://www.gob.pe/,15,1,1,0,0,5,aria-required-parent list
+60,DJ,Djibouti,https://www.presidence.dj/,https://www.presidence.dj/,15,0,3,0,0,11,color-contrast frame-title link-name
+61,CR,Costa Rica,https://www.presidencia.go.cr/,https://www.presidencia.go.cr/,15,1,1,0,0,13,aria-allowed-attr link-name
+62,TR,Turkey,https://www.turkiye.gov.tr/,https://www.turkiye.gov.tr/,15,0,3,0,0,16,color-contrast label-content-name-mismatch target-size
+63,SO,Somalia,https://www.somalia.gov.so,https://www.somalia.gov.so/,15,0,3,0,0,19,color-contrast link-name target-size
+64,BF,Burkina Faso,https://www.gouvernement.gov.bf/accueil,https://gouvernement.gov.bf/,15,0,3,0,0,43,color-contrast label-content-name-mismatch link-name
+65,ER,Eritrea,http://www.shabait.com/index.php,https://shabait.com/,15,0,3,0,0,56,color-contrast link-name target-size
+66,SB,Solomon Islands,https://solomons.gov.sb,https://solomons.gov.sb/,15,0,3,0,0,143,color-contrast link-name target-size
+67,FJ,Fiji,https://www.fiji.gov.fj/Home,https://www.fiji.gov.fj/,17,1,1,1,0,9,button-name color-contrast meta-viewport
+68,CG,Republic of the Congo,https://gouvernement.cg/,https://gouvernement.cg/,17,0,3,1,0,18,label-content-name-mismatch link-name target-size meta-viewport
+69,RW,Rwanda,https://www.gov.rw/,https://www.gov.rw/,17,1,1,1,0,24,button-name color-contrast meta-viewport
+70,BD,Bangladesh,https://bangladesh.gov.bd/index.php,https://bangladesh.gov.bd/,20,1,2,0,0,5,select-name color-contrast link-name
+71,CY,Cyprus,http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en,https://www.gov.cy/,20,1,2,0,0,5,label color-contrast label-content-name-mismatch
+72,FM,Federated States of Micronesia,https://gov.fm,https://gov.fm/,20,1,2,0,0,5,aria-allowed-attr color-contrast link-name
+73,IT,Italy,http://www.governo.it/Sito,https://www.governo.it/it,20,1,2,0,0,5,image-alt color-contrast link-name
+74,MK,North Macedonia,https://vlada.mk/,https://vlada.mk/,20,1,2,0,0,5,button-name color-contrast role-img-alt
+75,XK,Kosovo,http://www.rks-gov.net,https://www.rks-gov.net/,20,1,2,0,0,9,button-name color-contrast listitem
+76,VU,Vanuatu,https://www.gov.vu/,https://www.gov.vu/,20,1,2,0,0,11,image-alt color-contrast link-name
+77,BR,Brazil,https://www.gov.br,https://www.gov.br/pt-br,20,1,2,0,0,13,button-name label-content-name-mismatch target-size
+78,RS,Serbia,https://www.srbija.gov.rs/,https://www.srbija.gov.rs/,20,0,4,0,0,37,color-contrast link-name scrollable-region-focusable target-size
+79,ST,São Tomé and Príncipe,http://www.saotome.st/,http://www.saotome.st/,20,1,2,0,0,39,image-alt color-contrast link-name
+80,CM,Cameroon,https://www.prc.cm,https://www.prc.cm/fr/,20,1,2,0,0,54,image-alt link-name target-size
+81,GM,The Gambia,http://statehouse.gm/,https://op.gov.gm/,20,1,2,0,0,89,aria-valid-attr color-contrast link-name
+82,AU,Australia,https://www.australia.gov.au/,https://my.gov.au/en/services?redirectFrom=australia.gov.au,22,2,0,1,0,6,aria-required-children aria-required-parent meta-viewport
+83,BG,Bulgaria,http://www.government.bg/,https://www.government.bg/,22,1,2,1,0,10,image-alt color-contrast link-name meta-viewport
+84,MZ,Mozambique,http://www.portaldogoverno.gov.mz/,https://portaldogoverno.gov.mz/,22,1,2,1,0,17,image-alt color-contrast link-name meta-viewport
+85,WS,Samoa,http://www.samoagovt.ws/,https://www.samoagovt.ws/,22,1,2,1,0,21,label color-contrast link-name meta-viewport
+86,BJ,Benin,https://www.gouv.bj/,https://www.gouv.bj/,22,1,2,1,0,31,image-alt color-contrast link-name meta-viewport
+87,EC,Ecuador,http://www.gob.ec/,https://www.gob.ec/,25,1,3,0,0,10,image-alt color-contrast link-name list
+88,DM,Dominica,http://www.dominica.gov.dm/,https://www.dominica.gov.dm/,25,2,1,0,0,14,aria-valid-attr-value button-name color-contrast
+89,VC,Saint Vincent and the Grenadines,https://www.gov.vc/,https://www.gov.vc/,25,1,3,0,0,23,image-alt color-contrast link-name target-size
+90,ET,Ethiopia,https://www.pmo.gov.et/,https://www.pmo.gov.et/,25,1,3,0,0,27,button-name color-contrast link-name target-size
+91,AZ,Azerbaijan,http://mfa.gov.az/en,https://mfa.gov.az/en,25,1,3,0,0,41,image-alt color-contrast link-name target-size
+92,TG,Togo,https://www.republicoftogo.com,https://www.republicoftogo.com/,25,1,3,0,0,59,button-name color-contrast link-name target-size
+93,BE,Belgium,https://www.belgium.be/,https://www.belgium.be/,30,2,2,0,0,4,image-alt label document-title html-has-lang
+94,VN,Vietnam,https://vietnam.gov.vn/,https://vietnam.gov.vn/,30,1,4,0,0,9,image-alt color-contrast link-name marquee target-size
+95,AL,Albania,http://www.e-albania.al,https://e-albania.al/,30,2,2,0,0,13,aria-required-children aria-roles color-contrast label-content-name-mismatch
+96,LS,Lesotho,https://www.gov.ls/,https://www.gov.ls/,30,2,2,0,0,17,aria-required-children button-name color-contrast link-name
+97,TN,Tunisia,http://www.tunisie.gov.tn/,https://www.tunisie.gov.tn/,30,2,2,0,0,18,aria-required-children image-alt aria-input-field-name link-name
+98,AD,Andorra,https://www.govern.ad/,https://www.govern.ad/ca/inici,30,2,2,0,0,22,aria-required-children aria-required-parent link-name list
+99,BB,Barbados,https://www.gov.bb/,https://www.gov.bb/,30,2,2,0,0,22,button-name image-alt color-contrast link-name
+100,KM,Comoros,https://beit-salam.km/,https://beit-salam.km/,30,2,2,0,0,24,button-name image-alt color-contrast link-name
+101,RU,Russia,http://gov.ru/,http://gov.ru/,30,1,4,0,0,25,image-alt color-contrast html-has-lang link-name target-size
+102,KN,Saint Kitts and Nevis,https://www.gov.kn/,https://www.gov.kn/,30,1,4,0,0,29,image-alt color-contrast link-name role-img-alt target-size
+103,JO,Jordan,https://jordan.gov.jo/,https://jordan.gov.jo/Default/Ar,30,2,2,0,0,31,button-name image-alt link-name target-size
+104,MY,Malaysia,https://www.malaysia.gov.my/,https://www.malaysia.gov.my/my,30,1,4,0,0,111,button-name color-contrast link-name nested-interactive target-size
+105,LI,Liechtenstein,https://www.regierung.li/,https://www.regierung.li/,32,1,4,1,0,22,aria-allowed-attr aria-prohibited-attr list listitem target-size meta-viewport
+106,PY,Paraguay,https://www.paraguay.gov.py/,https://www.paraguay.gov.py/,35,2,3,0,0,8,aria-allowed-attr image-alt color-contrast frame-title link-name
+107,QA,Qatar,https://www.diwan.gov.qa/,https://www.diwan.gov.qa/,35,2,3,0,0,13,button-name image-alt color-contrast link-name target-size
+108,GY,Guyana,https://parliament.gov.gy/,https://parliament.gov.gy/,35,2,3,0,0,33,button-name image-alt color-contrast link-in-text-block link-name
+109,HT,Haiti,http://primature.gouv.ht/,https://www.primature.gouv.ht/,35,2,3,0,0,35,button-name image-alt color-contrast link-name list
+110,LC,Saint Lucia,http://www.govt.lc/,https://www.govt.lc/,35,1,5,0,0,53,image-alt aria-command-name color-contrast html-has-lang link-name target-size
+111,AF,Afghanistan,https://alemarahenglish.af/,https://www.alemarahenglish.af/,35,1,5,0,0,118,image-alt color-contrast link-name list listitem target-size
+112,GA,Gabon,https://gouvernement.ga,https://gouvernement.ga/,37,2,3,1,0,47,button-name image-alt color-contrast link-name target-size meta-viewport
+113,TZ,Tanzania,https://www.tanzania.go.tz/,https://www.tanzania.go.tz/,40,2,4,0,0,8,aria-valid-attr-value image-alt aria-hidden-focus color-contrast link-in-text-block link-name
+114,IR,Iran,https://president.ir/en,https://president.ir/en,40,2,4,0,0,32,button-name image-alt color-contrast html-has-lang link-name valid-lang
+115,EG,Egypt,https://www.cabinet.gov.eg/,https://www.cabinet.gov.eg/,40,2,4,0,0,40,image-alt select-name aria-hidden-focus frame-title link-name target-size
+116,MU,Mauritius,http://www.govmu.org/,https://www.govmu.org/EN/Pages/default.aspx,42,1,6,1,0,25,input-button-name aria-hidden-focus color-contrast link-name list listitem target-size meta-viewport
+117,BN,Brunei,https://www.gov.bn/bm/Home.aspx,https://www.gov.bn/,42,2,4,1,0,41,image-alt label color-contrast label-content-name-mismatch link-name target-size meta-viewport
+118,JM,Jamaica,https://www.gov.jm/,https://www.gov.jm/,45,3,3,0,0,11,aria-allowed-attr aria-required-children image-alt aria-input-field-name link-name svg-img-alt
+119,MC,Monaco,https://www.gouv.mc/,https://www.gouv.mc/,45,4,1,0,0,16,aria-allowed-attr aria-valid-attr-value button-name select-name link-name
+120,CU,Cuba,http://www.cuba.cu,http://www.cuba.cu/,45,2,5,0,0,21,aria-required-children label aria-input-field-name color-contrast link-in-text-block link-name list
+121,ZA,South Africa,https://gov.za,https://www.gov.za/,45,2,5,0,0,30,aria-required-attr image-alt color-contrast link-name list listitem target-size
+122,CN,People's Republic of China,https://www.gov.cn/,https://www.gov.cn/,72,5,4,1,0,46,aria-roles aria-valid-attr button-name image-alt label color-contrast html-has-lang link-name target-size meta-viewport
