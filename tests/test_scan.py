@@ -48,20 +48,47 @@ def test_strict_content_security_policy_is_handled(results):
     assert "image-alt" in {v.rule for v in r.violations}
 
 
+def test_outdated_deep_link_falls_back_to_home(site_url, axe):
+    from govaccess.scanner import candidates
+
+    url = site_url("old/deep/page.html")
+    root = url.split("/old")[0] + "/"
+    assert candidates({"url": url, "alternate": "https://example.org"}) == [
+        url, root, url.replace("http://", "https://"), "https://example.org"]
+    assert candidates({"url": "https://a.gov/", "alternate": "https://a.gov"}) == ["https://a.gov/"]
+    r = scan([{"iso": "FF", "country": "Movedland", "url": url}], axe, timeout=20, log=lambda *_: None)[0]
+    assert r.ok and r.tried == [url, root]
+
+
+def test_failures_get_plain_categories():
+    def f(err):
+        return Result(iso="X", country="X", url="u", scanned_at="t", error=err).failure
+    assert f("HTTP 403") == "the site refused automated access"
+    assert "domain not found" in f("Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at x")
+    assert "certificate" in f("Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID")
+    assert "robots.txt" in f("robots.txt does not allow this page; not scanned")
+
+
+def test_refusal_is_not_worked_around(tmp_path):
+    from govaccess.scanner import _TRY_NEXT
+    assert not any(k in "HTTP 403" for k in _TRY_NEXT) and not any(k in "robots.txt" for k in _TRY_NEXT)
+
+
 def test_robots_txt_is_obeyed(results):
     assert not results["CC"].ok and "robots.txt" in results["CC"].error
 
 
-def test_missing_page_is_reported(results):
-    assert not results["DD"].ok and "404" in results["DD"].error
+def test_missing_page_falls_back_to_home_page(results):
+    dd = results["DD"]
+    assert dd.ok and len(dd.tried) == 2 and dd.tried[1].endswith("/")
 
 
 def test_ranking_and_outputs(results, tmp_path):
     ok = ranked(list(results.values()))
-    assert [r.iso for r in ok][0] == "AA" and set(r.iso for r in ok) == {"AA", "BB", "EE"}
+    assert [r.iso for r in ok][0] == "AA" and set(r.iso for r in ok) == {"AA", "BB", "DD", "EE"}
     save_scan(list(results.values()), tmp_path, "2026-12", "4.x")
     rows = list(csv.DictReader((tmp_path / "ranking.csv").open(encoding="utf-8")))
-    assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 3
+    assert rows[0]["iso"] == "AA" and rows[0]["rank"] == "1" and len(rows) == 4
     latest = json.loads((tmp_path / "latest.json").read_text("utf-8"))
     assert len(latest["results"]) == 5 and latest["month"] == "2026-12"
     page = build_site(tmp_path, tmp_path / "site").read_text("utf-8")

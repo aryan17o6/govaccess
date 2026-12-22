@@ -93,7 +93,13 @@ def _page(latest: dict, results: list[Result], previous: dict) -> str:
 <td class="n">{r.score}</td><td class="n">{b['critical']}</td><td class="n">{b['serious']}</td><td class="n">{b['moderate'] + b['minor']}</td>
 <td class="n">{r.elements}</td><td>{_trend(r, previous)}</td></tr>""")
     common_html = "".join(f'<li><a href="{e(u)}">{e(h)}</a>: {n} of {len(ok)} sites</li>' for _, (n, h, u) in common)
-    failed_html = "".join(f"<li>{e(r.country)} ({e(r.url)}): {e(r.error)}</li>" for r in failed)
+    by_reason: dict[str, list[Result]] = {}
+    for r in failed:
+        by_reason.setdefault(r.failure or "the site could not be reached", []).append(r)
+    failed_html = "".join(
+        f"<li><b>{e(reason.capitalize())}</b> ({len(rs)}): "
+        + ", ".join(f'<a href="{e(r.url)}" title="{e(r.error)}">{e(r.country)}</a>' for r in rs) + "</li>"
+        for reason, rs in sorted(by_reason.items(), key=lambda kv: -len(kv[1])))
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gov Accessibility Index · {e(latest['month'])}</title>
@@ -122,7 +128,7 @@ the home page, as a first-time visitor sees it. Issue score = each failed rule w
 <h2>Ranking</h2>
 <table><thead><tr><th>#</th><th>Country (click for details)</th><th>Issue score</th><th>Critical rules</th><th>Serious rules</th>
 <th>Other rules</th><th>Elements affected</th><th>vs last month</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
-{'<h2>Not checked this month</h2><ul>' + failed_html + '</ul>' if failed else ''}
+{'<h2>Not checked this month</h2><p>Sites that refused automated access or asked robots not to load the page were left alone; nothing was retried around a refusal.</p><ul>' + failed_html + '</ul>' if failed else ''}
 <footer><p>Which website is checked for each country is chosen from Wikidata by published rules; see
 <a href="https://github.com/aryan17o6/govaccess/blob/main/data/portals.csv">portals.csv</a>. Corrections are welcome.
 The scanner obeys robots.txt, loads one page per site, and does not click, type or submit anything.</p>

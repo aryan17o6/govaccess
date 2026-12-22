@@ -48,6 +48,29 @@ class Result:
     violations: list[Violation] = field(default_factory=list)
     passes: int = 0
     incomplete: int = 0
+    tried: list[str] = field(default_factory=list)
+
+    @property
+    def failure(self) -> str:
+        """A plain-language category for a site that could not be checked."""
+        e = self.error
+        if self.ok or not e:
+            return ""
+        if "robots.txt" in e:
+            return "robots.txt asks automated tools not to load this page"
+        if e.startswith(("HTTP 401", "HTTP 403", "HTTP 429")):
+            return "the site refused automated access"
+        if "ERR_NAME_NOT_RESOLVED" in e:
+            return "the web address no longer exists (domain not found)"
+        if "ERR_CERT" in e or "SSL" in e:
+            return "the site's HTTPS certificate is not valid"
+        if "Timeout" in e or "ERR_TIMED_OUT" in e:
+            return "the page did not finish loading in time"
+        if e.startswith(("HTTP 404", "HTTP 410")):
+            return "the page was not found"
+        if e.startswith("HTTP 5"):
+            return "the site returned a server error"
+        return "the site could not be reached"
 
     @property
     def score(self) -> int:
@@ -66,14 +89,14 @@ class Result:
 
     def to_dict(self) -> dict:
         d = asdict(self)
-        d.update(score=self.score, elements=self.elements, by_impact=self.by_impact())
+        d.update(score=self.score, elements=self.elements, by_impact=self.by_impact(), failure=self.failure)
         return d
 
     @classmethod
     def from_dict(cls, d: dict) -> Result:
         vs = [Violation(**v) for v in d.get("violations", [])]
         keep = {k: d[k] for k in ("iso", "country", "url", "scanned_at", "ok", "error", "final_url", "status",
-                                  "title", "lang", "https", "passes", "incomplete") if k in d}
+                                  "title", "lang", "https", "passes", "incomplete", "tried") if k in d}
         return cls(violations=vs, **keep)
 
 
@@ -110,26 +133,65 @@ async def _launch(pw):
         return await pw.chromium.launch(headless=True, executable_path=exe, args=["--no-sandbox"])
 
 
+# Errors after which another address for the same government is worth trying. A refusal (403/429)
+# or a robots.txt rule is respected and never worked around.
+_TRY_NEXT = ("ERR_NAME_NOT_RESOLVED", "ERR_CONNECTION_REFUSED", "ERR_CONNECTION_RESET", "ERR_CERT",
+             "HTTP 404", "HTTP 410", "ERR_TIMED_OUT", "Timeout")
+
+
+def candidates(portal: dict) -> list[str]:
+    url = portal["url"]
+    parts = urlsplit(url)
+    out = [url]
+    if parts.path not in ("", "/"):
+        out.append(f"{parts.scheme}://{parts.netloc}/")  # an outdated deep link: try the site's home page
+    if parts.scheme == "http":
+        out.append(url.replace("http://", "https://", 1))
+    alt = (portal.get("alternate") or "").strip()
+    if alt:
+        out.append(alt)
+    seen, uniq = set(), []
+    for u in out:
+        if u.rstrip("/") not in seen:
+            seen.add(u.rstrip("/"))
+            uniq.append(u)
+    return uniq
+
+
 async def _scan_one(browser, axe_js: str, portal: dict, timeout_ms: int, check_robots: bool) -> Result:
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     res = Result(iso=portal["iso"], country=portal["country"], url=portal["url"], scanned_at=now)
-    if check_robots and not await asyncio.to_thread(robots_allows, portal["url"]):
+    for url in candidates(portal):
+        res.tried.append(url)
+        res.error = ""
+        await _scan_url(browser, axe_js, url, res, timeout_ms, check_robots)
+        if res.ok or not any(k in res.error for k in _TRY_NEXT):
+            break
+    return res
+
+
+async def _scan_url(browser, axe_js: str, url: str, res: Result, timeout_ms: int, check_robots: bool) -> None:
+    if check_robots and not await asyncio.to_thread(robots_allows, url):
         res.error = "robots.txt does not allow this page; not scanned"
-        return res
+        return
     ua = (f"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
           f"Chrome/{browser.version} Safari/537.36 {UA_TOKEN}")
     ctx = await browser.new_context(locale="en-US", viewport={"width": 1280, "height": 900}, user_agent=ua,
                                     bypass_csp=True)  # many government sites block injected scripts
     page = await ctx.new_page()
     try:
-        resp = await page.goto(portal["url"], wait_until="load", timeout=timeout_ms)
+        resp = await page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+        try:  # slow sites: give images and scripts a little longer, but do not fail on it
+            await page.wait_for_load_state("load", timeout=15000)
+        except Exception:  # noqa: BLE001
+            pass
         await page.wait_for_timeout(2500)
         res.status = resp.status if resp else 0
         res.final_url = page.url
         res.https = page.url.startswith("https://")
         if res.status >= 400:
             res.error = f"HTTP {res.status}"
-            return res
+            return
         res.title = (await page.title())[:200]
         res.lang = (await page.evaluate("document.documentElement.getAttribute('lang') || ''"))[:20]
         await page.add_script_tag(content=axe_js)
@@ -152,10 +214,9 @@ async def _scan_one(browser, axe_js: str, portal: dict, timeout_ms: int, check_r
         res.error = f"{type(e).__name__}: {str(e).splitlines()[0][:200]}"
     finally:
         await ctx.close()
-    return res
 
 
-async def scan_all(portals: list[dict], axe_path: Path, concurrency: int = 4, timeout: float = 45,
+async def scan_all(portals: list[dict], axe_path: Path, concurrency: int = 4, timeout: float = 60,
                    check_robots: bool = True, log=print) -> list[Result]:
     from playwright.async_api import async_playwright
 

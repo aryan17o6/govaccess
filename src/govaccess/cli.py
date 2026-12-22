@@ -39,7 +39,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--only", help="comma-separated ISO codes, e.g. IN,GB,US")
     s.add_argument("--month", default=dt.date.today().strftime("%Y-%m"))
     s.add_argument("--concurrency", type=int, default=4)
-    s.add_argument("--timeout", type=float, default=45, help="seconds per page (default 45)")
+    s.add_argument("--timeout", type=float, default=60, help="seconds per page (default 60)")
     s.add_argument("--axe", help="path to axe.min.js (default: node_modules/axe-core/axe.min.js)")
     s.add_argument("--ignore-robots", action="store_true", help=argparse.SUPPRESS)  # tests only
 

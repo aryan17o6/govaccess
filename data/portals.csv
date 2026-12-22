@@ -1,178 +1,178 @@
-iso,country,url,chosen_from,reason
-AD,Andorra,https://www.govern.ad/,wikidata:country,official website of the country (P856)
-AE,United Arab Emirates,https://u.ae,wikidata:country,official website of the country (P856)
-AF,Afghanistan,https://alemarahenglish.af/,wikidata:country,official website of the country (P856); not a gov domain
-AG,Antigua and Barbuda,http://www.ab.gov.ag,wikidata:country,official website of the country (P856)
-AL,Albania,http://www.e-albania.al,wikidata:country,official website of the country (P856)
-AM,Armenia,https://e-gov.am,wikidata:country,official website of the country (P856)
-AO,Angola,https://www.governo.gov.ao/,wikidata:country,official website of the country (P856)
-AR,Argentina,https://www.argentina.gob.ar/,wikidata:country,official website of the country (P856)
-AT,Austria,https://www.oesterreich.gv.at/en,wikidata:country,official website of the country (P856)
-AU,Australia,https://www.australia.gov.au/,wikidata:government,official website of the government (P208 → P856)
-AZ,Azerbaijan,http://mfa.gov.az/en,wikidata:country,official website of the country (P856)
-BA,Bosnia and Herzegovina,https://www.vijeceministara.gov.ba/,wikidata:government,official website of the government (P208 → P856)
-BB,Barbados,https://www.gov.bb/,wikidata:country,official website of the country (P856)
-BD,Bangladesh,https://bangladesh.gov.bd/index.php,wikidata:country,official website of the country (P856)
-BE,Belgium,https://www.belgium.be/,wikidata:country,official website of the country (P856)
-BF,Burkina Faso,https://www.gouvernement.gov.bf/accueil,wikidata:country,official website of the country (P856)
-BG,Bulgaria,http://www.government.bg/,wikidata:country,official website of the country (P856)
-BH,Bahrain,https://www.bahrain.bh,wikidata:country,official website of the country (P856)
-BI,Burundi,http://www.burundi-gov.bi/,wikidata:country,official website of the country (P856)
-BJ,Benin,https://www.gouv.bj/,wikidata:country,official website of the country (P856)
-BN,Brunei,https://www.gov.bn/bm/Home.aspx,wikidata:country,official website of the country (P856)
-BR,Brazil,https://www.gov.br,wikidata:country,official website of the country (P856)
-BS,The Bahamas,https://www.bahamas.gov.bs/,wikidata:country,official website of the country (P856)
-BT,Bhutan,http://www.bhutan.gov.bt,wikidata:country,official website of the country (P856)
-BW,Botswana,https://gov.bw/,wikidata:country,official website of the country (P856)
-BY,Belarus,http://government.gov.by/by/,wikidata:government,official website of the government (P208 → P856)
-BZ,Belize,http://www.belize.gov.bz/,wikidata:country,official website of the country (P856)
-CA,Canada,https://www.canada.ca/en.html,override,English home page of the same portal
-CG,Republic of the Congo,https://gouvernement.cg/,wikidata:country,official website of the country (P856)
-CH,Switzerland,https://www.admin.ch/gov/en/start.html,wikidata:country,official website of the country (P856)
-CI,Ivory Coast,https://www.gouv.ci,wikidata:country,official website of the country (P856)
-CL,Chile,https://www.gob.cl/,wikidata:country,official website of the country (P856)
-CM,Cameroon,https://www.prc.cm,wikidata:country,official website of the country (P856); not a gov domain
-CN,People's Republic of China,https://www.gov.cn/,override,Wikidata government value is a Traditional-Chinese mirror
-CO,Colombia,https://www.gov.co/,wikidata:country,official website of the country (P856)
-CR,Costa Rica,https://www.presidencia.go.cr/,wikidata:country,official website of the country (P856)
-CU,Cuba,http://www.cuba.cu,wikidata:country,official website of the country (P856); not a gov domain
-CV,Cape Verde,http://www.governo.cv,wikidata:country,official website of the country (P856)
-CY,Cyprus,http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en,wikidata:country,official website of the country (P856)
-CZ,Czech Republic,https://vlada.gov.cz/,wikidata:government,official website of the government (P208 → P856)
-DE,Germany,https://verwaltung.bund.de,wikidata:country,official website of the country (P856)
-DJ,Djibouti,https://www.presidence.dj/,wikidata:country,official website of the country (P856)
-DM,Dominica,http://www.dominica.gov.dm/,wikidata:country,official website of the country (P856)
-DZ,Algeria,http://www.premier-ministre.gov.dz/fr,wikidata:government,official website of the government (P208 → P856)
-EC,Ecuador,http://www.gob.ec/,wikidata:country,official website of the country (P856)
-EE,Estonia,https://valitsus.ee/,wikidata:country,official website of the country (P856)
-EG,Egypt,https://www.cabinet.gov.eg/,wikidata:government,official website of the government (P208 → P856)
-ER,Eritrea,http://www.shabait.com/index.php,wikidata:country,official website of the country (P856); not a gov domain
-ES,Spain,https://administracion.gob.es/,wikidata:country,official website of the country (P856)
-ET,Ethiopia,https://www.pmo.gov.et/,wikidata:government,official website of the government (P208 → P856)
-FI,Finland,http://valtioneuvosto.fi/,wikidata:government,official website of the government (P208 → P856)
-FJ,Fiji,https://www.fiji.gov.fj/Home,wikidata:country,official website of the country (P856)
-FM,Federated States of Micronesia,https://gov.fm,wikidata:country,official website of the country (P856)
-FR,France,https://www.gouvernement.fr/,wikidata:country,official website of the country (P856)
-GA,Gabon,https://gouvernement.ga,wikidata:country,official website of the country (P856)
-GB,United Kingdom,https://www.gov.uk/,wikidata:country,official website of the country (P856)
-GD,Grenada,https://www.gov.gd/,wikidata:country,official website of the country (P856)
-GE,Georgia,https://www.gov.ge/,wikidata:government,official website of the government (P208 → P856)
-GH,Ghana,http://www.ghana.gov.gh/,wikidata:country,official website of the country (P856)
-GM,The Gambia,http://statehouse.gm/,wikidata:country,official website of the country (P856)
-GN,Guinea,http://www.guinee.gov.gn,wikidata:country,official website of the country (P856)
-GR,Greece,https://www.government.gov.gr,wikidata:country,official website of the country (P856)
-GT,Guatemala,https://www.guatemala.gob.gt/,wikidata:country,official website of the country (P856)
-GW,Guinea-Bissau,https://www.guinebissaurepublic.com,wikidata:country,official website of the country (P856); not a gov domain
-GY,Guyana,https://parliament.gov.gy/,wikidata:country,official website of the country (P856)
-HR,Croatia,https://vlada.gov.hr/en,wikidata:country,official website of the country (P856)
-HT,Haiti,http://primature.gouv.ht/,wikidata:country,official website of the country (P856)
-HU,Hungary,https://www.kormany.hu/,wikidata:country,official website of the country (P856)
-ID,Indonesia,https://indonesia.go.id,wikidata:country,official website of the country (P856)
-IE,Republic of Ireland,https://www.gov.ie/,wikidata:government,official website of the government (P208 → P856)
-IL,Israel,https://www.gov.il/en,override,Wikidata country value is the French version of the same portal
-IN,India,https://www.india.gov.in/,override,Wikidata value uses http; same site over https
-IQ,Iraq,https://gds.gov.iq/,wikidata:country,official website of the country (P856)
-IR,Iran,https://president.ir/en,wikidata:country,official website of the country (P856)
-IS,Iceland,https://www.stjornarradid.is/,wikidata:government,official website of the government (P208 → P856)
-IT,Italy,http://www.governo.it/Sito,wikidata:government,official website of the government (P208 → P856)
-JM,Jamaica,https://www.gov.jm/,wikidata:country,official website of the country (P856)
-JO,Jordan,https://jordan.gov.jo/,override,Wikidata value is a deep portal link with a fragment
-JP,Japan,https://www.kantei.go.jp/jp/naikaku/,wikidata:government,official website of the government (P208 → P856)
-KE,Kenya,http://www.president.go.ke,wikidata:country,official website of the country (P856)
-KG,Kyrgyzstan,https://www.gov.kg/ky,wikidata:country,official website of the country (P856)
-KI,Kiribati,https://www.kiribati.gov.ki,wikidata:country,official website of the country (P856)
-KM,Comoros,https://beit-salam.km/,wikidata:country,official website of the country (P856); not a gov domain
-KN,Saint Kitts and Nevis,https://www.gov.kn/,wikidata:country,official website of the country (P856)
-KR,South Korea,https://www.gov.kr,wikidata:government,official website of the government (P208 → P856)
-KW,Kuwait,https://www.e.gov.kw/,wikidata:country,official website of the country (P856)
-KZ,Kazakhstan,https://www.gov.kz/,wikidata:country,official website of the country (P856)
-LB,Lebanon,http://www.presidency.gov.lb/english/Pages/default.aspx,wikidata:country,official website of the country (P856)
-LC,Saint Lucia,http://www.govt.lc/,wikidata:country,official website of the country (P856)
-LI,Liechtenstein,https://www.regierung.li/,wikidata:government,official website of the government (P208 → P856)
-LK,Sri Lanka,http://www.gov.lk/,wikidata:country,official website of the country (P856)
-LS,Lesotho,https://www.gov.ls/,wikidata:country,official website of the country (P856)
-LT,Lithuania,https://lrv.lt/en/,wikidata:government,official website of the government (P208 → P856)
-LU,Luxembourg,https://luxembourg.public.lu,wikidata:country,official website of the country (P856)
-LV,Latvia,https://www.president.lv/,wikidata:country,official website of the country (P856)
-MA,Morocco,https://www.maroc.ma/amz,wikidata:country,official website of the country (P856); not a gov domain
-MC,Monaco,https://www.gouv.mc/,wikidata:country,official website of the country (P856)
-MD,Moldova,http://www.moldova.md/,wikidata:country,official website of the country (P856); not a gov domain
-ME,Montenegro,https://www.gov.me/,wikidata:country,official website of the country (P856)
-MG,Madagascar,http://www.madagascar.gov.mg/,wikidata:country,official website of the country (P856)
-MH,Marshall Islands,https://rmiparliament.org/,wikidata:government,official website of the government (P208 → P856); not a gov domain
-MK,North Macedonia,https://vlada.mk/,wikidata:country,official website of the country (P856)
-ML,Mali,http://www.primature.gov.ml,wikidata:country,official website of the country (P856)
-MM,Myanmar,https://www.myanmar.gov.mm/,wikidata:country,official website of the country (P856)
-MN,Mongolia,https://www.gov.mn/,wikidata:country,official website of the country (P856)
-MR,Mauritania,https://www.mauritania.mr,wikidata:government,official website of the government (P208 → P856); not a gov domain
-MT,Malta,http://www.gov.mt/,wikidata:country,official website of the country (P856)
-MU,Mauritius,http://www.govmu.org/,wikidata:country,official website of the country (P856); not a gov domain
-MW,Malawi,http://www.malawi.gov.mw/,wikidata:country,official website of the country (P856)
-MX,Mexico,https://www.gob.mx/,override,Wikidata lists an old English presidency site; gob.mx is the national portal (Wikidata government site)
-MY,Malaysia,https://www.malaysia.gov.my/,override,Wikidata lists a tourism site and a Cabinet Division sub-page; malaysia.gov.my is the national portal
-MZ,Mozambique,http://www.portaldogoverno.gov.mz/,wikidata:country,official website of the country (P856)
-NA,Namibia,https://gov.na/,wikidata:country,official website of the country (P856)
-NE,Niger,https://www.presidence.ne/,wikidata:country,official website of the country (P856)
-NG,Nigeria,https://nigeria.gov.ng/,wikidata:country,official website of the country (P856)
-NL,Kingdom of the Netherlands,https://www.rijksoverheid.nl/,wikidata:country,official website of the country (P856)
-NO,Norway,https://regjeringen.no/en/id4,wikidata:government,official website of the government (P208 → P856)
-NP,Nepal,https://nepal.gov.np,wikidata:country,official website of the country (P856)
-NR,Nauru,http://www.naurugov.nr/,wikidata:country,official website of the country (P856); not a gov domain
-NZ,New Zealand,https://www.govt.nz/,wikidata:country,official website of the country (P856)
-OM,Oman,https://www.oman.om/,wikidata:country,official website of the country (P856)
-PE,Peru,https://www.gob.pe/,wikidata:country,official website of the country (P856)
-PH,Philippines,https://www.gov.ph,wikidata:country,official website of the country (P856)
-PK,Pakistan,https://pakistan.gov.pk,wikidata:country,official website of the country (P856)
-PL,Poland,https://www.gov.pl/,override,Wikidata value is the Council of Ministers sub-page of gov.pl
-PS,Palestine,https://president.ps/,wikidata:country,official website of the country (P856)
-PT,Portugal,https://portugal.gov.pt,wikidata:country,official website of the country (P856)
-PW,Palau,https://www.palaugov.pw/,wikidata:country,official website of the country (P856); not a gov domain
-PY,Paraguay,https://www.paraguay.gov.py/,wikidata:country,official website of the country (P856)
-QA,Qatar,https://www.diwan.gov.qa/,wikidata:country,official website of the country (P856)
-RO,Romania,http://gov.ro/,wikidata:government,official website of the government (P208 → P856)
-RS,Serbia,https://www.srbija.gov.rs/,wikidata:country,official website of the country (P856)
-RU,Russia,http://gov.ru/,wikidata:country,official website of the country (P856)
-RW,Rwanda,https://www.gov.rw/,wikidata:country,official website of the country (P856)
-SA,Saudi Arabia,http://www.saudi.gov.sa,wikidata:country,official website of the country (P856)
-SB,Solomon Islands,https://solomons.gov.sb,wikidata:country,official website of the country (P856)
-SC,Seychelles,https://egov.sc,wikidata:country,official website of the country (P856)
-SD,Sudan,http://www.sudan.gov.sd/,wikidata:country,official website of the country (P856)
-SE,Sweden,https://government.se,wikidata:government,official website of the government (P208 → P856)
-SG,Singapore,https://www.gov.sg/,wikidata:country,official website of the country (P856)
-SI,Slovenia,http://www.gov.si/,wikidata:country,official website of the country (P856)
-SK,Slovakia,https://www.vlada.gov.sk/,wikidata:government,official website of the government (P208 → P856)
-SL,Sierra Leone,https://statehouse.gov.sl/,wikidata:country,official website of the country (P856)
-SM,San Marino,https://www.gov.sm/,wikidata:country,official website of the country (P856)
-SN,Senegal,http://www.gouv.sn,wikidata:country,official website of the country (P856)
-SO,Somalia,https://www.somalia.gov.so,wikidata:country,official website of the country (P856)
-SR,Suriname,https://gov.sr/,wikidata:country,official website of the country (P856)
-ST,São Tomé and Príncipe,http://www.saotome.st/,wikidata:country,official website of the country (P856); not a gov domain
-SV,El Salvador,https://www.rree.gob.sv/,wikidata:government,official website of the government (P208 → P856)
-SY,Syria,http://www.egov.sy/,wikidata:country,official website of the country (P856)
-SZ,Eswatini,http://www.gov.sz/,wikidata:country,official website of the country (P856)
-TG,Togo,https://www.republicoftogo.com,wikidata:country,official website of the country (P856); not a gov domain
-TH,Thailand,https://www.thaigov.go.th/,wikidata:country,official website of the country (P856)
-TL,Timor-Leste,https://timor-leste.gov.tl,wikidata:country,official website of the country (P856)
-TM,Turkmenistan,http://www.turkmenistan.gov.tm/_eng/,wikidata:country,official website of the country (P856)
-TN,Tunisia,http://www.tunisie.gov.tn/,wikidata:government,official website of the government (P208 → P856)
-TO,Tonga,http://www.mic.gov.to/,wikidata:country,official website of the country (P856)
-TR,Turkey,https://www.turkiye.gov.tr/,wikidata:country,official website of the country (P856)
-TT,Trinidad and Tobago,http://www.gov.tt/,wikidata:country,official website of the country (P856)
-TW,Taiwan,https://www.gov.tw,wikidata:country,official website of the country (P856)
-TZ,Tanzania,https://www.tanzania.go.tz/,wikidata:country,official website of the country (P856)
-UA,Ukraine,https://www.kmu.gov.ua/,wikidata:government,official website of the government (P208 → P856)
-UG,Uganda,http://www.statehouse.go.ug/,wikidata:country,official website of the country (P856)
-US,United States,https://www.usa.gov/,wikidata:country,official website of the country (P856)
-UY,Uruguay,https://www.gub.uy/,wikidata:country,official website of the country (P856)
-UZ,Uzbekistan,https://www.gov.uz/en,wikidata:country,official website of the country (P856)
-VA,Vatican City,http://www.vaticanstate.va/es.html,wikidata:country,official website of the country (P856); not a gov domain
-VC,Saint Vincent and the Grenadines,https://www.gov.vc/,wikidata:country,official website of the country (P856)
-VE,Venezuela,https://mppre.gob.ve/,wikidata:country,official website of the country (P856)
-VN,Vietnam,https://vietnam.gov.vn/,wikidata:country,official website of the country (P856)
-VU,Vanuatu,https://www.gov.vu/,wikidata:country,official website of the country (P856)
-WS,Samoa,http://www.samoagovt.ws/,wikidata:country,official website of the country (P856); not a gov domain
-XK,Kosovo,http://www.rks-gov.net,wikidata:country,official website of the country (P856)
-YE,Yemen,http://www.yemen.gov.ye/,wikidata:country,official website of the country (P856)
-ZA,South Africa,https://gov.za,wikidata:country,official website of the country (P856)
-ZM,Zambia,http://www.statehouse.gov.zm,wikidata:country,official website of the country (P856)
-ZW,Zimbabwe,https://www.zim.gov.zw/index.php/,wikidata:country,official website of the country (P856)
+iso,country,url,chosen_from,reason,alternate
+AD,Andorra,https://www.govern.ad/,wikidata:country,official website of the country (P856),http://www.govern.ad
+AE,United Arab Emirates,https://u.ae,wikidata:country,official website of the country (P856),
+AF,Afghanistan,https://alemarahenglish.af/,wikidata:country,official website of the country (P856); not a gov domain,
+AG,Antigua and Barbuda,http://www.ab.gov.ag,wikidata:country,official website of the country (P856),
+AL,Albania,http://www.e-albania.al,wikidata:country,official website of the country (P856),
+AM,Armenia,https://e-gov.am,wikidata:country,official website of the country (P856),
+AO,Angola,https://www.governo.gov.ao/,wikidata:country,official website of the country (P856),
+AR,Argentina,https://www.argentina.gob.ar/,wikidata:country,official website of the country (P856),https://www.casarosada.gob.ar/
+AT,Austria,https://www.oesterreich.gv.at/en,wikidata:country,official website of the country (P856),https://www.bundeskanzleramt.gv.at/
+AU,Australia,https://www.australia.gov.au/,wikidata:government,official website of the government (P208 → P856),
+AZ,Azerbaijan,http://mfa.gov.az/en,wikidata:country,official website of the country (P856),
+BA,Bosnia and Herzegovina,https://www.vijeceministara.gov.ba/,wikidata:government,official website of the government (P208 → P856),
+BB,Barbados,https://www.gov.bb/,wikidata:country,official website of the country (P856),
+BD,Bangladesh,https://bangladesh.gov.bd/index.php,wikidata:country,official website of the country (P856),https://bangladesh.gov.bd
+BE,Belgium,https://www.belgium.be/,wikidata:country,official website of the country (P856),https://www.federale-regering.be/
+BF,Burkina Faso,https://www.gouvernement.gov.bf/accueil,wikidata:country,official website of the country (P856),
+BG,Bulgaria,http://www.government.bg/,wikidata:country,official website of the country (P856),https://government.bg
+BH,Bahrain,https://www.bahrain.bh,wikidata:country,official website of the country (P856),
+BI,Burundi,http://www.burundi-gov.bi/,wikidata:country,official website of the country (P856),
+BJ,Benin,https://www.gouv.bj/,wikidata:country,official website of the country (P856),
+BN,Brunei,https://www.gov.bn/bm/Home.aspx,wikidata:country,official website of the country (P856),
+BR,Brazil,https://www.gov.br,wikidata:country,official website of the country (P856),http://www.gov.br/
+BS,The Bahamas,https://www.bahamas.gov.bs/,wikidata:country,official website of the country (P856),
+BT,Bhutan,http://www.bhutan.gov.bt,wikidata:country,official website of the country (P856),
+BW,Botswana,https://gov.bw/,wikidata:country,official website of the country (P856),
+BY,Belarus,http://government.gov.by/by/,wikidata:government,official website of the government (P208 → P856),
+BZ,Belize,http://www.belize.gov.bz/,wikidata:country,official website of the country (P856),https://www.belize.gov.bz/
+CA,Canada,https://www.canada.ca/en.html,override,English home page of the same portal,https://www.canada.ca
+CG,Republic of the Congo,https://gouvernement.cg/,wikidata:country,official website of the country (P856),
+CH,Switzerland,https://www.admin.ch/gov/en/start.html,wikidata:country,official website of the country (P856),https://www.admin.ch/gov/de/start/bundesrat.html
+CI,Ivory Coast,https://www.gouv.ci,wikidata:country,official website of the country (P856),
+CL,Chile,https://www.gob.cl/,wikidata:country,official website of the country (P856),
+CM,Cameroon,https://www.prc.cm,wikidata:country,official website of the country (P856); not a gov domain,
+CN,People's Republic of China,https://www.gov.cn/,override,Wikidata government value is a Traditional-Chinese mirror,https://big5.www.gov.cn
+CO,Colombia,https://www.gov.co/,wikidata:country,official website of the country (P856),
+CR,Costa Rica,https://www.presidencia.go.cr/,wikidata:country,official website of the country (P856),
+CU,Cuba,http://www.cuba.cu,wikidata:country,official website of the country (P856); not a gov domain,
+CV,Cape Verde,http://www.governo.cv,wikidata:country,official website of the country (P856),
+CY,Cyprus,http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en,wikidata:country,official website of the country (P856),http://www.cyprus.gov.cy
+CZ,Czech Republic,https://vlada.gov.cz/,wikidata:government,official website of the government (P208 → P856),
+DE,Germany,https://verwaltung.bund.de,wikidata:country,official website of the country (P856),https://www.bundesregierung.de/breg-de
+DJ,Djibouti,https://www.presidence.dj/,wikidata:country,official website of the country (P856),
+DM,Dominica,http://www.dominica.gov.dm/,wikidata:country,official website of the country (P856),
+DZ,Algeria,http://www.premier-ministre.gov.dz/fr,wikidata:government,official website of the government (P208 → P856),https://www.el-mouradia.dz/ar/home
+EC,Ecuador,http://www.gob.ec/,wikidata:country,official website of the country (P856),
+EE,Estonia,https://valitsus.ee/,wikidata:country,official website of the country (P856),https://www.valitsus.ee/
+EG,Egypt,https://www.cabinet.gov.eg/,wikidata:government,official website of the government (P208 → P856),
+ER,Eritrea,http://www.shabait.com/index.php,wikidata:country,official website of the country (P856); not a gov domain,
+ES,Spain,https://administracion.gob.es/,wikidata:country,official website of the country (P856),http://www.lamoncloa.gob.es/
+ET,Ethiopia,https://www.pmo.gov.et/,wikidata:government,official website of the government (P208 → P856),
+FI,Finland,http://valtioneuvosto.fi/,wikidata:government,official website of the government (P208 → P856),
+FJ,Fiji,https://www.fiji.gov.fj/Home,wikidata:country,official website of the country (P856),
+FM,Federated States of Micronesia,https://gov.fm,wikidata:country,official website of the country (P856),
+FR,France,https://www.gouvernement.fr/,wikidata:country,official website of the country (P856),https://www.info.gouv.fr
+GA,Gabon,https://gouvernement.ga,wikidata:country,official website of the country (P856),
+GB,United Kingdom,https://www.gov.uk/,wikidata:country,official website of the country (P856),https://gov.uk
+GD,Grenada,https://www.gov.gd/,wikidata:country,official website of the country (P856),
+GE,Georgia,https://www.gov.ge/,wikidata:government,official website of the government (P208 → P856),
+GH,Ghana,http://www.ghana.gov.gh/,wikidata:country,official website of the country (P856),https://www.ghana.gov.gh/
+GM,The Gambia,http://statehouse.gm/,wikidata:country,official website of the country (P856),https://gambia.gov.gm/
+GN,Guinea,http://www.guinee.gov.gn,wikidata:country,official website of the country (P856),
+GR,Greece,https://www.government.gov.gr,wikidata:country,official website of the country (P856),
+GT,Guatemala,https://www.guatemala.gob.gt/,wikidata:country,official website of the country (P856),
+GW,Guinea-Bissau,https://www.guinebissaurepublic.com,wikidata:country,official website of the country (P856); not a gov domain,
+GY,Guyana,https://parliament.gov.gy/,wikidata:country,official website of the country (P856),
+HR,Croatia,https://vlada.gov.hr/en,wikidata:country,official website of the country (P856),https://vlada.gov.hr/
+HT,Haiti,http://primature.gouv.ht/,wikidata:country,official website of the country (P856),https://www.communication.gouv.ht/
+HU,Hungary,https://www.kormany.hu/,wikidata:country,official website of the country (P856),https://kormany.hu/
+ID,Indonesia,https://indonesia.go.id,wikidata:country,official website of the country (P856),http://indonesia.go.id
+IE,Republic of Ireland,https://www.gov.ie/,wikidata:government,official website of the government (P208 → P856),
+IL,Israel,https://www.gov.il/en,override,Wikidata country value is the French version of the same portal,https://www.gov.il/fr
+IN,India,https://www.india.gov.in/,override,Wikidata value uses http; same site over https,http://india.gov.in/
+IQ,Iraq,https://gds.gov.iq/,wikidata:country,official website of the country (P856),
+IR,Iran,https://president.ir/en,wikidata:country,official website of the country (P856),http://www.dolat.ir/
+IS,Iceland,https://www.stjornarradid.is/,wikidata:government,official website of the government (P208 → P856),
+IT,Italy,http://www.governo.it/Sito,wikidata:government,official website of the government (P208 → P856),
+JM,Jamaica,https://www.gov.jm/,wikidata:country,official website of the country (P856),
+JO,Jordan,https://jordan.gov.jo/,override,Wikidata value is a deep portal link with a fragment,https://jordan.gov.jo/wps/portal/%5c?lang=en#/
+JP,Japan,https://www.kantei.go.jp/jp/naikaku/,wikidata:government,official website of the government (P208 → P856),
+KE,Kenya,http://www.president.go.ke,wikidata:country,official website of the country (P856),https://www.president.go.ke/
+KG,Kyrgyzstan,https://www.gov.kg/ky,wikidata:country,official website of the country (P856),https://www.gov.kg/ky/gov/s/103
+KI,Kiribati,https://www.kiribati.gov.ki,wikidata:country,official website of the country (P856),
+KM,Comoros,https://beit-salam.km/,wikidata:country,official website of the country (P856); not a gov domain,
+KN,Saint Kitts and Nevis,https://www.gov.kn/,wikidata:country,official website of the country (P856),
+KR,South Korea,https://www.gov.kr,wikidata:government,official website of the government (P208 → P856),
+KW,Kuwait,https://www.e.gov.kw/,wikidata:country,official website of the country (P856),https://www.mofa.gov.kw/en/
+KZ,Kazakhstan,https://www.gov.kz/,wikidata:country,official website of the country (P856),http://www.government.kz/ru/
+LB,Lebanon,http://www.presidency.gov.lb/english/Pages/default.aspx,wikidata:country,official website of the country (P856),
+LC,Saint Lucia,http://www.govt.lc/,wikidata:country,official website of the country (P856),
+LI,Liechtenstein,https://www.regierung.li/,wikidata:government,official website of the government (P208 → P856),
+LK,Sri Lanka,http://www.gov.lk/,wikidata:country,official website of the country (P856),
+LS,Lesotho,https://www.gov.ls/,wikidata:country,official website of the country (P856),
+LT,Lithuania,https://lrv.lt/en/,wikidata:government,official website of the government (P208 → P856),
+LU,Luxembourg,https://luxembourg.public.lu,wikidata:country,official website of the country (P856),https://gouvernement.lu/
+LV,Latvia,https://www.president.lv/,wikidata:country,official website of the country (P856),
+MA,Morocco,https://www.maroc.ma/amz,wikidata:country,official website of the country (P856); not a gov domain,
+MC,Monaco,https://www.gouv.mc/,wikidata:country,official website of the country (P856),
+MD,Moldova,http://www.moldova.md/,wikidata:country,official website of the country (P856); not a gov domain,
+ME,Montenegro,https://www.gov.me/,wikidata:country,official website of the country (P856),
+MG,Madagascar,http://www.madagascar.gov.mg/,wikidata:country,official website of the country (P856),
+MH,Marshall Islands,https://rmiparliament.org/,wikidata:government,official website of the government (P208 → P856); not a gov domain,
+MK,North Macedonia,https://vlada.mk/,wikidata:country,official website of the country (P856),
+ML,Mali,http://www.primature.gov.ml,wikidata:country,official website of the country (P856),
+MM,Myanmar,https://www.myanmar.gov.mm/,wikidata:country,official website of the country (P856),
+MN,Mongolia,https://www.gov.mn/,wikidata:country,official website of the country (P856),https://zasag.mn
+MR,Mauritania,https://www.mauritania.mr,wikidata:government,official website of the government (P208 → P856); not a gov domain,
+MT,Malta,http://www.gov.mt/,wikidata:country,official website of the country (P856),https://www.gov.mt
+MU,Mauritius,http://www.govmu.org/,wikidata:country,official website of the country (P856); not a gov domain,https://www.govmu.org/EN/Pages/default.aspx
+MW,Malawi,http://www.malawi.gov.mw/,wikidata:country,official website of the country (P856),
+MX,Mexico,https://www.gob.mx/,override,Wikidata lists an old English presidency site; gob.mx is the national portal (Wikidata government site),http://en.presidencia.gob.mx/
+MY,Malaysia,https://www.malaysia.gov.my/,override,Wikidata lists a tourism site and a Cabinet Division sub-page; malaysia.gov.my is the national portal,https://www.kabinet.gov.my/bkpp/
+MZ,Mozambique,http://www.portaldogoverno.gov.mz/,wikidata:country,official website of the country (P856),
+NA,Namibia,https://gov.na/,wikidata:country,official website of the country (P856),
+NE,Niger,https://www.presidence.ne/,wikidata:country,official website of the country (P856),http://www.gouv.ne/
+NG,Nigeria,https://nigeria.gov.ng/,wikidata:country,official website of the country (P856),
+NL,Kingdom of the Netherlands,https://www.rijksoverheid.nl/,wikidata:country,official website of the country (P856),
+NO,Norway,https://regjeringen.no/en/id4,wikidata:government,official website of the government (P208 → P856),
+NP,Nepal,https://nepal.gov.np,wikidata:country,official website of the country (P856),http://www.nepalgov.gov.np/
+NR,Nauru,http://www.naurugov.nr/,wikidata:country,official website of the country (P856); not a gov domain,
+NZ,New Zealand,https://www.govt.nz/,wikidata:country,official website of the country (P856),https://www.beehive.govt.nz/
+OM,Oman,https://www.oman.om/,wikidata:country,official website of the country (P856),
+PE,Peru,https://www.gob.pe/,wikidata:country,official website of the country (P856),
+PH,Philippines,https://www.gov.ph,wikidata:country,official website of the country (P856),
+PK,Pakistan,https://pakistan.gov.pk,wikidata:country,official website of the country (P856),http://www.pakistan.gov.pk/
+PL,Poland,https://www.gov.pl/,override,Wikidata value is the Council of Ministers sub-page of gov.pl,https://www.gov.pl/web/gov/rada-ministrow
+PS,Palestine,https://president.ps/,wikidata:country,official website of the country (P856),http://www.minfo.gov.ps/
+PT,Portugal,https://portugal.gov.pt,wikidata:country,official website of the country (P856),http://www.portugal.gov.pt/en.aspx
+PW,Palau,https://www.palaugov.pw/,wikidata:country,official website of the country (P856); not a gov domain,
+PY,Paraguay,https://www.paraguay.gov.py/,wikidata:country,official website of the country (P856),
+QA,Qatar,https://www.diwan.gov.qa/,wikidata:country,official website of the country (P856),
+RO,Romania,http://gov.ro/,wikidata:government,official website of the government (P208 → P856),
+RS,Serbia,https://www.srbija.gov.rs/,wikidata:country,official website of the country (P856),http://www.srbija.gov.rs/
+RU,Russia,http://gov.ru/,wikidata:country,official website of the country (P856),http://www.government.ru/
+RW,Rwanda,https://www.gov.rw/,wikidata:country,official website of the country (P856),
+SA,Saudi Arabia,http://www.saudi.gov.sa,wikidata:country,official website of the country (P856),
+SB,Solomon Islands,https://solomons.gov.sb,wikidata:country,official website of the country (P856),
+SC,Seychelles,https://egov.sc,wikidata:country,official website of the country (P856),
+SD,Sudan,http://www.sudan.gov.sd/,wikidata:country,official website of the country (P856),
+SE,Sweden,https://government.se,wikidata:government,official website of the government (P208 → P856),
+SG,Singapore,https://www.gov.sg/,wikidata:country,official website of the country (P856),
+SI,Slovenia,http://www.gov.si/,wikidata:country,official website of the country (P856),
+SK,Slovakia,https://www.vlada.gov.sk/,wikidata:government,official website of the government (P208 → P856),
+SL,Sierra Leone,https://statehouse.gov.sl/,wikidata:country,official website of the country (P856),
+SM,San Marino,https://www.gov.sm/,wikidata:country,official website of the country (P856),https://www.congressodistato.sm
+SN,Senegal,http://www.gouv.sn,wikidata:country,official website of the country (P856),
+SO,Somalia,https://www.somalia.gov.so,wikidata:country,official website of the country (P856),
+SR,Suriname,https://gov.sr/,wikidata:country,official website of the country (P856),
+ST,São Tomé and Príncipe,http://www.saotome.st/,wikidata:country,official website of the country (P856); not a gov domain,
+SV,El Salvador,https://www.rree.gob.sv/,wikidata:government,official website of the government (P208 → P856),
+SY,Syria,http://www.egov.sy/,wikidata:country,official website of the country (P856),https://www.gov.sy
+SZ,Eswatini,http://www.gov.sz/,wikidata:country,official website of the country (P856),
+TG,Togo,https://www.republicoftogo.com,wikidata:country,official website of the country (P856); not a gov domain,
+TH,Thailand,https://www.thaigov.go.th/,wikidata:country,official website of the country (P856),http://www.thaigov.go.th
+TL,Timor-Leste,https://timor-leste.gov.tl,wikidata:country,official website of the country (P856),
+TM,Turkmenistan,http://www.turkmenistan.gov.tm/_eng/,wikidata:country,official website of the country (P856),
+TN,Tunisia,http://www.tunisie.gov.tn/,wikidata:government,official website of the government (P208 → P856),
+TO,Tonga,http://www.mic.gov.to/,wikidata:country,official website of the country (P856),
+TR,Turkey,https://www.turkiye.gov.tr/,wikidata:country,official website of the country (P856),https://detsis.gov.tr/
+TT,Trinidad and Tobago,http://www.gov.tt/,wikidata:country,official website of the country (P856),
+TW,Taiwan,https://www.gov.tw,wikidata:country,official website of the country (P856),https://www.ey.gov.tw/
+TZ,Tanzania,https://www.tanzania.go.tz/,wikidata:country,official website of the country (P856),
+UA,Ukraine,https://www.kmu.gov.ua/,wikidata:government,official website of the government (P208 → P856),
+UG,Uganda,http://www.statehouse.go.ug/,wikidata:country,official website of the country (P856),http://gov.ug/
+US,United States,https://www.usa.gov/,wikidata:country,official website of the country (P856),
+UY,Uruguay,https://www.gub.uy/,wikidata:country,official website of the country (P856),https://www.gub.uy/presidencia/
+UZ,Uzbekistan,https://www.gov.uz/en,wikidata:country,official website of the country (P856),http://gov.uz/en/
+VA,Vatican City,http://www.vaticanstate.va/es.html,wikidata:country,official website of the country (P856); not a gov domain,https://www.vaticanstate.va/en/state-and-government/structure-of-the-government/governatorate.html
+VC,Saint Vincent and the Grenadines,https://www.gov.vc/,wikidata:country,official website of the country (P856),
+VE,Venezuela,https://mppre.gob.ve/,wikidata:country,official website of the country (P856),http://www.gobiernoenlinea.gob.ve
+VN,Vietnam,https://vietnam.gov.vn/,wikidata:country,official website of the country (P856),http://www.gov.vn/portal/page/portal/English
+VU,Vanuatu,https://www.gov.vu/,wikidata:country,official website of the country (P856),
+WS,Samoa,http://www.samoagovt.ws/,wikidata:country,official website of the country (P856); not a gov domain,
+XK,Kosovo,http://www.rks-gov.net,wikidata:country,official website of the country (P856),https://kryeministri.rks-gov.net/
+YE,Yemen,http://www.yemen.gov.ye/,wikidata:country,official website of the country (P856),
+ZA,South Africa,https://gov.za,wikidata:country,official website of the country (P856),https://www.gov.za/
+ZM,Zambia,http://www.statehouse.gov.zm,wikidata:country,official website of the country (P856),
+ZW,Zimbabwe,https://www.zim.gov.zw/index.php/,wikidata:country,official website of the country (P856),

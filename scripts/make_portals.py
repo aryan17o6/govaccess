@@ -90,13 +90,16 @@ def main() -> int:
         pick = choose(r["iso"], r["country_site"].strip(), r["government_site"].strip())
         if pick:
             url, src, why = pick
-            chosen.append({"iso": r["iso"], "country": r["country"], "url": url, "chosen_from": src, "reason": why})
+            alts = [u for u in (r["country_site"].strip(), r["government_site"].strip())
+                    if u and u.rstrip("/") != url.rstrip("/") and not rejected(u)]
+            chosen.append({"iso": r["iso"], "country": r["country"], "url": url, "chosen_from": src, "reason": why,
+                           "alternate": alts[0] if alts else ""})
         else:
             missing.append({"iso": r["iso"], "country": r["country"],
                             "wikidata_values": " | ".join(x for x in (r["country_site"], r["government_site"]) if x),
                             "reason": EXCLUDE.get(r["iso"], "no government website in Wikidata, or only tourism/archive/news sites")})
     with (ROOT / "data" / "portals.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["iso", "country", "url", "chosen_from", "reason"])
+        w = csv.DictWriter(f, fieldnames=["iso", "country", "url", "chosen_from", "reason", "alternate"])
         w.writeheader()
         w.writerows(chosen)
     with (ROOT / "data" / "no_portal.csv").open("w", encoding="utf-8", newline="") as f:
